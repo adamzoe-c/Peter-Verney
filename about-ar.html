@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عن بيتر فيرني</title>
+<meta name="description" content="عمل بيتر فيرني في الشؤون السودانية وعليها منذ عام 1977 معلّمًا وعاملًا في الإغاثة ومحرّرًا وباحثًا وخبيرًا.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17150f; --paper:#f3f2ec; --nile:#1f4a3d; --ochre:#d08a2e; --red:#b3261e; --muted:#5c5a50;
+  --serif:"Amiri", "Noto Naskh Arabic", Georgia, serif;
+  --sans:"Noto Naskh Arabic", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:1.0625rem;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+
+/* ---------- header ---------- */
+/* language rectangles */
+.lang{display:flex;gap:.5rem;margin-inline-start:1.5rem}
+.lang a{display:block;line-height:0;border-radius:3px;border:2px solid rgba(255,255,255,.55);overflow:hidden}
+.lang a[aria-current="true"]{border-color:var(--ochre)}
+.lang a:hover{border-color:#fff}
+.lang img{width:36px;height:24px;object-fit:cover}
+
+/* honour section */
+.honour .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.honour img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:6px}
+.honour h2{margin-bottom:1.1rem}
+.honour p+p{margin-top:1rem}
+
+.site-header{position:absolute;inset:0 0 auto 0;z-index:10;color:#fff}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:1.25rem}
+.brand{font-family:var(--serif);font-size:1.25rem;text-decoration:none;font-weight:600}
+.nav ul{display:flex;gap:1.75rem;list-style:none}
+.nav a{text-decoration:none;font-size:.95rem;font-weight:500;padding-block:.35rem;border-bottom:2px solid transparent}
+.nav a:hover,.nav a[aria-current="page"]{border-color:var(--ochre)}
+.menu-btn{display:none;background:rgba(23,21,15,.55);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:.5rem 1rem;font:inherit;font-weight:500;cursor:pointer}
+
+/* ---------- hero: text sits on the photo ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:var(--ink);color:#fff;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero-img{position:absolute;z-index:-2;top:0;right:0;height:100%;width:auto;max-width:none;aspect-ratio:3/4;object-fit:cover;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 38%);mask-image:linear-gradient(to right,transparent 0,#000 38%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(23,21,15,.88) 0,rgba(23,21,15,.35) 38%,rgba(23,21,15,0) 62%)}
+.hero-text{padding-block:clamp(2rem,8vh,5rem);max-width:36rem}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(3rem,7.5vw,6rem);line-height:1;letter-spacing:-.02em}
+.hero .lead{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.3;margin-top:1.1rem;color:#f1e6cf}
+.hero .sub{margin-top:1rem;max-width:30rem;color:#e6e3d8}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--ochre)}
+.btn.primary{background:var(--ochre);color:var(--ink)}
+.btn.primary:hover{background:#e29a3c}
+.btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.flagbar{position:absolute;left:0;right:0;bottom:0;height:6px;display:flex}
+.flagbar i{flex:1}.flagbar i:nth-child(1){background:var(--red)}.flagbar i:nth-child(2){background:#fff}.flagbar i:nth-child(3){background:#000}.flagbar i:nth-child(4){background:#1b7a3f}
+
+/* ---------- facts + intro ---------- */
+section{padding-block:clamp(3rem,8vw,5.5rem)}
+.facts{background:var(--nile);color:#fff;padding-block:1.75rem}
+.facts ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.facts li{font-size:.95rem;line-height:1.4;color:#dbe6df;border-inline-start:3px solid var(--ochre);padding-inline-start:.9rem}
+.facts strong{display:block;font-family:var(--serif);font-size:1.6rem;font-weight:600;color:#fff}
+.intro .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,4vw,2.75rem);line-height:1.12;letter-spacing:-.01em}
+.intro p{max-width:40rem}.intro p+p{margin-top:1rem}
+
+/* ---------- quote ---------- */
+.quote{background:var(--ink);color:#fff;text-align:center}
+.quote blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,4vw,2.75rem);line-height:1.25;max-width:46rem;margin-inline:auto}
+.quote cite{display:block;margin-top:1.25rem;font-style:normal;color:#d9c9a3;font-size:.95rem}
+
+/* ---------- explore cards ---------- */
+.explore h2{margin-bottom:2rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{display:flex;flex-direction:column;background:#fff;text-decoration:none;border:1px solid #d9d8cf;border-radius:6px;overflow:hidden;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--ochre)}
+.card .thumb{aspect-ratio:4/3;width:100%;object-fit:cover;background:var(--nile)}
+.card .block{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:1.25rem;text-align:center;font-family:var(--serif);font-size:1.5rem;line-height:1.2;color:#fff;background:var(--nile)}
+.card .block.dark{background:var(--ink)}
+.card .body{padding:1.1rem 1.25rem 1.4rem}
+.card h3{font-family:var(--serif);font-size:1.35rem;font-weight:600;line-height:1.2}
+.card p{margin-top:.4rem;color:var(--muted);font-size:.97rem}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#bdb9ab;padding-block:2rem;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ---------- RTL ---------- */
+[dir="rtl"] body{line-height:1.85}
+[dir="rtl"] h1,[dir="rtl"] h2{letter-spacing:0;line-height:1.3}
+[dir="rtl"] .hero h1{line-height:1.2}
+[dir="rtl"] .quote blockquote{font-style:normal}
+@media (min-width:761px){
+  [dir="rtl"] .hero-img{right:auto;left:0;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 38%);mask-image:linear-gradient(to left,transparent 0,#000 38%)}
+}
+
+/* ---------- tablet + mobile ---------- */
+@media (max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .facts ul{grid-template-columns:repeat(2,1fr)}
+  .intro .wrap,.honour .wrap{grid-template-columns:1fr}
+  .honour img{aspect-ratio:4/3}
+}
+@media (max-width:760px){
+  .menu-btn{display:inline-block;margin-inline-start:.75rem}
+  .lang{margin-inline-start:auto}
+  .lang img{width:32px;height:21px}
+  .nav{position:absolute;top:100%;left:0;right:0;background:rgba(23,21,15,.96);display:none;padding:.5rem 1.25rem 1.25rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.25rem}
+  .nav a{display:block;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:1.05rem}
+  .hero-img{width:100%;height:100%;aspect-ratio:auto;object-position:30% 0;-webkit-mask-image:none;mask-image:none}
+  .hero::after{background:linear-gradient(to top,rgba(23,21,15,.96) 0,rgba(23,21,15,.82) 24%,rgba(23,21,15,0) 50%,rgba(23,21,15,.35) 100%)}
+  .hero-text{padding-top:0;padding-bottom:2rem}
+  .hero h1{font-size:clamp(2.4rem,11vw,3.2rem)}
+  .hero .lead{font-size:1.1rem;margin-top:.6rem}
+  .hero .sub{display:none}
+  .btns{gap:.6rem;margin-top:1.1rem;flex-wrap:nowrap}
+  .btn{flex:1 1 0;text-align:center;padding:.8rem .5rem;font-size:.95rem}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+
+/* about page */
+.hero.short{min-height:72vh;min-height:72svh}
+.bio .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}
+.bio p{max-width:40rem}.bio p+p{margin-top:1rem}
+.path{background:#fff}
+.path h2{margin-bottom:2rem}
+.timeline{--yc:6.5rem;list-style:none;position:relative}
+.timeline::before{content:"";position:absolute;top:.4rem;bottom:.4rem;inset-inline-start:calc(var(--yc) + .9rem - 1px);width:2px;background:#cfcbbd}
+.tl{display:grid;grid-template-columns:var(--yc) 1fr;column-gap:1.8rem;padding-bottom:1.9rem;position:relative}
+.tl::after{content:"";position:absolute;top:.5rem;inset-inline-start:calc(var(--yc) + .9rem - 6px);width:12px;height:12px;border-radius:50%;background:var(--ochre);box-shadow:0 0 0 3px #fff}
+.tl time{font-family:var(--serif);font-weight:600;font-size:1.2rem;line-height:1.5;color:var(--nile);text-align:end}
+.tl h3{font-family:var(--serif);font-size:1.25rem;font-weight:600;line-height:1.3}
+.tl p{margin-top:.3rem;color:var(--muted);max-width:40rem}
+.work .cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,5vw,4rem);margin-top:1.75rem}
+.work h3{font-family:var(--serif);font-size:1.3rem;margin-bottom:.6rem}
+.work ul{list-style:none}
+.work li{padding:.55rem 0;border-bottom:1px solid #d9d8cf}
+.cta{background:var(--nile);color:#fff}
+.cta .wrap{display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+@media (max-width:900px){.bio .wrap,.work .cols{grid-template-columns:1fr}}
+@media (max-width:560px){.timeline{--yc:4.7rem}.tl{column-gap:1.4rem}.tl time{font-size:1rem}.cta .btns{width:100%}}
+@media (max-width:760px){.hero.short{min-height:78vh;min-height:78svh}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index-ar.html">بيتر فيرني</a>
+    <div class="lang" role="group" aria-label="Language">
+      <a href="about-ar.html" hreflang="ar" lang="ar" title="العربية" aria-current="true"><img src="ara.png" alt="العربية"></a>
+      <a href="about.html" hreflang="en" lang="en" title="English"><img src="eng.png" alt="English"></a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">القائمة</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index-ar.html">الرئيسية</a></li>
+        <li><a href="about-ar.html" aria-current="page">عن بيتر</a></li>
+        <li><a href="story-ar.html">قصته</a></li>
+        <li><a href="article-ar.html">كتاباته</a></li>
+        <li><a href="work-ar.html">عمله</a></li>
+        <li><a href="music-ar.html">الموسيقى</a></li>
+        <li><a href="gallery-ar.html">المعرض</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero short">
+    <img class="hero-img" src="darfur-map.jpg" alt="بيتر يحمل خريطة مرسومة باليد">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>عن بيتر</h1>
+        <p class="lead">معلّم ومحاضر وعامل في الإغاثة والتنمية وباحث وصحفي، يعمل في الشؤون السودانية وعليها منذ عام 1977.</p>
+      </div>
+    </div>
+    <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <section class="bio">
+    <div class="wrap">
+      <h2>قرابة خمسين عامًا مع السودان</h2>
+      <div><p>عمل بيتر فيرني في الشؤون السودانية وعليها منذ عام 1977. وقضى اثني عشر عامًا في السودان في التعليم والبيئة وإغاثة المجاعات والصحافة، منها عمله كاتبًا في مجلة «سودان ناو» بالخرطوم.</p><p>وفي التسعينيات حرّر نشرة «سودان أبديت» الإخبارية، وهي مراجعة مستقلة تستقي من مصادر بالعربية والفرنسية والألمانية والإيطالية والإنجليزية. وكتب تقارير عن السودان حتى يومنا هذا، منها أول كتاب يتناول النفط والنزاع.</p><p>كان مستشارًا خاصًا بشأن دارفور للجنة التنمية الدولية في مجلس العموم البريطاني عام 2005، وقدّم إحاطات لبرنامج الأمم المتحدة للبيئة ومنظمة «ريد آر» ومنظمة أطباء بلا حدود ووزارة الدفاع البريطانية وأعضاء في البرلمان الأوروبي.</p><p>ومنذ عام 1999 ساند أكثر من 1200 قضية لجوء سودانية، ومثل أكثر من 45 مرة أمام المحاكم. وهو مدرج خبيرًا في شؤون السودان لدى رابطة ممارسي قانون الهجرة في بريطانيا (ILPA).</p></div>
+    </div>
+  </section>
+
+  <section class="path">
+    <div class="wrap">
+      <h2>مسيرته، سنة بعد سنة</h2>
+      <ol class="timeline">
+<li class="tl"><time>1977</time><div><h3>يصل إلى السودان لتدريس الإنجليزية</h3><p>في أغسطس 1977، وبعد أن لبّى إعلانًا في صحيفة الغارديان، يسافر بيتر إلى الخرطوم مع هيلين ليعمل لدى وزارة التربية السودانية. فيُعيَّن في مدرسة ثانوية عليا للبنات، ويدرّس صفوفًا تزيد على خمس وثلاثين طالبة.</p></div></li>
+<li class="tl"><time>1977–89</time><div><h3>اثنا عشر عامًا في السودان</h3><p>عمل في التعليم والبيئة وإغاثة المجاعات والصحافة، منه عمله كاتبًا في مجلة «سودان ناو» بالخرطوم.</p></div></li>
+<li class="tl"><time>1982–85</time><div><h3>تسجيل أغاني النساء</h3><p>يجمع تسجيلات لأغانٍ نسائية سودانية في الخرطوم بحري وأم درمان، ويشاركها لاحقًا في بودكاست «أفريسكيب».</p></div></li>
+<li class="tl"><time>1985–86</time><div><h3>إغاثة المجاعة في غرب دارفور</h3><p>وهو ينظّم إيصال الغذاء إلى القرى النائية، فيرسم الفريق بنفسه خرائط لأماكن لم تُمسح في الغالب منذ أربعينيات القرن العشرين وخمسينياته. وكانت أكياس الاتحاد الأوروبي أفضل ما يُرسم عليه ويصمد في الطريق. «وكانت أقلام التحديد أغلى من الذهب.»</p></div></li>
+<li class="tl"><time>1989</time><div><h3>انطلاق «سودان أبديت»</h3><p>تصدر النشرة في يونيو، ويتولّى بيتر تحريرها لاحقًا في التسعينيات.</p></div></li>
+<li class="tl"><time>1991</time><div><h3>المجاعة الآن</h3><p>تنشر «سودان أبديت» وقائع مؤتمر طارئ شاركت فيه جميع الأحزاب.</p></div></li>
+<li class="tl"><time>1993</time><div><h3>مساندة طالبي اللجوء</h3><p>تبدأ «سودان أبديت» مساعدة الممثلين القانونيين لطالبي اللجوء السودانيين في الخارج.</p></div></li>
+<li class="tl"><time>1994–97</time><div><h3>قراءة السجل الرسمي</h3><p>يكتب نقدًا لتقارير وزارة الخارجية الأمريكية عن ممارسات حقوق الإنسان في السودان لصالح لجنة المحامين الأمريكية لحقوق الإنسان.</p></div></li>
+<li class="tl"><time>1995</time><div><h3>السودان: النزاع والأقليات</h3><p>منسّق تحرير تقرير مجموعة حقوق الأقليات، وكاتب عدة فصول منه.</p></div></li>
+<li class="tl"><time>1997</time><div><h3>الرق في السودان</h3><p>صدر بالاشتراك مع منظمة مناهضة الرق الدولية.</p></div></li>
+<li class="tl"><time>1998</time><div><h3>هل يحب الله الموسيقى؟</h3><p>كُتب لعدد الموسيقى من مجلة «إندكس أون سنسورشيب»، شتاء 1998.</p></div></li>
+<li class="tl"><time>1999</time><div><h3>رفع الرهان</h3><p>ينشر «رفع الرهان: النفط والنزاع في السودان»، أول كتاب يتناول النفط والنزاع. وفي العام نفسه يبدأ مساندة قضايا اللجوء السودانية أمام المحاكم.</p></div></li>
+<li class="tl"><time>2004</time><div><h3>كارثة دارفور من صنع الإنسان</h3><p>يكتب لمشروع أبحاث ومعلومات الشرق الأوسط (ميريب)، 22 يوليو 2004.</p></div></li>
+<li class="tl"><time>2005</time><div><h3>مستشار للبرلمان</h3><p>مستشار خاص بشأن دارفور للجنة التنمية الدولية في مجلس العموم البريطاني.</p></div></li>
+<li class="tl"><time>2008–09</time><div><h3>أفريسكيب</h3><p>يشارك البودكاست تسجيلات ميدانية وأشرطة من الأرشيف من السودان وغامبيا وكازامانس.</p></div></li>
+<li class="tl"><time>2018–20</time><div><h3>أغانٍ مع شروق أبو الناس</h3><p>بروفة عام 2018، ثم أغنيتا «وطني» (2019) و«سودانية» (2020) مع المغنية السودانية.</p></div></li>
+<li class="tl"><time>اليوم</time><div><h3>خبير في شؤون السودان</h3><p>مدرج لدى رابطة ILPA خبيرًا في شؤون السودان. أدلى بشهادته في قضايا إرشادية بريطانية بشأن دارفور والأقباط، وهاتفيًا أمام محاكم لجوء أمريكية.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="work">
+    <div class="wrap">
+      <h2>أين ظهر عمله</h2>
+      <div class="cols">
+        <div><h3>كتب لصالح</h3><ul><li>منظمة مناهضة الرق الدولية</li><li>المادة 19</li><li>إندكس أون سنسورشيب</li><li>مجموعة حقوق الأقليات</li><li>موقع برنامج اللاجئين بجامعة أكسفورد</li><li>لجنة المحامين الأمريكية لحقوق الإنسان</li><li>فريموز (المؤتمر العالمي للموسيقى والرقابة)</li></ul></div>
+        <div><h3>قدّم إحاطات إلى</h3><ul><li>برنامج الأمم المتحدة للبيئة</li><li>ريد آر</li><li>أطباء بلا حدود</li><li>وزارة الدفاع البريطانية</li><li>أعضاء في البرلمان الأوروبي</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>اقرأه بكلماته هو</h2>
+      <div class="btns"><a class="btn primary" href="story-ar.html">قصته</a><a class="btn ghost" href="article-ar.html">كتاباته</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>صور من الأرشيف الشخصي لبيتر.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
+  b.addEventListener('click',function(){
+    var o=n.classList.toggle('open');
+    b.setAttribute('aria-expanded',o);
+    b.textContent=o?'إغلاق':'القائمة';
+  });
+})();
+</script>
+</body>
+</html>
