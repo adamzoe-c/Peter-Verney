@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music and Afriscape</title>
+<meta name="description" content="Songs with the Sudanese singer Shurooq Abu El-Nas and Peter Verney’s Afriscape podcast of field recordings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17150f; --paper:#f3f2ec; --nile:#1f4a3d; --ochre:#d08a2e; --red:#b3261e; --muted:#5c5a50;
+  --serif:"Fraunces", Georgia, "Times New Roman", serif;
+  --sans:"Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:1.0625rem;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+
+/* ---------- header ---------- */
+/* language rectangles */
+.lang{display:flex;gap:.5rem;margin-inline-start:1.5rem}
+.lang a{display:block;line-height:0;border-radius:3px;border:2px solid rgba(255,255,255,.55);overflow:hidden}
+.lang a[aria-current="true"]{border-color:var(--ochre)}
+.lang a:hover{border-color:#fff}
+.lang img{width:36px;height:24px;object-fit:cover}
+
+/* honour section */
+.honour .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.honour img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:6px}
+.honour h2{margin-bottom:1.1rem}
+.honour p+p{margin-top:1rem}
+
+.site-header{position:absolute;inset:0 0 auto 0;z-index:10;color:#fff}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:1.25rem}
+.brand{font-family:var(--serif);font-size:1.25rem;text-decoration:none;font-weight:600}
+.nav ul{display:flex;gap:1.75rem;list-style:none}
+.nav a{text-decoration:none;font-size:.95rem;font-weight:500;padding-block:.35rem;border-bottom:2px solid transparent}
+.nav a:hover,.nav a[aria-current="page"]{border-color:var(--ochre)}
+.menu-btn{display:none;background:rgba(23,21,15,.55);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:.5rem 1rem;font:inherit;font-weight:500;cursor:pointer}
+
+/* ---------- hero: text sits on the photo ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:var(--ink);color:#fff;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero-img{position:absolute;z-index:-2;top:0;right:0;height:100%;width:auto;max-width:none;aspect-ratio:3/4;object-fit:cover;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 38%);mask-image:linear-gradient(to right,transparent 0,#000 38%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(23,21,15,.88) 0,rgba(23,21,15,.35) 38%,rgba(23,21,15,0) 62%)}
+.hero-text{padding-block:clamp(2rem,8vh,5rem);max-width:36rem}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(3rem,7.5vw,6rem);line-height:1;letter-spacing:-.02em}
+.hero .lead{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.3;margin-top:1.1rem;color:#f1e6cf}
+.hero .sub{margin-top:1rem;max-width:30rem;color:#e6e3d8}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--ochre)}
+.btn.primary{background:var(--ochre);color:var(--ink)}
+.btn.primary:hover{background:#e29a3c}
+.btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.flagbar{position:absolute;left:0;right:0;bottom:0;height:6px;display:flex}
+.flagbar i{flex:1}.flagbar i:nth-child(1){background:var(--red)}.flagbar i:nth-child(2){background:#fff}.flagbar i:nth-child(3){background:#000}.flagbar i:nth-child(4){background:#1b7a3f}
+
+/* ---------- facts + intro ---------- */
+section{padding-block:clamp(3rem,8vw,5.5rem)}
+.facts{background:var(--nile);color:#fff;padding-block:1.75rem}
+.facts ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.facts li{font-size:.95rem;line-height:1.4;color:#dbe6df;border-inline-start:3px solid var(--ochre);padding-inline-start:.9rem}
+.facts strong{display:block;font-family:var(--serif);font-size:1.6rem;font-weight:600;color:#fff}
+.intro .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,4vw,2.75rem);line-height:1.12;letter-spacing:-.01em}
+.intro p{max-width:40rem}.intro p+p{margin-top:1rem}
+
+/* ---------- quote ---------- */
+.quote{background:var(--ink);color:#fff;text-align:center}
+.quote blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,4vw,2.75rem);line-height:1.25;max-width:46rem;margin-inline:auto}
+.quote cite{display:block;margin-top:1.25rem;font-style:normal;color:#d9c9a3;font-size:.95rem}
+
+/* ---------- explore cards ---------- */
+.explore h2{margin-bottom:2rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{display:flex;flex-direction:column;background:#fff;text-decoration:none;border:1px solid #d9d8cf;border-radius:6px;overflow:hidden;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--ochre)}
+.card .thumb{aspect-ratio:4/3;width:100%;object-fit:cover;background:var(--nile)}
+.card .block{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:1.25rem;text-align:center;font-family:var(--serif);font-size:1.5rem;line-height:1.2;color:#fff;background:var(--nile)}
+.card .block.dark{background:var(--ink)}
+.card .body{padding:1.1rem 1.25rem 1.4rem}
+.card h3{font-family:var(--serif);font-size:1.35rem;font-weight:600;line-height:1.2}
+.card p{margin-top:.4rem;color:var(--muted);font-size:.97rem}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#bdb9ab;padding-block:2rem;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ---------- tablet + mobile ---------- */
+@media (max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .facts ul{grid-template-columns:repeat(2,1fr)}
+  .intro .wrap,.honour .wrap{grid-template-columns:1fr}
+  .honour img{aspect-ratio:4/3}
+}
+@media (max-width:760px){
+  .menu-btn{display:inline-block;margin-inline-start:.75rem}
+  .lang{margin-inline-start:auto}
+  .lang img{width:32px;height:21px}
+  .nav{position:absolute;top:100%;left:0;right:0;background:rgba(23,21,15,.96);display:none;padding:.5rem 1.25rem 1.25rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.25rem}
+  .nav a{display:block;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:1.05rem}
+  .hero-img{width:100%;height:100%;aspect-ratio:auto;object-position:30% 0;-webkit-mask-image:none;mask-image:none}
+  .hero::after{background:linear-gradient(to top,rgba(23,21,15,.96) 0,rgba(23,21,15,.82) 24%,rgba(23,21,15,0) 50%,rgba(23,21,15,.35) 100%)}
+  .hero-text{padding-top:0;padding-bottom:2rem}
+  .hero h1{font-size:clamp(2.4rem,11vw,3.2rem)}
+  .hero .lead{font-size:1.1rem;margin-top:.6rem}
+  .hero .sub{display:none}
+  .btns{gap:.6rem;margin-top:1.1rem;flex-wrap:nowrap}
+  .btn{flex:1 1 0;text-align:center;padding:.8rem .5rem;font-size:.95rem}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+
+/* music page */
+.hero.plain{background:linear-gradient(155deg,#17150f 0,#17150f 45%,#1f4a3d 130%)}
+.hero.short{min-height:60vh;min-height:60svh}
+.sec{padding-block:clamp(2.5rem,7vw,4.5rem)}
+.sec>.wrap>p.intro{max-width:42rem;margin-top:1rem}
+.songs{list-style:none;margin-top:2rem;display:grid;gap:1rem}
+.song{display:grid;grid-template-columns:5.5rem 1fr;gap:1.25rem;align-items:start;background:#fff;border:1px solid #d9d8cf;border-radius:6px;padding:1.25rem}
+.song .yr{font-family:var(--serif);font-weight:600;font-size:2rem;line-height:1;color:var(--ochre)}
+.song h3,.ep h3{font-family:var(--serif);font-size:1.4rem;font-weight:600;line-height:1.25}
+.song p{margin-top:.4rem;color:var(--ink)}
+.song .credit{font-size:.9rem;color:var(--muted);margin-top:.5rem}
+.song .btn,.ep .btn{margin-top:1rem;padding:.6rem 1.2rem;font-size:.95rem}
+.afri{background:#e8e8de}
+.eps{list-style:none;margin-top:2rem;display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.ep{background:#fff;border-radius:6px;overflow:hidden;border:1px solid #d9d8cf;display:flex;flex-direction:column}
+.ep img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--nile)}
+.ep .b{padding:1.1rem 1.25rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.ep .place{font-size:.85rem;font-weight:600;letter-spacing:.02em;color:var(--nile);margin-bottom:.3rem}
+.ep p{margin-top:.5rem;color:var(--muted);font-size:.98rem}
+.ep .btn{align-self:flex-start;margin-top:auto}
+.ep .b p:last-of-type{margin-bottom:1rem}
+.ghost-d{color:var(--ink);border-color:var(--nile)}
+.ghost-d:hover{background:rgba(31,74,61,.08)}
+.more{background:var(--ink);color:#fff}
+.more .wrap{display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.more p{color:#d9d6c8;margin-top:.4rem}
+@media (max-width:760px){.eps{grid-template-columns:1fr}.song{grid-template-columns:1fr;gap:.5rem}.hero.short{min-height:52vh;min-height:52svh}.more .btn{width:100%;text-align:center}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Peter Verney</a>
+    <div class="lang" role="group" aria-label="Language">
+      <a href="music-ar.html" hreflang="ar" lang="ar" title="العربية"><img src="ara.png" alt="العربية"></a>
+      <a href="music.html" hreflang="en" lang="en" title="English" aria-current="true"><img src="eng.png" alt="English"></a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="story.html">His story</a></li>
+        <li><a href="article.html">Writing</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="music.html" aria-current="page">Music</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero short plain">
+    <div class="wrap"><div class="hero-text">
+      <h1>Music and Afriscape</h1>
+      <p class="lead">Songs with Shurooq Abu El-Nas, and field recordings from the places Peter has lived and worked.</p>
+    </div></div>
+    <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+  <section class="sec"><div class="wrap">
+    <h2>Songs with Shurooq Abu El-Nas</h2>
+    <p class="intro">Shurooq is one of Sudan’s leading contemporary singers and a staunch defender of women’s rights. Peter has shared three of her songs on SoundCloud, from a rehearsal in a northern England living room to songs for the people of Sudan.</p>
+    <ul class="songs">
+<li class="song"><div class="yr">2019</div><div><h3>Watani (My Nation)</h3><p>A song for the people of Sudan, published on 5 April 2019.</p><p class="credit">Singer: Shurooq Abu El-Nas · Lyrics: Abdel-Qadir El-Kiteyabi · Arranger and producer: Mohammad Osmani, Arabi Studio, London</p><a class="btn primary" target="_blank" rel="noopener" href="https://on.soundcloud.com/jmfW8Drg3fQ5ZBArOm">Listen on SoundCloud</a></div></li>
+<li class="song"><div class="yr">2020</div><div><h3>Sudaniya</h3><p>A song of pride and encouragement for the Sudanese people, with words by the Sudanese poet al-Halengy. Published on 14 October 2020.</p><p class="credit">Singer: Shurooq Abu El-Nas</p><a class="btn primary" target="_blank" rel="noopener" href="https://on.soundcloud.com/5Lx4g5XQn3f3l71cci">Listen on SoundCloud</a></div></li>
+<li class="song"><div class="yr">2018</div><div><h3>Aheb el leil (rehearsal)</h3><p>A rehearsal of Shurooq’s hit song, recorded in a living room in northern England on 13 October 2018.</p><p class="credit">Singer: Shurooq Abu El-Nas</p><a class="btn primary" target="_blank" rel="noopener" href="https://on.soundcloud.com/khukh4pz66nleqNNJC">Listen on SoundCloud</a></div></li>
+    </ul>
+  </div></section>
+  <section class="sec afri"><div class="wrap">
+    <h2>Afriscape</h2>
+    <p class="intro">Afriscape is Peter’s podcast of field recordings and archive tapes: music made around a fire, on a beach, in a kitchen. Here are four episodes, with photographs from his own archive.</p>
+    <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://www.podomatic.com/podcasts/afriscape">Open the podcast</a></div>
+    <ul class="eps">
+<li class="ep"><img src="abene-beach.jpg" alt="Photo: a man resting on a sandy beach with a thatched hut behind him." loading="lazy" onerror="this.style.display='none'"><div class="b"><div class="place">Abene beach, Casamance · December 2008</div><h3>Abene freestyle on the beach</h3><p>Get off that beach and back into town. The Undercover Hippy’s last number before the sun goes down and the festival resumes.</p><a class="btn ghost ghost-d" target="_blank" rel="noopener" href="https://www.podomatic.com/podcasts/afriscape/episodes/2009-06-11T09_43_34-07_00">Play the episode</a></div></li>
+<li class="ep"><img src="kartong-fireside.jpg" alt="Photo: people dancing around a fire at night." loading="lazy" onerror="this.style.display='none'"><div class="b"><div class="place">The Flying V, Kartong, the Gambia · April 2009</div><h3>Bam bam / Murder She Wrote</h3><p>At the farewell fireside party in the bush, Joe hands the vocals to MCBilly and Titi, who rides the reggae rhythm in Guinea-Conakry style. All done with an acoustic guitar, a loop station and a practice amp.</p><a class="btn ghost ghost-d" target="_blank" rel="noopener" href="https://www.podomatic.com/podcasts/afriscape/episodes/2009-06-11T15_48_20-07_00">Play the episode</a></div></li>
+<li class="ep"><img src="omdurman-women.jpg" alt="Photo: three smiling women sitting together in a room." loading="lazy" onerror="this.style.display='none'"><div class="b"><div class="place">Omdurman, Sudan · 1985</div><h3>Omdurman Women’s Kitchen</h3><p>Nawwal, Lena and the women at Beyt el Mal run through the daloka songs of the day, just before the overthrow of Numeiri.</p><a class="btn ghost ghost-d" target="_blank" rel="noopener" href="https://www.podomatic.com/podcasts/afriscape/episodes/2008-08-08T15_43_35-07_00">Play the episode</a></div></li>
+<li class="ep"><img src="khartoum-north.jpg" alt="Photo: a sunlit room with an iron cot and a portrait on the wall." loading="lazy" onerror="this.style.display='none'"><div class="b"><div class="place">Khartoum North · 1982</div><h3>Senna ya Walad</h3><p>One of the Sudanese women’s songs in circulation in the early 1980s, popularised by Nasra.</p><a class="btn ghost ghost-d" target="_blank" rel="noopener" href="https://www.podomatic.com/podcasts/afriscape/episodes/2008-08-08T16_01_18-07_00">Play the episode</a></div></li>
+    </ul>
+  </div></section>
+  <section class="more"><div class="wrap">
+    <div><h2>More on SoundCloud</h2><p>Peter’s full SoundCloud profile has all of his recordings.</p></div>
+    <a class="btn primary" target="_blank" rel="noopener" href="https://on.soundcloud.com/T5Ki5Nw0z8nsflygTm">Open his SoundCloud profile</a>
+  </div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Photographs from Peter’s personal archive.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
+  b.addEventListener('click',function(){
+    var o=n.classList.toggle('open');
+    b.setAttribute('aria-expanded',o);
+    b.textContent=o?'Close':'Menu';
+  });
+})();
+</script>
+</body>
+</html>
