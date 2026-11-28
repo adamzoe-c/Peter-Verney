@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1977: Out Raw to Sudan</title>
+<meta name="description" content="In Peter Verney’s own words: how a newspaper advert led a 22-year-old teacher to Khartoum in 1977.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17150f; --paper:#f3f2ec; --nile:#1f4a3d; --ochre:#d08a2e; --red:#b3261e; --muted:#5c5a50;
+  --serif:"Fraunces", Georgia, "Times New Roman", serif;
+  --sans:"Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:1.0625rem;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+
+/* ---------- header ---------- */
+/* language rectangles */
+.lang{display:flex;gap:.5rem;margin-inline-start:1.5rem}
+.lang a{display:block;line-height:0;border-radius:3px;border:2px solid rgba(255,255,255,.55);overflow:hidden}
+.lang a[aria-current="true"]{border-color:var(--ochre)}
+.lang a:hover{border-color:#fff}
+.lang img{width:36px;height:24px;object-fit:cover}
+
+/* honour section */
+.honour .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.honour img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:6px}
+.honour h2{margin-bottom:1.1rem}
+.honour p+p{margin-top:1rem}
+
+.site-header{position:absolute;inset:0 0 auto 0;z-index:10;color:#fff}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:1.25rem}
+.brand{font-family:var(--serif);font-size:1.25rem;text-decoration:none;font-weight:600}
+.nav ul{display:flex;gap:1.75rem;list-style:none}
+.nav a{text-decoration:none;font-size:.95rem;font-weight:500;padding-block:.35rem;border-bottom:2px solid transparent}
+.nav a:hover,.nav a[aria-current="page"]{border-color:var(--ochre)}
+.menu-btn{display:none;background:rgba(23,21,15,.55);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:.5rem 1rem;font:inherit;font-weight:500;cursor:pointer}
+
+/* ---------- hero: text sits on the photo ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:var(--ink);color:#fff;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero-img{position:absolute;z-index:-2;top:0;right:0;height:100%;width:auto;max-width:none;aspect-ratio:3/4;object-fit:cover;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 38%);mask-image:linear-gradient(to right,transparent 0,#000 38%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(23,21,15,.88) 0,rgba(23,21,15,.35) 38%,rgba(23,21,15,0) 62%)}
+.hero-text{padding-block:clamp(2rem,8vh,5rem);max-width:36rem}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(3rem,7.5vw,6rem);line-height:1;letter-spacing:-.02em}
+.hero .lead{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.3;margin-top:1.1rem;color:#f1e6cf}
+.hero .sub{margin-top:1rem;max-width:30rem;color:#e6e3d8}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--ochre)}
+.btn.primary{background:var(--ochre);color:var(--ink)}
+.btn.primary:hover{background:#e29a3c}
+.btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.flagbar{position:absolute;left:0;right:0;bottom:0;height:6px;display:flex}
+.flagbar i{flex:1}.flagbar i:nth-child(1){background:var(--red)}.flagbar i:nth-child(2){background:#fff}.flagbar i:nth-child(3){background:#000}.flagbar i:nth-child(4){background:#1b7a3f}
+
+/* ---------- facts + intro ---------- */
+section{padding-block:clamp(3rem,8vw,5.5rem)}
+.facts{background:var(--nile);color:#fff;padding-block:1.75rem}
+.facts ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.facts li{font-size:.95rem;line-height:1.4;color:#dbe6df;border-inline-start:3px solid var(--ochre);padding-inline-start:.9rem}
+.facts strong{display:block;font-family:var(--serif);font-size:1.6rem;font-weight:600;color:#fff}
+.intro .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,4vw,2.75rem);line-height:1.12;letter-spacing:-.01em}
+.intro p{max-width:40rem}.intro p+p{margin-top:1rem}
+
+/* ---------- quote ---------- */
+.quote{background:var(--ink);color:#fff;text-align:center}
+.quote blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,4vw,2.75rem);line-height:1.25;max-width:46rem;margin-inline:auto}
+.quote cite{display:block;margin-top:1.25rem;font-style:normal;color:#d9c9a3;font-size:.95rem}
+
+/* ---------- explore cards ---------- */
+.explore h2{margin-bottom:2rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{display:flex;flex-direction:column;background:#fff;text-decoration:none;border:1px solid #d9d8cf;border-radius:6px;overflow:hidden;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--ochre)}
+.card .thumb{aspect-ratio:4/3;width:100%;object-fit:cover;background:var(--nile)}
+.card .block{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:1.25rem;text-align:center;font-family:var(--serif);font-size:1.5rem;line-height:1.2;color:#fff;background:var(--nile)}
+.card .block.dark{background:var(--ink)}
+.card .body{padding:1.1rem 1.25rem 1.4rem}
+.card h3{font-family:var(--serif);font-size:1.35rem;font-weight:600;line-height:1.2}
+.card p{margin-top:.4rem;color:var(--muted);font-size:.97rem}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#bdb9ab;padding-block:2rem;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ---------- tablet + mobile ---------- */
+@media (max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .facts ul{grid-template-columns:repeat(2,1fr)}
+  .intro .wrap,.honour .wrap{grid-template-columns:1fr}
+  .honour img{aspect-ratio:4/3}
+}
+@media (max-width:760px){
+  .menu-btn{display:inline-block;margin-inline-start:.75rem}
+  .lang{margin-inline-start:auto}
+  .lang img{width:32px;height:21px}
+  .nav{position:absolute;top:100%;left:0;right:0;background:rgba(23,21,15,.96);display:none;padding:.5rem 1.25rem 1.25rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.25rem}
+  .nav a{display:block;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:1.05rem}
+  .hero-img{width:100%;height:100%;aspect-ratio:auto;object-position:30% 0;-webkit-mask-image:none;mask-image:none}
+  .hero::after{background:linear-gradient(to top,rgba(23,21,15,.96) 0,rgba(23,21,15,.82) 24%,rgba(23,21,15,0) 50%,rgba(23,21,15,.35) 100%)}
+  .hero-text{padding-top:0;padding-bottom:2rem}
+  .hero h1{font-size:clamp(2.4rem,11vw,3.2rem)}
+  .hero .lead{font-size:1.1rem;margin-top:.6rem}
+  .hero .sub{display:none}
+  .btns{gap:.6rem;margin-top:1.1rem;flex-wrap:nowrap}
+  .btn{flex:1 1 0;text-align:center;padding:.8rem .5rem;font-size:.95rem}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+
+/* story page */
+.hero.plain{background:linear-gradient(155deg,#17150f 0,#17150f 45%,#1f4a3d 130%)}
+.hero.short{min-height:60vh;min-height:60svh}
+.story{padding-block:clamp(2rem,6vw,4rem)}
+.story .wrap{max-width:46rem}
+.story h2{margin-top:clamp(2.5rem,7vw,4rem);margin-bottom:1rem;padding-top:1rem;border-top:3px solid var(--ochre);font-size:clamp(1.6rem,3.5vw,2.2rem)}
+.story h2:first-child{margin-top:0}
+.story p{font-size:1.15rem;line-height:1.75;margin-top:1rem}
+.story figure{margin:1.75rem auto;max-width:26rem}
+.story figure img{width:100%;border:1px solid #cfcbbd;border-radius:4px;background:#fff}
+.story figcaption{margin-top:.6rem;font-size:.92rem;color:var(--muted);line-height:1.5}
+.story blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,3.6vw,2.2rem);line-height:1.3;color:var(--nile);margin:2rem 0;padding-inline-start:1.25rem;border-inline-start:4px solid var(--ochre)}
+.vocab{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin:1.25rem 0}
+.vocab li{background:#fff;border:1px solid #d9d8cf;border-radius:6px;padding:.7rem .8rem;line-height:1.25}
+.vocab b{display:block;font-family:var(--serif);font-size:1.25rem;font-weight:600;color:var(--nile)}
+.vocab span{font-size:.88rem;color:var(--muted)}
+.cta{background:var(--nile);color:#fff}
+.cta .wrap{max-width:1120px;display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+@media (max-width:700px){.vocab{grid-template-columns:repeat(2,1fr)}.hero.short{min-height:52vh;min-height:52svh}.cta .btns{width:100%}}
+[dir="rtl"] .story blockquote{font-style:normal}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Peter Verney</a>
+    <div class="lang" role="group" aria-label="Language">
+      <a href="story-ar.html" hreflang="ar" lang="ar" title="العربية"><img src="ara.png" alt="العربية"></a>
+      <a href="story.html" hreflang="en" lang="en" title="English" aria-current="true"><img src="eng.png" alt="English"></a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="story.html" aria-current="page">His story</a></li>
+        <li><a href="article.html">Writing</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero short plain">
+    <div class="wrap"><div class="hero-text">
+      <h1>1977: Out Raw to Sudan</h1>
+      <p class="lead">In Peter’s own words: how a newspaper advert led a 22-year-old teacher to Khartoum.</p>
+    </div></div>
+    <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+  <section class="story"><div class="wrap">
+<h2>The advert</h2>
+<p>August 1977. The day news broke of the death of Elvis, I was boarding a plane to Khartoum after following up this advert in the Guardian.</p>
+<figure><img src="guardian-ad.jpg" alt="Newspaper advert: the Sudanese Ministry of Education needs teachers of English for its higher secondary schools"><figcaption>The advert Peter answered. The Sudanese Ministry of Education needed teachers of English for its higher secondary schools, on a modest salary at local rates, with applications through the Sudan Cultural Council in London.</figcaption></figure>
+<p>Helen and I had friends who had done the same in 1976, survived, and made Sudan sound attractive.</p>
+<blockquote>Life-changing decision, not regretted.</blockquote>
+<h2>Sent out raw</h2>
+<p>That year, our hosts bussed us to accommodation at Shambat Agricultural College, where they fed us guava jam and feta with camel’s-foot bread. We shuttled for days to the Ministry of Education while paperwork was sorted out and schools allocated, hanging out under neem trees.</p>
+<p>The nearby roundabout, with a cut-out steel tribute to Numeiri’s revolution (bloke with a spanner), was patrolled by a man in military headgear, tattered khaki and white beard. He was collecting government stamps on a document. Not alone in having lost his mind to bureaucracy.</p>
+<p>In ’76, my friends arrived in Khartoum while a curfew was in force and had to be scooped off the streets by helpful strangers to avoid trouble. In Atbara, their only “political” problem was being accused of spying by the school snitch, on the basis of their owning a pocket calculator.</p>
+<p>In later years, teachers were given briefing sessions in the UK before being sent to Sudan. But our batch was sent out raw and even more naive, to places where Sudanese hospitality and tolerance were often key to our survival.</p>
+<h2>A network of teachers</h2>
+<p>The teachers dispatched to often far-flung places made a kind of network, sharing information and giving other teachers somewhere to head for when visiting new towns. We acquired a common vocabulary:</p>
+<ul class="vocab" aria-label="A shared vocabulary"><li><b>moya</b><span>water</span></li><li><b>akul</b><span>food</span></li><li><b>angareib</b><span>rope bed</span></li><li><b>nuum</b><span>sleep</span></li><li><b>wain</b><span>where</span></li><li><b>bukra</b><span>tomorrow</span></li><li><b>inshallah</b><span>God willing</span></li><li><b>maafi</b><span>none, nothing</span></li></ul>
+<p>Many got bicycles, and some, at least for a while, obtained donkeys. (Better for getting up Jebel Marra.)</p>
+<h2>Learning the ropes</h2>
+<p>Early on, we learned that the cup under the zeer is not the one you drink from, as well as what the plastic teapot is for, and why washing is better than just wiping.</p>
+<p>In the suk we tasted our first smoothies, choosing from ranks of kiosks with blenders and piles of fruit. Long before the word itself was invented, and before the concept arrived in the UK. We learned to ask for less sugar, mind. The Sudanese sweet tooth was a shock at first.</p>
+<p>Falafel (taamiya) was another novelty, and along with fuul [fava beans] and addas [lentils] we met the concept of toppings before salad bars were heard of back home. And the joy of sesame. Even if less perilous than being diabetic, it was hard to be vegetarian. Meat ruled.</p>
+<p>Our first encounters with heat exhaustion and hydration awareness. Water wasn’t widely sold in bottles, but we learned to respect the heat, and knocked back gallons of lemon and orange.</p>
+<p>Settling into a morning routine of a Turkish-style coffee and a bowl of yogurt before school, I’d arrive to find the cook cleaning sheep’s guts for Um Fitfit, a key player in the teachers’ breakfast. Good for hangovers, I was told later. And worms, I thought. Bi sahatkum.</p>
+<p>Sorry to bring that into a jolly bit about food. I’m trying to keep this stuff light. Plenty of darkness followed, but at 22 I was mainly positive.</p>
+<h2>Ali and Halima</h2>
+<p>Invitations to visit students’ families could feel like being sized up for marriage: offered Pepsi or Mirinda, sitting on their best upholstery with the clear PVC still on it.</p>
+<p>Others, bless them, had the knack of putting us at ease. Ali and Halima were a couple I returned to and became friends with. I’d find my way dustily across town to their roundhouse after school and be offered a shower, fresh jellabiya, cold drink and a bed to take my full rest.</p>
+<p>I could snooze for a bit, wake up and contemplate the geometry of wooden branches holding up the thatched roof, with the sound of Ali and Halima chatting drifting in from the compound outside, with sheep and chickens bibbling along. Then I’d join them to talk under the stars.</p>
+<p>I learned they had lost two children to sickness, and were now childless. Ali had not married again, as I realised some men would. Instead the couple had bonded more strongly. Their devotion shone through. And their animals were treated more affectionately than usual, too.</p>
+<h2>In the classroom</h2>
+<p>Teaching classes of more than 35 at Salamabi Girls’ Higher Secondary, after being assigned rather unusually to a girls’ school, was a bit like learning to act. Project the voice, command attention, keep them amused but not so they lose the plot. Some memorably strong characters, that lot.</p>
+<p>To this white boy, many of my new pupils looked like stars from Tamla Motown (there was a Tammi Tyrell and an Aretha Franklin, a Supreme or two) or my reggae collection. With attitudes to match: some clearly didn’t fit the stereotype of docility and subservience we get fed.</p>
+<blockquote>My girls were “Verney girls”, to paraphrase Miss Jean Brodie.</blockquote>
+<p>I encouraged them to question and think for themselves.</p>
+<p>In among the braided and plaited hairstyles were varying lengths of Afro. Most kept them flattened under white shawls at school, but the Afro-combs would be brought out to fluff them up at home or among friends. Young men, too, notably Mohamed Abbas, who emulated Jimi Hendrix.</p>
+<h2>Mohamed Abbas and the tea-chest amps</h2>
+<p>Mohamed Abbas’ dad had a shoe shop, the sort where you could also get new tops nailed to old soles. Shoes took a beating from sweat and dust, and 70s-style plastic soles were chunky, so it made sense to reuse them. Mohamed went several steps further, and built his own guitars.</p>
+<p>He bought strings, pickups and tuning keys in Khartoum, and built bodies for lead and bass guitars, for himself and his 17-year-old brother. They plugged into an old Korean amplifier and speakers in reinforced tea chests. His 13-year-old brother played an old drumkit, fitted with goatskins.</p>
+<p>Flip-flops were for home unless you were poor, but I was blind to etiquette and interviewed Vice President Abel Alier in mine.</p>
+  </div></section>
+  <section class="cta"><div class="wrap">
+    <h2>There is more to hear</h2>
+    <div class="btns"><a class="btn primary" href="article.html">His writing</a><a class="btn ghost" href="music.html">Music</a></div>
+  </div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Photographs from Peter’s personal archive.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
+  b.addEventListener('click',function(){
+    var o=n.classList.toggle('open');
+    b.setAttribute('aria-expanded',o);
+    b.textContent=o?'Close':'Menu';
+  });
+})();
+</script>
+</body>
+</html>
