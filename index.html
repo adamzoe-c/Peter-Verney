@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>(function(){var l='en';try{var m=location.search.match(/[?&]lang=(ar|en)/);if(m){l=m[1];localStorage.setItem('pv-lang',l)}else{l=localStorage.getItem('pv-lang')||'en'}}catch(e){}if(l!=='ar')l='en';var d=document.documentElement;d.lang=l;d.dir=l==='ar'?'rtl':'ltr'})();</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Peter Verney: A life with Sudan</title>
@@ -54,7 +56,7 @@ a{color:inherit}
 .hero .lead{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.3;margin-top:1.1rem;color:#f1e6cf}
 .hero .sub{margin-top:1rem;max-width:30rem;color:#e6e3d8}
 .btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
-.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--ochre)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:600;padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--ochre)}
 .btn.primary{background:var(--ochre);color:var(--ink)}
 .btn.primary:hover{background:#e29a3c}
 .btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
@@ -77,6 +79,13 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,4vw,2.75rem);
 .quote blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,4vw,2.75rem);line-height:1.25;max-width:46rem;margin-inline:auto}
 .quote cite{display:block;margin-top:1.25rem;font-style:normal;color:#d9c9a3;font-size:.95rem}
 
+/* book band */
+.book{background:var(--ink);color:#fff}
+.book .wrap{display:grid;grid-template-columns:minmax(0,17rem) 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.book img{width:100%;border-radius:3px;box-shadow:0 12px 34px rgba(0,0,0,.5)}
+.book .kick{color:#d9c9a3;font-weight:600;margin:.5rem 0 1rem}
+.book p{max-width:36rem}
+@media (max-width:700px){.book .wrap{grid-template-columns:1fr}.book img{max-width:15rem}}
 /* ---------- explore cards ---------- */
 .explore h2{margin-bottom:2rem}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
@@ -121,19 +130,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   .grid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+/* ---------- RTL ---------- */
+[dir="rtl"] body{line-height:1.85}
+[dir="rtl"] h1,[dir="rtl"] h2{letter-spacing:0;line-height:1.3}
+[dir="rtl"] .hero h1{line-height:1.2}
+[dir="rtl"] .quote blockquote{font-style:normal}
+@media (min-width:761px){
+  [dir="rtl"] .hero-img{right:auto;left:0;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 38%);mask-image:linear-gradient(to left,transparent 0,#000 38%)}
+}
+
+
+/* language switching (both languages live in this one file) */
+.L.ar{display:none}
+html[lang="ar"] .L.en{display:none}
+html[lang="ar"] .L.ar{display:block}
+html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto Naskh Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+<div class="L en">
 
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">Peter Verney</a>
     <div class="lang" role="group" aria-label="Language">
-      <a href="index-ar.html" hreflang="ar" lang="ar" title="العربية"><img src="ara.png" alt="العربية"></a>
-      <a href="index.html" hreflang="en" lang="en" title="English" aria-current="true"><img src="eng.png" alt="English"></a>
+      <a href="?lang=ar" hreflang="ar" lang="ar" title="العربية"><img src="ara.png" alt="العربية"></a>
+      <a href="?lang=en" hreflang="en" lang="en" title="English" aria-current="true"><img src="eng.png" alt="English"></a>
     </div>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-    <nav class="nav" id="nav" aria-label="Main">
+    <button class="menu-btn" data-open="Menu" data-close="Close" type="button" aria-expanded="false" aria-controls="nav-en">Menu</button>
+    <nav class="nav" id="nav-en" aria-label="Main">
       <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -198,9 +224,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
       <img src="image.jpg" alt="Peter holding a hand-drawn map" loading="lazy">
       <div>
         <h2>A website honouring Peter Verney and his incredible work</h2>
-        <p>For nearly fifty years Peter has worked to make Sudan understood, from teaching English in 1977 to supporting more than 1,200 Sudanese asylum cases in courts since 1999.</p>
-        <p>He edited the Sudan Update news digest, wrote the first book on oil and conflict in Sudan, coordinated the Minority Rights Group's report on Sudan's minorities, and advised the House of Commons on Darfur in 2005. He has also briefed the UN Environment Programme, Médecins Sans Frontières, the UK Ministry of Defence and Members of the European Parliament.</p>
-        <p>He listens as well as writes. His Afriscape podcast and his work with the singer Shurooq Abu El-Nas keep the songs and voices of the people he has met alive. This site brings that work together in one place.</p>
+        <p>Peter has made a great deal along the way: reports, articles, recordings, photographs and stories. This website brings it together in one place, so that it can be read, heard and shared.</p>
+        <p>Start with his own account of arriving in 1977, read the reports on Sudan’s oil and its minorities, or listen to the songs and field recordings he has gathered.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="book">
+    <div class="wrap">
+      <img src="raising-the-stakes.jpg" alt="Cover of Raising the Stakes: Oil and Conflict in Sudan, a Sudan Update report by Peter Verney" loading="lazy">
+      <div>
+        <h2>Raising the Stakes</h2>
+        <p class="kick">Oil and Conflict in Sudan · Sudan Update, 1999</p>
+        <p>Peter’s report on oil and the war, described as the first book to deal with oil and conflict in Sudan. It argues that oil is not a side issue but one of the drivers of the conflict.</p>
+        <div class="btns"><a class="btn primary" href="article.html">About the book</a></div>
       </div>
     </div>
   </section>
@@ -218,7 +255,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
           <div class="body"><h3>His story</h3><p>1977: out to Sudan, in his own words.</p></div>
         </a>
         <a class="card" href="article.html">
-          <div class="block">Raising the Stakes</div>
+          <img class="thumb" src="raising-the-stakes.jpg" alt="Cover of Raising the Stakes: Oil and Conflict in Sudan" loading="lazy" style="object-position:50% 20%">
           <div class="body"><h3>Writing</h3><p>Books, reports and articles on oil, minorities and Darfur.</p></div>
         </a>
         <a class="card" href="work.html">
@@ -230,7 +267,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
           <div class="body"><h3>Music and Afriscape</h3><p>Songs with Shurooq Abu El-Nas and his podcast of field recordings.</p></div>
         </a>
         <a class="card" href="gallery.html">
-          <img class="thumb" src="rally-flag.jpg" alt="A woman in a black coat holding a Sudanese flag outside iron gates" loading="lazy">
+          <img class="thumb" src="rally-flag.jpg" alt="Shurooq Abu El-Nas holding a Sudanese flag outside iron gates" loading="lazy">
           <div class="body"><h3>Gallery</h3><p>Photographs from Sudan and beyond.</p></div>
         </a>
       </div>
@@ -245,13 +282,172 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   </div>
 </footer>
 
+</div>
+<div class="L ar">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">بيتر فيرني</a>
+    <div class="lang" role="group" aria-label="Language">
+      <a href="?lang=ar" hreflang="ar" lang="ar" title="العربية" aria-current="true"><img src="ara.png" alt="العربية"></a>
+      <a href="?lang=en" hreflang="en" lang="en" title="English"><img src="eng.png" alt="English"></a>
+    </div>
+    <button class="menu-btn" data-open="القائمة" data-close="إغلاق" type="button" aria-expanded="false" aria-controls="nav-ar">القائمة</button>
+    <nav class="nav" id="nav-ar" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+        <li><a href="about.html">عن بيتر</a></li>
+        <li><a href="story.html">قصته</a></li>
+        <li><a href="article.html">كتاباته</a></li>
+        <li><a href="work.html">عمله</a></li>
+        <li><a href="music.html">الموسيقى</a></li>
+        <li><a href="gallery.html">المعرض</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <img class="hero-img" src="hero.jpg" alt="بيتر فيرني مبتسمًا وهو جاثٍ على أرض رملية داخل كوخ من القش، يمسك كوبًا صغيرًا من القرع بجانب أوانٍ فخارية">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>بيتر فيرني</h1>
+        <p class="lead">معلّم وعامل إغاثة ومحرّر وخبير: حياة كرّسها لفهم السودان.</p>
+        <p class="sub">منذ أغسطس 1977 وهو يعمل في الشؤون السودانية وعليها. هذه قصته وكتاباته والناس الذين صنعوا مسيرته.</p>
+        <div class="btns">
+          <a class="btn primary" href="story.html">اقرأ قصته</a>
+          <a class="btn ghost" href="about.html">عن بيتر</a>
+        </div>
+      </div>
+    </div>
+    <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <div class="facts">
+    <div class="wrap">
+      <ul>
+        <li><strong>1977</strong>وصل إلى السودان لتدريس اللغة الإنجليزية</li>
+        <li><strong>1989</strong>صدور نشرة «سودان أبديت» التي تولّى بيتر تحريرها لاحقًا</li>
+        <li><strong>2005</strong>مستشار في شأن دارفور لدى مجلس العموم البريطاني</li>
+        <li><strong>+1200</strong>قضية لجوء سودانية قدّم لها العون منذ عام 1999</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="intro">
+    <div class="wrap">
+      <h2>قرابة خمسين عامًا من الإصغاء إلى السودان ومساعدة الآخرين على سماعه.</h2>
+      <div>
+        <p>ذهب بيتر فيرني إلى السودان وهو في الثانية والعشرين ليدرّس الإنجليزية، ولم يتوقف عن العمل على شؤون البلاد. عمل معلّمًا ومحاضرًا وعاملًا في الإغاثة والتنمية وباحثًا وصحفيًا.</p>
+        <p>ألّف أول كتاب عن النفط والنزاع في السودان، وأشرف على تحرير تقرير مجموعة حقوق الأقليات عن أقليات البلاد، وقدّم إحاطات لبرنامج الأمم المتحدة للبيئة ومنظمة أطباء بلا حدود ووزارة الدفاع البريطانية وأعضاء في البرلمان الأوروبي.</p>
+        <p>وإلى جانب الإحاطات، سجّل أصوات وأغاني الأماكن التي عاش وعمل فيها. يجمع هذا الموقع ذلك كله.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <div class="wrap">
+      <blockquote>«قرار غيّر حياتي، ولا أندم عليه.»</blockquote>
+      <cite>بيتر، عن صعوده طائرة متجهة إلى الخرطوم في أغسطس 1977</cite>
+    </div>
+  </section>
+
+  <section class="honour">
+    <div class="wrap">
+      <img src="image.jpg" alt="بيتر يحمل خريطة مرسومة باليد" loading="lazy">
+      <div>
+        <h2>موقع يكرّم بيتر فيرني وعمله الرائع</h2>
+        <p>صنع بيتر الكثير على هذا الطريق: تقارير ومقالات وتسجيلات وصورًا وحكايات. ويجمع هذا الموقع ذلك كله في مكان واحد ليُقرأ ويُسمع ويُشارك.</p>
+        <p>ابدأ بروايته هو لوصوله إلى السودان عام 1977، أو اقرأ التقارير عن نفط السودان وأقلياته، أو استمع إلى الأغاني والتسجيلات الميدانية التي جمعها.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="book">
+    <div class="wrap">
+      <img src="raising-the-stakes.jpg" alt="غلاف «رفع الرهان: النفط والنزاع في السودان»، تقرير من «سودان أبديت» لبيتر فيرني" loading="lazy">
+      <div>
+        <h2>رفع الرهان</h2>
+        <p class="kick">النفط والنزاع في السودان · سودان أبديت، 1999</p>
+        <p>تقرير بيتر عن النفط والحرب، ويوصف بأنه أول كتاب يتناول النفط والنزاع في السودان. ويحاجّ بأن النفط ليس قضية جانبية بل أحد محرّكات النزاع.</p>
+        <div class="btns"><a class="btn primary" href="article.html">عن الكتاب</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="explore">
+    <div class="wrap">
+      <h2>اكتشف عالم بيتر</h2>
+      <div class="grid">
+        <a class="card" href="about.html">
+          <img class="thumb" src="darfur-map.jpg" alt="بيتر يحمل خريطة مرسومة باليد" loading="lazy" style="object-position:50% 30%">
+          <div class="body"><h3>عن بيتر</h3><p>مسيرته منذ 1977، من الفصل الدراسي إلى قاعة المحكمة.</p></div>
+        </a>
+        <a class="card" href="story.html">
+          <img class="thumb" src="guardian-ad.jpg" alt="إعلان صحفي عن حاجة وزارة التربية السودانية إلى معلمي اللغة الإنجليزية" loading="lazy">
+          <div class="body"><h3>قصته</h3><p>1977: إلى السودان، بكلماته هو.</p></div>
+        </a>
+        <a class="card" href="article.html">
+          <img class="thumb" src="raising-the-stakes.jpg" alt="غلاف «رفع الرهان: النفط والنزاع في السودان»" loading="lazy" style="object-position:50% 20%">
+          <div class="body"><h3>كتاباته</h3><p>كتب وتقارير ومقالات عن النفط والأقليات ودارفور.</p></div>
+        </a>
+        <a class="card" href="work.html">
+          <div class="block dark">خبير في شؤون السودان</div>
+          <div class="body"><h3>عمله</h3><p>قضايا اللجوء والمثول أمام المحاكم والإحاطات.</p></div>
+        </a>
+        <a class="card" href="music.html">
+          <img class="thumb" src="omdurman-women.jpg" alt="ثلاث نساء مبتسمات يجلسن معًا في غرفة في أم درمان" loading="lazy">
+          <div class="body"><h3>الموسيقى وأفريسكيب</h3><p>أغانٍ مع شروق أبو الناس وبودكاست التسجيلات الميدانية.</p></div>
+        </a>
+        <a class="card" href="gallery.html">
+          <img class="thumb" src="rally-flag.jpg" alt="شروق أبو الناس تحمل العلم السوداني أمام بوابة حديدية" loading="lazy">
+          <div class="body"><h3>المعرض</h3><p>صور من السودان وغيره.</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>صور من الأرشيف الشخصي لبيتر.</span>
+  </div>
+</footer>
+
+</div>
 <script>
 (function(){
-  var b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
-  b.addEventListener('click',function(){
-    var o=n.classList.toggle('open');
-    b.setAttribute('aria-expanded',o);
-    b.textContent=o?'Close':'Menu';
+  var de=document.documentElement,T={en:document.title,ar:"بيتر فيرني: حياة مع السودان"};
+  function apply(l){
+    de.lang=l;de.dir=l==='ar'?'rtl':'ltr';document.title=T[l];
+    document.querySelectorAll('.lang a').forEach(function(a){
+      if(a.getAttribute('hreflang')===l)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
+    });
+  }
+  apply(de.lang);
+  document.querySelectorAll('.lang a').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();var l=a.getAttribute('hreflang');apply(l);
+      try{localStorage.setItem('pv-lang',l)}catch(x){}
+      window.scrollTo(0,0);
+    });
+  });
+  document.querySelectorAll('.menu-btn').forEach(function(b){
+    var n=b.parentNode.querySelector('.nav'),o=b.getAttribute('data-open'),c=b.getAttribute('data-close');
+    b.addEventListener('click',function(){var s=n.classList.toggle('open');b.setAttribute('aria-expanded',s);b.textContent=s?c:o;});
+  });
+  var en=document.querySelectorAll('.L.en .g img');
+  document.querySelectorAll('.L.ar .g img').forEach(function(im,i){if(en[i])im.src=en[i].src;});
+  document.querySelectorAll('.L').forEach(function(L){
+    var d=L.querySelector('dialog');if(!d||!d.showModal)return;
+    var im=d.querySelector('img'),p=d.querySelector('p');
+    L.querySelectorAll('.g button').forEach(function(b){
+      b.addEventListener('click',function(){var i=b.querySelector('img');im.src=i.src;im.alt=i.alt;p.textContent=b.getAttribute('data-cap');d.showModal();});
+    });
+    d.querySelector('.x').addEventListener('click',function(){d.close()});
+    d.addEventListener('click',function(e){if(e.target===d)d.close()});
   });
 })();
 </script>

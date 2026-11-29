@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>(function(){var l='en';try{var m=location.search.match(/[?&]lang=(ar|en)/);if(m){l=m[1];localStorage.setItem('pv-lang',l)}else{l=localStorage.getItem('pv-lang')||'en'}}catch(e){}if(l!=='ar')l='en';var d=document.documentElement;d.lang=l;d.dir=l==='ar'?'rtl':'ltr'})();</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>1977: Out Raw to Sudan</title>
@@ -54,7 +56,7 @@ a{color:inherit}
 .hero .lead{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.3;margin-top:1.1rem;color:#f1e6cf}
 .hero .sub{margin-top:1rem;max-width:30rem;color:#e6e3d8}
 .btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
-.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--ochre)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:600;padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--ochre)}
 .btn.primary{background:var(--ochre);color:var(--ink)}
 .btn.primary:hover{background:#e29a3c}
 .btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
@@ -142,19 +144,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .cta .wrap{max-width:1120px;display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
 @media (max-width:700px){.vocab{grid-template-columns:repeat(2,1fr)}.hero.short{min-height:52vh;min-height:52svh}.cta .btns{width:100%}}
 [dir="rtl"] .story blockquote{font-style:normal}
+/* ---------- RTL ---------- */
+[dir="rtl"] body{line-height:1.85}
+[dir="rtl"] h1,[dir="rtl"] h2{letter-spacing:0;line-height:1.3}
+[dir="rtl"] .hero h1{line-height:1.2}
+[dir="rtl"] .quote blockquote{font-style:normal}
+@media (min-width:761px){
+  [dir="rtl"] .hero-img{right:auto;left:0;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 38%);mask-image:linear-gradient(to left,transparent 0,#000 38%)}
+}
+
+
+/* language switching (both languages live in this one file) */
+.L.ar{display:none}
+html[lang="ar"] .L.en{display:none}
+html[lang="ar"] .L.ar{display:block}
+html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto Naskh Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+<div class="L en">
 
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">Peter Verney</a>
     <div class="lang" role="group" aria-label="Language">
-      <a href="story-ar.html" hreflang="ar" lang="ar" title="العربية"><img src="ara.png" alt="العربية"></a>
-      <a href="story.html" hreflang="en" lang="en" title="English" aria-current="true"><img src="eng.png" alt="English"></a>
+      <a href="?lang=ar" hreflang="ar" lang="ar" title="العربية"><img src="ara.png" alt="العربية"></a>
+      <a href="?lang=en" hreflang="en" lang="en" title="English" aria-current="true"><img src="eng.png" alt="English"></a>
     </div>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-    <nav class="nav" id="nav" aria-label="Main">
+    <button class="menu-btn" data-open="Menu" data-close="Close" type="button" aria-expanded="false" aria-controls="nav-en">Menu</button>
+    <nav class="nav" id="nav-en" aria-label="Main">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -226,13 +245,121 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   </div>
 </footer>
 
+</div>
+<div class="L ar">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">بيتر فيرني</a>
+    <div class="lang" role="group" aria-label="Language">
+      <a href="?lang=ar" hreflang="ar" lang="ar" title="العربية" aria-current="true"><img src="ara.png" alt="العربية"></a>
+      <a href="?lang=en" hreflang="en" lang="en" title="English"><img src="eng.png" alt="English"></a>
+    </div>
+    <button class="menu-btn" data-open="القائمة" data-close="إغلاق" type="button" aria-expanded="false" aria-controls="nav-ar">القائمة</button>
+    <nav class="nav" id="nav-ar" aria-label="Main">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html">عن بيتر</a></li>
+        <li><a href="story.html" aria-current="page">قصته</a></li>
+        <li><a href="article.html">كتاباته</a></li>
+        <li><a href="work.html">عمله</a></li>
+        <li><a href="music.html">الموسيقى</a></li>
+        <li><a href="gallery.html">المعرض</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero short plain">
+    <div class="wrap"><div class="hero-text">
+      <h1>1977: إلى السودان بلا تهيئة</h1>
+      <p class="lead">بكلمات بيتر نفسه: كيف قاد إعلان في صحيفة معلّمًا في الثانية والعشرين إلى الخرطوم.</p>
+    </div></div>
+    <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+  <section class="story"><div class="wrap">
+<h2>الإعلان</h2>
+<p>أغسطس 1977. في اليوم الذي أُعلن فيه خبر وفاة إلفيس، كنت أصعد طائرة متجهة إلى الخرطوم بعد أن تابعتُ هذا الإعلان في صحيفة الغارديان.</p>
+<figure><img src="guardian-ad.jpg" alt="إعلان صحفي: وزارة التربية السودانية تحتاج إلى معلمي اللغة الإنجليزية لمدارسها الثانوية العليا"><figcaption>الإعلان الذي لبّاه بيتر. كانت وزارة التربية السودانية تحتاج إلى معلمي اللغة الإنجليزية لمدارسها الثانوية العليا، براتب متواضع بالأسعار المحلية، والتقديم عبر المجلس الثقافي السوداني في لندن.</figcaption></figure>
+<p>كان لي ولهيلين أصدقاء فعلوا الشيء نفسه عام 1976 ونجوا، وجعلوا السودان يبدو جذابًا.</p>
+<blockquote>قرارٌ غيّر حياتي، ولا أندم عليه.</blockquote>
+<h2>بلا تهيئة</h2>
+<p>في ذلك العام نقلتنا حافلة مضيفينا إلى سكن في كلية شمبات الزراعية، حيث أطعمونا مربّى الجوافة والجبن الأبيض مع خبز «قدم الجمل». وظللنا أيامًا نتنقل إلى وزارة التربية بينما تُنجز الأوراق وتُوزَّع المدارس، نقضي الوقت تحت أشجار النيم.</p>
+<p>وكان الميدان القريب، وفيه مجسّم فولاذي مقصوص تحيةً لثورة نميري (رجل يحمل مفتاح براغٍ)، يتجوّل فيه رجل يضع غطاء رأس عسكريًا ويرتدي كاكي ممزقًا ولحيته بيضاء، يجمع الطوابع الحكومية على وثيقة. ولم يكن وحده الذي فقد عقله في دهاليز البيروقراطية.</p>
+<p>في 1976 وصل أصدقائي إلى الخرطوم والحظر مفروض، فاضطر غرباء كرام إلى انتشالهم من الشوارع تفاديًا للمتاعب. وفي عطبرة كانت مشكلتهم «السياسية» الوحيدة أن واشيَ المدرسة اتهمهم بالتجسس لأنهم يملكون آلة حاسبة جيبية.</p>
+<p>وفي السنوات اللاحقة صار المعلمون يتلقون إحاطات في بريطانيا قبل إرسالهم إلى السودان. أما دفعتنا فأُرسلت بلا تهيئة وأكثر سذاجة، إلى أماكن كان كرم السودانيين وتسامحهم فيها كثيرًا ما يمثّلان سرّ نجاتنا.</p>
+<h2>شبكة المعلمين</h2>
+<p>شكّل المعلمون الذين وُزّعوا على أماكن نائية شبكة من نوع ما، يتبادلون المعلومات ويمنحون زملاءهم مكانًا يقصدونه عند زيارة بلدات جديدة. واكتسبنا قاموسًا مشتركًا:</p>
+<ul class="vocab" aria-label="قاموس مشترك"><li><b>ماء</b><span>moya</span></li><li><b>أكل</b><span>akul</span></li><li><b>عنقريب</b><span>angareib</span></li><li><b>نوم</b><span>nuum</span></li><li><b>وين</b><span>wain</span></li><li><b>بكرة</b><span>bukra</span></li><li><b>إن شاء الله</b><span>inshallah</span></li><li><b>ما في</b><span>maafi</span></li></ul>
+<p>حصل كثيرون على دراجات، وحصل بعضنا على حمير، ولو لفترة. (وهي أفضل لتسلّق جبل مرة.)</p>
+<h2>تعلّم الأصول</h2>
+<p>تعلمنا مبكرًا أن الكوب الموضوع تحت الزير ليس الذي تشرب منه، وما فائدة إبريق الشاي البلاستيكي، ولماذا الغسل خير من المسح وحده.</p>
+<p>وفي السوق ذقنا أولى المشروبات المخفوقة من الفاكهة (ما نسميه اليوم «سموذي»)، نختار بين صفوف أكشاك فيها خلاطات وأكوام فاكهة، قبل أن تُخترع الكلمة نفسها وقبل أن يصل المفهوم إلى بريطانيا. وتعلمنا أن نطلب سكرًا أقل، فحبّ السودانيين للحلو كان صدمة في البداية.</p>
+<p>وكانت الطعمية جديدة علينا، ومعها الفول والعدس عرفنا فكرة الإضافات قبل أن تُعرف طاولات السلطة في بلادنا. ومتعة السمسم. أما أن تكون نباتيًا فكان صعبًا، وإن كان أقل خطرًا من أن تكون مصابًا بالسكري. فاللحم هو السيد.</p>
+<p>وكانت أولى مواجهاتنا مع الإجهاد الحراري ومعنى الحرص على الترطيب. لم يكن الماء يُباع في زجاجات على نطاق واسع، لكننا تعلمنا احترام الحرّ، وشربنا عصير الليمون والبرتقال بالجالونات.</p>
+<p>ومع روتين الصباح، قهوة على الطريقة التركية وطبق زبادي قبل المدرسة، كنت أصل فأجد الطباخ ينظّف أمعاء الخروف من أجل «أم فتفت»، العنصر الرئيس في فطور المعلمين. قيل لي لاحقًا إنها نافعة لعلاج آثار السهر. وللديدان، حسبتُ. بالهناء والشفاء.</p>
+<p>عذرًا لإقحام هذا في فقرة الطعام المرحة. أحاول أن أُبقي هذه الذكريات خفيفة. جاء بعدها الكثير من العتمة، لكنني كنت في الثانية والعشرين متفائلًا في الغالب.</p>
+<h2>علي وحليمة</h2>
+<p>كانت دعوات زيارة أسر طلابي تبدو أحيانًا أشبه بأن يقيّموك للزواج: يقدّمون لك بيبسي أو ميرندا، وتجلس على أفضل أثاثهم وما زال غلافه البلاستيكي الشفاف عليه.</p>
+<p>أما آخرون، بارك الله فيهم، فكانت لهم موهبة أن يشعروك بالراحة. وكان علي وحليمة زوجين عدتُ إليهما وصرنا صديقين. كنت أشقّ طريقي مغبرًّا عبر البلدة بعد المدرسة إلى بيتهما المستدير، فيعرضان عليّ دشًّا وجلابية نظيفة ومشروبًا باردًا وسريرًا لأرتاح تمامًا.</p>
+<p>كنت أغفو قليلًا، ثم أستيقظ فأتأمل هندسة الأغصان الخشبية التي تحمل السقف المسقوف بالقش، وصوت علي وحليمة يتحدثان في الفناء يتسلل إلى الداخل، والخراف والدجاج تتجول هناك. ثم أنضم إليهما فنتحدث تحت النجوم.</p>
+<p>عرفت أنهما فقدا طفلين بسبب المرض وصارا بلا أولاد. ولم يتزوج علي ثانية، كما يفعل بعض الرجال، بل ازداد الزوجان تعلقًا ببعضهما. كان إخلاصهما ساطعًا. وكانت حيواناتهما تُعامَل بحنان أكبر من المعتاد أيضًا.</p>
+<h2>في الفصل</h2>
+<p>أن أدرّس صفوفًا تزيد على خمس وثلاثين طالبة في مدرسة سلمابي الثانوية العليا للبنات، بعد أن عُيّنتُ على غير المعتاد في مدرسة بنات، كان أشبه بتعلّم التمثيل: ارفع صوتك، وانتزع الانتباه، وأمتعهن دون أن يضيع الخيط. وكانت هناك شخصيات قوية لا تُنسى.</p>
+<p>وبدا لي، أنا الفتى الأبيض، أن كثيرًا من تلميذاتي الجدد نجمات من موتاون (كانت هناك «تامي تيريل» و«أريثا فرانكلين» وواحدة أو اثنتان من «السوبريمز») أو من مجموعة أسطوانات الريغي عندي. وبمواقف تناسب ذلك: بعضهن كنّ بوضوح لا يطابقن الصورة النمطية عن الوداعة والخضوع التي يُطعموننا إياها.</p>
+<blockquote>كانت بناتي «بنات فيرني»، على غرار الآنسة جين برودي.</blockquote>
+<p>وشجعتهن على أن يسألن ويفكرن بأنفسهن.</p>
+<p>وبين الضفائر وتسريحات الشعر المجدول كانت هناك أطوال متفاوتة من شعر الأفرو. أبقته معظمهن مسطّحًا تحت الشالات البيضاء في المدرسة، لكن أمشاط الأفرو كانت تُخرج لنفخه في البيت أو بين الصديقات. والشباب كذلك، ولا سيما محمد عباس الذي كان يقلّد جيمي هندريكس.</p>
+<h2>محمد عباس وصناديق الشاي</h2>
+<p>كان لوالد محمد عباس محل أحذية، من النوع الذي يمكنك أن تثبّت فيه وجوهًا جديدة بالمسامير على نعال قديمة. فالأحذية تتعرض للعرق والغبار وكانت نعال البلاستيك على طراز السبعينيات ثقيلة، فكان إعادة استعمالها منطقيًا. وذهب محمد خطوات أبعد: بنى غيتاراته بنفسه.</p>
+<p>اشترى الأوتار والملتقطات ومفاتيح الضبط من الخرطوم، وصنع هياكل لغيتار رئيسي وآخر للباص، له ولأخيه ذي السبعة عشر عامًا. وكانا يوصلانهما بمضخم كوري قديم ومكبرات في صناديق شاي معزَّزة. وعزف أخوهما ذو الثلاثة عشر عامًا على طقم طبول قديم مركّب عليه جلود ماعز.</p>
+<p>والشباشب للبيت إلا إن كنت فقيرًا، لكنني كنت أعمى عن الآداب فأجريت لقاءً مع نائب الرئيس أبيل ألير وأنا ألبس شبشبي.</p>
+  </div></section>
+  <section class="cta"><div class="wrap">
+    <h2>وهناك المزيد لتسمعه</h2>
+    <div class="btns"><a class="btn primary" href="article.html">كتاباته</a><a class="btn ghost" href="music.html">الموسيقى</a></div>
+  </div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>صور من الأرشيف الشخصي لبيتر.</span>
+  </div>
+</footer>
+
+</div>
 <script>
 (function(){
-  var b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
-  b.addEventListener('click',function(){
-    var o=n.classList.toggle('open');
-    b.setAttribute('aria-expanded',o);
-    b.textContent=o?'Close':'Menu';
+  var de=document.documentElement,T={en:document.title,ar:"1977: إلى السودان بلا تهيئة"};
+  function apply(l){
+    de.lang=l;de.dir=l==='ar'?'rtl':'ltr';document.title=T[l];
+    document.querySelectorAll('.lang a').forEach(function(a){
+      if(a.getAttribute('hreflang')===l)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
+    });
+  }
+  apply(de.lang);
+  document.querySelectorAll('.lang a').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();var l=a.getAttribute('hreflang');apply(l);
+      try{localStorage.setItem('pv-lang',l)}catch(x){}
+      window.scrollTo(0,0);
+    });
+  });
+  document.querySelectorAll('.menu-btn').forEach(function(b){
+    var n=b.parentNode.querySelector('.nav'),o=b.getAttribute('data-open'),c=b.getAttribute('data-close');
+    b.addEventListener('click',function(){var s=n.classList.toggle('open');b.setAttribute('aria-expanded',s);b.textContent=s?c:o;});
+  });
+  var en=document.querySelectorAll('.L.en .g img');
+  document.querySelectorAll('.L.ar .g img').forEach(function(im,i){if(en[i])im.src=en[i].src;});
+  document.querySelectorAll('.L').forEach(function(L){
+    var d=L.querySelector('dialog');if(!d||!d.showModal)return;
+    var im=d.querySelector('img'),p=d.querySelector('p');
+    L.querySelectorAll('.g button').forEach(function(b){
+      b.addEventListener('click',function(){var i=b.querySelector('img');im.src=i.src;im.alt=i.alt;p.textContent=b.getAttribute('data-cap');d.showModal();});
+    });
+    d.querySelector('.x').addEventListener('click',function(){d.close()});
+    d.addEventListener('click',function(e){if(e.target===d)d.close()});
   });
 })();
 </script>

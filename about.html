@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>(function(){var l='en';try{var m=location.search.match(/[?&]lang=(ar|en)/);if(m){l=m[1];localStorage.setItem('pv-lang',l)}else{l=localStorage.getItem('pv-lang')||'en'}}catch(e){}if(l!=='ar')l='en';var d=document.documentElement;d.lang=l;d.dir=l==='ar'?'rtl':'ltr'})();</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About Peter Verney</title>
@@ -54,7 +56,7 @@ a{color:inherit}
 .hero .lead{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.3;margin-top:1.1rem;color:#f1e6cf}
 .hero .sub{margin-top:1rem;max-width:30rem;color:#e6e3d8}
 .btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
-.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--ochre)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:600;padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--ochre)}
 .btn.primary{background:var(--ochre);color:var(--ink)}
 .btn.primary:hover{background:#e29a3c}
 .btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
@@ -77,6 +79,13 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,4vw,2.75rem);
 .quote blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,4vw,2.75rem);line-height:1.25;max-width:46rem;margin-inline:auto}
 .quote cite{display:block;margin-top:1.25rem;font-style:normal;color:#d9c9a3;font-size:.95rem}
 
+/* book band */
+.book{background:var(--ink);color:#fff}
+.book .wrap{display:grid;grid-template-columns:minmax(0,17rem) 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.book img{width:100%;border-radius:3px;box-shadow:0 12px 34px rgba(0,0,0,.5)}
+.book .kick{color:#d9c9a3;font-weight:600;margin:.5rem 0 1rem}
+.book p{max-width:36rem}
+@media (max-width:700px){.book .wrap{grid-template-columns:1fr}.book img{max-width:15rem}}
 /* ---------- explore cards ---------- */
 .explore h2{margin-bottom:2rem}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
@@ -144,19 +153,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 @media (max-width:900px){.bio .wrap,.work .cols{grid-template-columns:1fr}}
 @media (max-width:560px){.timeline{--yc:4.7rem}.tl{column-gap:1.4rem}.tl time{font-size:1rem}.cta .btns{width:100%}}
 @media (max-width:760px){.hero.short{min-height:78vh;min-height:78svh}}
+/* ---------- RTL ---------- */
+[dir="rtl"] body{line-height:1.85}
+[dir="rtl"] h1,[dir="rtl"] h2{letter-spacing:0;line-height:1.3}
+[dir="rtl"] .hero h1{line-height:1.2}
+[dir="rtl"] .quote blockquote{font-style:normal}
+@media (min-width:761px){
+  [dir="rtl"] .hero-img{right:auto;left:0;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 38%);mask-image:linear-gradient(to left,transparent 0,#000 38%)}
+}
+
+
+/* language switching (both languages live in this one file) */
+.L.ar{display:none}
+html[lang="ar"] .L.en{display:none}
+html[lang="ar"] .L.ar{display:block}
+html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto Naskh Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+<div class="L en">
 
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">Peter Verney</a>
     <div class="lang" role="group" aria-label="Language">
-      <a href="about-ar.html" hreflang="ar" lang="ar" title="العربية"><img src="ara.png" alt="العربية"></a>
-      <a href="about.html" hreflang="en" lang="en" title="English" aria-current="true"><img src="eng.png" alt="English"></a>
+      <a href="?lang=ar" hreflang="ar" lang="ar" title="العربية"><img src="ara.png" alt="العربية"></a>
+      <a href="?lang=en" hreflang="en" lang="en" title="English" aria-current="true"><img src="eng.png" alt="English"></a>
     </div>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-    <nav class="nav" id="nav" aria-label="Main">
+    <button class="menu-btn" data-open="Menu" data-close="Close" type="button" aria-expanded="false" aria-controls="nav-en">Menu</button>
+    <nav class="nav" id="nav-en" aria-label="Main">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html" aria-current="page">About</a></li>
@@ -195,8 +221,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
       <ol class="timeline">
 <li class="tl"><time>1977</time><div><h3>Arrives in Sudan to teach English</h3><p>In August 1977, after answering an advert in the Guardian, Peter flies to Khartoum with Helen to work for the Sudanese Ministry of Education. He is sent to a girls’ higher secondary school, teaching classes of more than thirty-five.</p></div></li>
 <li class="tl"><time>1977–89</time><div><h3>Twelve years in Sudan</h3><p>Work in education, environment, famine relief and journalism, including as a staff writer at Sudanow magazine in Khartoum.</p></div></li>
+<li class="tl"><time>1979</time><div><h3>Settling in Omdurman</h3><p>Moves into Beyt el Mal in Omdurman in late 1979.</p></div></li>
 <li class="tl"><time>1982–85</time><div><h3>Recording women’s songs</h3><p>Collects recordings of Sudanese women’s songs in Khartoum North and Omdurman, later shared on his Afriscape podcast.</p></div></li>
 <li class="tl"><time>1985–86</time><div><h3>Famine relief in Western Darfur</h3><p>Organising food aid to outlying villages, the team draws its own maps of places largely unsurveyed since the 1940s and 1950s. EU sacks make the best material to draw on and to survive the road. “Marker pens were gold-dust.”</p></div></li>
+<li class="tl"><time>1986</time><div><h3>Kutum to Jebel Uri</h3><p>A walk across North Darfur from Kutum to Jebel Uri, with a first stop at Ain Farah, the Spring of Joy, and a picnic of teachers by its spring. “One of my happy places.”</p></div></li>
 <li class="tl"><time>1989</time><div><h3>Sudan Update begins</h3><p>The newsletter is launched in June. Peter later becomes its editor, in the 1990s.</p></div></li>
 <li class="tl"><time>1991</time><div><h3>Famine Now</h3><p>Sudan Update publishes the proceedings of an all-party emergency conference.</p></div></li>
 <li class="tl"><time>1993</time><div><h3>Supporting asylum-seekers</h3><p>Sudan Update begins assisting the legal representatives of Sudanese asylum-seekers abroad.</p></div></li>
@@ -208,7 +236,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <li class="tl"><time>2004</time><div><h3>Darfur’s Manmade Disaster</h3><p>Writes for the Middle East Research and Information Project (MERIP), 22 July 2004.</p></div></li>
 <li class="tl"><time>2005</time><div><h3>Adviser to Parliament</h3><p>Special adviser on Darfur to the House of Commons International Development Committee.</p></div></li>
 <li class="tl"><time>2008–09</time><div><h3>Afriscape</h3><p>The podcast shares field recordings and archive tapes from Sudan, the Gambia and Casamance.</p></div></li>
-<li class="tl"><time>2018–20</time><div><h3>Songs with Shurooq Abu El-Nas</h3><p>A rehearsal in 2018, then the songs Watani (2019) and Sudaniya (2020), with the Sudanese singer.</p></div></li>
+<li class="tl"><time>2018–now</time><div><h3>Songs with Shurooq Abu El-Nas</h3><p>A rehearsal in 2018, then the songs Watani (2019) and Sudaniya (2020). Peter is still working with the Sudanese singer today.</p></div></li>
 <li class="tl"><time>Today</time><div><h3>Country expert</h3><p>Listed by ILPA as a Sudan Country Expert. He has given evidence in UK Country Guidance cases on Darfur and Coptic Christians, and by telephone to US asylum courts.</p></div></li>
       </ol>
     </div>
@@ -238,13 +266,133 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   </div>
 </footer>
 
+</div>
+<div class="L ar">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">بيتر فيرني</a>
+    <div class="lang" role="group" aria-label="Language">
+      <a href="?lang=ar" hreflang="ar" lang="ar" title="العربية" aria-current="true"><img src="ara.png" alt="العربية"></a>
+      <a href="?lang=en" hreflang="en" lang="en" title="English"><img src="eng.png" alt="English"></a>
+    </div>
+    <button class="menu-btn" data-open="القائمة" data-close="إغلاق" type="button" aria-expanded="false" aria-controls="nav-ar">القائمة</button>
+    <nav class="nav" id="nav-ar" aria-label="Main">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html" aria-current="page">عن بيتر</a></li>
+        <li><a href="story.html">قصته</a></li>
+        <li><a href="article.html">كتاباته</a></li>
+        <li><a href="work.html">عمله</a></li>
+        <li><a href="music.html">الموسيقى</a></li>
+        <li><a href="gallery.html">المعرض</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero short">
+    <img class="hero-img" src="darfur-map.jpg" alt="بيتر يحمل خريطة مرسومة باليد">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>عن بيتر</h1>
+        <p class="lead">معلّم ومحاضر وعامل في الإغاثة والتنمية وباحث وصحفي، يعمل في الشؤون السودانية وعليها منذ عام 1977.</p>
+      </div>
+    </div>
+    <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <section class="bio">
+    <div class="wrap">
+      <h2>قرابة خمسين عامًا مع السودان</h2>
+      <div><p>عمل بيتر فيرني في الشؤون السودانية وعليها منذ عام 1977. وقضى اثني عشر عامًا في السودان في التعليم والبيئة وإغاثة المجاعات والصحافة، منها عمله كاتبًا في مجلة «سودان ناو» بالخرطوم.</p><p>وفي التسعينيات حرّر نشرة «سودان أبديت» الإخبارية، وهي مراجعة مستقلة تستقي من مصادر بالعربية والفرنسية والألمانية والإيطالية والإنجليزية. وكتب تقارير عن السودان حتى يومنا هذا، منها أول كتاب يتناول النفط والنزاع.</p><p>كان مستشارًا خاصًا بشأن دارفور للجنة التنمية الدولية في مجلس العموم البريطاني عام 2005، وقدّم إحاطات لبرنامج الأمم المتحدة للبيئة ومنظمة «ريد آر» ومنظمة أطباء بلا حدود ووزارة الدفاع البريطانية وأعضاء في البرلمان الأوروبي.</p><p>ومنذ عام 1999 ساند أكثر من 1200 قضية لجوء سودانية، ومثل أكثر من 45 مرة أمام المحاكم. وهو مدرج خبيرًا في شؤون السودان لدى رابطة ممارسي قانون الهجرة في بريطانيا (ILPA).</p></div>
+    </div>
+  </section>
+
+  <section class="path">
+    <div class="wrap">
+      <h2>مسيرته، سنة بعد سنة</h2>
+      <ol class="timeline">
+<li class="tl"><time>1977</time><div><h3>يصل إلى السودان لتدريس الإنجليزية</h3><p>في أغسطس 1977، وبعد أن لبّى إعلانًا في صحيفة الغارديان، يسافر بيتر إلى الخرطوم مع هيلين ليعمل لدى وزارة التربية السودانية. فيُعيَّن في مدرسة ثانوية عليا للبنات، ويدرّس صفوفًا تزيد على خمس وثلاثين طالبة.</p></div></li>
+<li class="tl"><time>1977–89</time><div><h3>اثنا عشر عامًا في السودان</h3><p>عمل في التعليم والبيئة وإغاثة المجاعات والصحافة، منه عمله كاتبًا في مجلة «سودان ناو» بالخرطوم.</p></div></li>
+<li class="tl"><time>1979</time><div><h3>الاستقرار في أم درمان</h3><p>ينتقل إلى بيت المال في أم درمان في أواخر 1979.</p></div></li>
+<li class="tl"><time>1982–85</time><div><h3>تسجيل أغاني النساء</h3><p>يجمع تسجيلات لأغانٍ نسائية سودانية في الخرطوم بحري وأم درمان، ويشاركها لاحقًا في بودكاست «أفريسكيب».</p></div></li>
+<li class="tl"><time>1985–86</time><div><h3>إغاثة المجاعة في غرب دارفور</h3><p>وهو ينظّم إيصال الغذاء إلى القرى النائية، فيرسم الفريق بنفسه خرائط لأماكن لم تُمسح في الغالب منذ أربعينيات القرن العشرين وخمسينياته. وكانت أكياس الاتحاد الأوروبي أفضل ما يُرسم عليه ويصمد في الطريق. «وكانت أقلام التحديد أغلى من الذهب.»</p></div></li>
+<li class="tl"><time>1986</time><div><h3>من كتم إلى جبل أوري</h3><p>مشي عبر شمال دارفور من كتم إلى جبل أوري، بمحطة أولى في عين فرح، «نبع الفرح»، ونزهة للمعلمين عند النبع. «أحد أماكني السعيدة.»</p></div></li>
+<li class="tl"><time>1989</time><div><h3>انطلاق «سودان أبديت»</h3><p>تصدر النشرة في يونيو، ويتولّى بيتر تحريرها لاحقًا في التسعينيات.</p></div></li>
+<li class="tl"><time>1991</time><div><h3>المجاعة الآن</h3><p>تنشر «سودان أبديت» وقائع مؤتمر طارئ شاركت فيه جميع الأحزاب.</p></div></li>
+<li class="tl"><time>1993</time><div><h3>مساندة طالبي اللجوء</h3><p>تبدأ «سودان أبديت» مساعدة الممثلين القانونيين لطالبي اللجوء السودانيين في الخارج.</p></div></li>
+<li class="tl"><time>1994–97</time><div><h3>قراءة السجل الرسمي</h3><p>يكتب نقدًا لتقارير وزارة الخارجية الأمريكية عن ممارسات حقوق الإنسان في السودان لصالح لجنة المحامين الأمريكية لحقوق الإنسان.</p></div></li>
+<li class="tl"><time>1995</time><div><h3>السودان: النزاع والأقليات</h3><p>منسّق تحرير تقرير مجموعة حقوق الأقليات، وكاتب عدة فصول منه.</p></div></li>
+<li class="tl"><time>1997</time><div><h3>الرق في السودان</h3><p>صدر بالاشتراك مع منظمة مناهضة الرق الدولية.</p></div></li>
+<li class="tl"><time>1998</time><div><h3>هل يحب الله الموسيقى؟</h3><p>كُتب لعدد الموسيقى من مجلة «إندكس أون سنسورشيب»، شتاء 1998.</p></div></li>
+<li class="tl"><time>1999</time><div><h3>رفع الرهان</h3><p>ينشر «رفع الرهان: النفط والنزاع في السودان»، أول كتاب يتناول النفط والنزاع. وفي العام نفسه يبدأ مساندة قضايا اللجوء السودانية أمام المحاكم.</p></div></li>
+<li class="tl"><time>2004</time><div><h3>كارثة دارفور من صنع الإنسان</h3><p>يكتب لمشروع أبحاث ومعلومات الشرق الأوسط (ميريب)، 22 يوليو 2004.</p></div></li>
+<li class="tl"><time>2005</time><div><h3>مستشار للبرلمان</h3><p>مستشار خاص بشأن دارفور للجنة التنمية الدولية في مجلس العموم البريطاني.</p></div></li>
+<li class="tl"><time>2008–09</time><div><h3>أفريسكيب</h3><p>يشارك البودكاست تسجيلات ميدانية وأشرطة من الأرشيف من السودان وغامبيا وكازامانس.</p></div></li>
+<li class="tl"><time>2018–الآن</time><div><h3>أغانٍ مع شروق أبو الناس</h3><p>بروفة عام 2018، ثم أغنيتا «وطني» (2019) و«سودانية» (2020). ولا يزال بيتر يعمل مع المغنية السودانية حتى اليوم.</p></div></li>
+<li class="tl"><time>اليوم</time><div><h3>خبير في شؤون السودان</h3><p>مدرج لدى رابطة ILPA خبيرًا في شؤون السودان. أدلى بشهادته في قضايا إرشادية بريطانية بشأن دارفور والأقباط، وهاتفيًا أمام محاكم لجوء أمريكية.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="work">
+    <div class="wrap">
+      <h2>أين ظهر عمله</h2>
+      <div class="cols">
+        <div><h3>كتب لصالح</h3><ul><li>منظمة مناهضة الرق الدولية</li><li>المادة 19</li><li>إندكس أون سنسورشيب</li><li>مجموعة حقوق الأقليات</li><li>موقع برنامج اللاجئين بجامعة أكسفورد</li><li>لجنة المحامين الأمريكية لحقوق الإنسان</li><li>فريموز (المؤتمر العالمي للموسيقى والرقابة)</li></ul></div>
+        <div><h3>قدّم إحاطات إلى</h3><ul><li>برنامج الأمم المتحدة للبيئة</li><li>ريد آر</li><li>أطباء بلا حدود</li><li>وزارة الدفاع البريطانية</li><li>أعضاء في البرلمان الأوروبي</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>اقرأه بكلماته هو</h2>
+      <div class="btns"><a class="btn primary" href="story.html">قصته</a><a class="btn ghost" href="article.html">كتاباته</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>صور من الأرشيف الشخصي لبيتر.</span>
+  </div>
+</footer>
+
+</div>
 <script>
 (function(){
-  var b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
-  b.addEventListener('click',function(){
-    var o=n.classList.toggle('open');
-    b.setAttribute('aria-expanded',o);
-    b.textContent=o?'Close':'Menu';
+  var de=document.documentElement,T={en:document.title,ar:"عن بيتر فيرني"};
+  function apply(l){
+    de.lang=l;de.dir=l==='ar'?'rtl':'ltr';document.title=T[l];
+    document.querySelectorAll('.lang a').forEach(function(a){
+      if(a.getAttribute('hreflang')===l)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
+    });
+  }
+  apply(de.lang);
+  document.querySelectorAll('.lang a').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();var l=a.getAttribute('hreflang');apply(l);
+      try{localStorage.setItem('pv-lang',l)}catch(x){}
+      window.scrollTo(0,0);
+    });
+  });
+  document.querySelectorAll('.menu-btn').forEach(function(b){
+    var n=b.parentNode.querySelector('.nav'),o=b.getAttribute('data-open'),c=b.getAttribute('data-close');
+    b.addEventListener('click',function(){var s=n.classList.toggle('open');b.setAttribute('aria-expanded',s);b.textContent=s?c:o;});
+  });
+  var en=document.querySelectorAll('.L.en .g img');
+  document.querySelectorAll('.L.ar .g img').forEach(function(im,i){if(en[i])im.src=en[i].src;});
+  document.querySelectorAll('.L').forEach(function(L){
+    var d=L.querySelector('dialog');if(!d||!d.showModal)return;
+    var im=d.querySelector('img'),p=d.querySelector('p');
+    L.querySelectorAll('.g button').forEach(function(b){
+      b.addEventListener('click',function(){var i=b.querySelector('img');im.src=i.src;im.alt=i.alt;p.textContent=b.getAttribute('data-cap');d.showModal();});
+    });
+    d.querySelector('.x').addEventListener('click',function(){d.close()});
+    d.addEventListener('click',function(e){if(e.target===d)d.close()});
   });
 })();
 </script>
