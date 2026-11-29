@@ -151,6 +151,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .case blockquote cite{display:block;margin-top:.6rem;font-size:.9rem;font-style:normal;color:#d9c9a3;font-family:var(--sans)}
 .case .pts{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem}
 .case .pts li{background:rgba(255,255,255,.12);border-radius:999px;padding:.35rem .9rem;font-size:.92rem}
+
+/* conversations */
+.split{padding-block:clamp(2.5rem,7vw,4.5rem)}
+.split .wrap{display:grid;grid-template-columns:minmax(0,22rem) 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.split figure img{width:100%;border-radius:6px;border:1px solid #cfcbbd;box-shadow:0 10px 28px rgba(0,0,0,.15)}
+.split figcaption{font-size:.88rem;margin-top:.6rem;color:var(--muted);line-height:1.5}
+.split .meta{margin-top:.5rem;font-size:.92rem;font-weight:600;color:var(--nile)}
+.split p{margin-top:1rem;max-width:40rem}
+.split blockquote{font-family:var(--serif);font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.3;color:var(--nile);margin:1.5rem 0;padding-inline-start:1.25rem;border-inline-start:4px solid var(--ochre);max-width:40rem}
+.split .tags{font-size:.9rem;color:var(--muted)}
+@media (max-width:700px){.split .wrap{grid-template-columns:1fr}.split figure{max-width:22rem}}
+
+/* work page photo cover */
+.L .site-header{position:relative;background:var(--ink)}
+.hero.photo{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;min-height:0;background:var(--ink);color:#fff;overflow:hidden}
+.hero.photo::after{display:none}
+.hero.photo .ht{display:flex;align-items:center;padding:clamp(2rem,6vw,5rem) clamp(1.25rem,5vw,4rem)}
+.hero.photo .hero-text{padding:0;max-width:30rem}
+.hero.photo>img{width:100%;height:100%;max-height:78vh;aspect-ratio:1/1;object-fit:cover;object-position:50% 50%}
+@media (max-width:760px){.hero.photo{grid-template-columns:1fr}.hero.photo>img{order:-1;max-height:none;aspect-ratio:1/1}.hero.photo .ht{padding:1.5rem 1.25rem 2.5rem}}
+.convo-photos{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+.convo-photos figure{margin:0}
+.convo-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;object-position:50% 35%}
+@media (max-width:560px){.convo-photos{grid-template-columns:1fr}}
 /* ---------- RTL ---------- */
 [dir="rtl"] body{line-height:1.85}
 [dir="rtl"] h1,[dir="rtl"] h2{letter-spacing:0;line-height:1.3}
@@ -195,11 +219,12 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
 </header>
 
 <main>
-  <div class="hero short plain">
-    <div class="wrap"><div class="hero-text">
+  <div class="hero photo">
+    <div class="ht"><div class="hero-text">
       <h1>Work</h1>
       <p class="lead">Expert witness, adviser and briefer: helping courts, parliaments and aid agencies understand Sudan.</p>
     </div></div>
+    <img src="welcome-house-group.jpg" alt="Four young Sudanese men in coats, two sitting and two others standing or crouching, in a hall with colourful hanging paintings">
     <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
   <div class="facts"><div class="wrap"><ul><li><strong>1,200+</strong>Sudanese asylum cases supported since 1999</li><li><strong>45+</strong>court appearances</li><li><strong>2005</strong>special adviser to a House of Commons committee</li><li><strong>1993</strong>Sudan Update begins helping asylum lawyers</li></ul></div></div>
@@ -222,6 +247,19 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
     <p class="intro">Alongside the courtroom work, Peter has been a trusted source for people who make decisions about Sudan.</p>
     <ul class="orgs"><li><b>House of Commons</b><span>Special adviser on Darfur to the International Development Committee, 2005</span></li><li><b>UN Environment Programme</b><span>Briefing</span></li><li><b>RedR</b><span>Briefing</span></li><li><b>Médecins Sans Frontières</b><span>Briefing</span></li><li><b>UK Ministry of Defence</b><span>Briefing</span></li><li><b>European Parliament</b><span>Briefings for Members of the European Parliament</span></li></ul>
     <p class="intro">Through Sudan Update he also compiled background papers for advocacy, and carried out research and liaison for the media, NGOs, lawyers, parliamentarians, academics and human rights bodies. He has spoken at international conferences and given interviews to the world’s media.</p>
+  </div></section>
+  <section class="split"><div class="wrap">
+    <figure><img src="welcome-house-note.jpg" alt="A handwritten note in Arabic, with its English translation underneath" loading="lazy"><figcaption>A statement written in Arabic by one of the young men. Translated: “At the beginning it’s difficult, but nothing is impossible.”</figcaption></figure>
+    <div>
+      <h2>Conversations That Matter</h2>
+      <div class="meta">At Welcome House · listening to young Sudanese refugees</div>
+      <p>Peter took part in a conversation at Welcome House with a group of young men from Sudan. All are refugees, studying while working shifts at Amazon and living in shared housing. Their wages pay the rent.</p>
+      <p>They asked how to improve their spoken English, and were encouraged to talk to as many English speakers as they could. They spoke of the strain of living between two worlds: work, college and the Welcome House football team by day, and worry for families still in war-torn Sudan at night. Football, they said, helps.</p>
+      <blockquote>“But at night we can’t sleep because of worrying about our families.”</blockquote>
+      <p>One of them wants to be a writer, and one day to go to university. He has been writing in Arabic until his English is strong enough to begin writing in it.</p>
+      <p class="tags">#StayHopeful #KeepTrying #ConversationsThatMatter</p>
+    </div>
+  <div class="convo-photos"><figure><img src="welcome-house-talking.jpg" alt="Two of the young men sitting side by side, one looking at a phone and one at a notebook" loading="lazy"><figcaption>Talking during the conversation at Welcome House.</figcaption></figure><figure><img src="welcome-house-writing.jpg" alt="A young man in a blue scarf writing in a notebook" loading="lazy"><figcaption>Taking notes.</figcaption></figure></div>
   </div></section>
   <section class="sec note"><div class="wrap">
     <h2>From a classroom to a courtroom</h2>
@@ -262,11 +300,12 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
 </header>
 
 <main>
-  <div class="hero short plain">
-    <div class="wrap"><div class="hero-text">
+  <div class="hero photo">
+    <div class="ht"><div class="hero-text">
       <h1>عمله</h1>
       <p class="lead">شاهد خبير ومستشار ومقدّم إحاطات: يساعد المحاكم والبرلمانات ووكالات الإغاثة على فهم السودان.</p>
     </div></div>
+    <img src="welcome-house-group.jpg" alt="أربعة شبان سودانيين بمعاطف، اثنان جالسان وآخران واقفان أو منحنيان، في قاعة فيها لوحات ملونة معلقة">
     <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
   <div class="facts"><div class="wrap"><ul><li><strong>+1200</strong>قضية لجوء سودانية قدّم لها العون منذ 1999</li><li><strong>+45</strong>مثولًا أمام المحاكم</li><li><strong>2005</strong>مستشار خاص للجنة في مجلس العموم</li><li><strong>1993</strong>«سودان أبديت» تبدأ مساعدة محامي اللجوء</li></ul></div></div>
@@ -289,6 +328,19 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
     <p class="intro">وإلى جانب العمل في قاعات المحاكم، كان بيتر مصدرًا موثوقًا لمن يتخذون القرارات بشأن السودان.</p>
     <ul class="orgs"><li><b>مجلس العموم البريطاني</b><span>مستشار خاص بشأن دارفور للجنة التنمية الدولية، 2005</span></li><li><b>برنامج الأمم المتحدة للبيئة</b><span>إحاطة</span></li><li><b>ريد آر</b><span>إحاطة</span></li><li><b>أطباء بلا حدود</b><span>إحاطة</span></li><li><b>وزارة الدفاع البريطانية</b><span>إحاطة</span></li><li><b>البرلمان الأوروبي</b><span>إحاطات لأعضاء في البرلمان الأوروبي</span></li></ul>
     <p class="intro">وعبر «سودان أبديت» أعدّ أيضًا أوراقًا تمهيدية للمناصرة، وأجرى أبحاثًا وعمل حلقة وصل مع وسائل الإعلام ومنظمات غير حكومية ومحامين وبرلمانيين وأكاديميين وجهات حقوق الإنسان. وتحدث في مؤتمرات دولية وأجرى مقابلات مع وسائل إعلام عالمية.</p>
+  </div></section>
+  <section class="split"><div class="wrap">
+    <figure><img src="welcome-house-note.jpg" alt="ملاحظة بخط اليد بالعربية وتحتها ترجمتها الإنجليزية" loading="lazy"><figcaption>عبارة كتبها بالعربية أحد الشباب. ومعناها: «في البداية الأمر صعب، لكن لا شيء مستحيل.»</figcaption></figure>
+    <div>
+      <h2>حوارات مهمّة</h2>
+      <div class="meta">في «ويلكم هاوس» · الإصغاء إلى شباب لاجئين سودانيين</div>
+      <p>شارك بيتر في حوار في «ويلكم هاوس» مع مجموعة من الشباب السودانيين. كلهم لاجئون، يدرسون ويعملون بنظام الورديات في «أمازون»، ويعيشون في سكن مشترك. وأجورهم تغطي الإيجار.</p>
+      <p>سألوا كيف يحسّنون إنجليزيتهم المحكية، فشُجّعوا على الحديث مع أكبر عدد ممكن من الناطقين بها. وتحدثوا عن عناء العيش بين عالمين: العمل والكلية وفريق كرة القدم التابع لـ«ويلكم هاوس» في النهار، والقلق في الليل على أسر ما زالت في السودان الذي مزّقته الحرب. وقالوا إن كرة القدم تساعدهم.</p>
+      <blockquote>«لكن في الليل لا نستطيع النوم من القلق على أسرنا.»</blockquote>
+      <p>ويريد أحدهم أن يصبح كاتبًا، وأن يلتحق بالجامعة يومًا ما. وهو يكتب بالعربية إلى أن تقوى إنجليزيته فيبدأ الكتابة بها.</p>
+      <p class="tags">#StayHopeful #KeepTrying #ConversationsThatMatter</p>
+    </div>
+  <div class="convo-photos"><figure><img src="welcome-house-talking.jpg" alt="شابان يجلسان جنبًا إلى جنب، أحدهما ينظر إلى هاتف والآخر إلى دفتر" loading="lazy"><figcaption>يتحدثون خلال الحوار في «ويلكم هاوس».</figcaption></figure><figure><img src="welcome-house-writing.jpg" alt="شاب بوشاح أزرق يكتب في دفتر" loading="lazy"><figcaption>تدوين الملاحظات.</figcaption></figure></div>
   </div></section>
   <section class="sec note"><div class="wrap">
     <h2>من الفصل الدراسي إلى قاعة المحكمة</h2>
