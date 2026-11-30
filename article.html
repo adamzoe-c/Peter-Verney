@@ -1,10 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script>(function(){var l='en';try{var m=location.search.match(/[?&]lang=(ar|en)/);if(m){l=m[1];localStorage.setItem('pv-lang',l)}else{l=localStorage.getItem('pv-lang')||'en'}}catch(e){}if(l!=='ar')l='en';var d=document.documentElement;d.lang=l;d.dir=l==='ar'?'rtl':'ltr'})();</script>
+<script>(function(){var l='en';try{var m=location.search.match(/[?&]lang=(ar|en)/);if(m){l=m[1];localStorage.setItem('pv-lang',l)}else{l=localStorage.getItem('pv-lang')||((navigator.language||'').slice(0,2)==='ar'?'ar':'en')}}catch(e){}if(l!=='ar')l='en';var d=document.documentElement;d.lang=l;d.dir=l==='ar'?'rtl':'ltr'})();</script>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2317150f%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23d08a2e%27%3EPV%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#17150f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Peter Verney">
+<meta property="og:title" content="Writing by Peter Verney">
+<meta property="og:description" content="Books, reports and articles by Peter Verney on oil and conflict, Sudan’s minorities and Darfur.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
 <title>Writing by Peter Verney</title>
 <meta name="description" content="Books, reports and articles by Peter Verney on oil and conflict, Sudan’s minorities and Darfur.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -154,6 +163,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .btn.ghost.ghost-d:hover{background:rgba(31,74,61,.1);border-color:var(--nile)}
 @media (max-width:760px){.feat{grid-template-columns:1fr;gap:.6rem}.shelf dl{grid-template-columns:1fr;gap:.2rem}.shelf dd{margin-bottom:.8rem}.hero.short{min-height:52vh;min-height:52svh}.cta .btns{width:100%}}
 .cover{float:inline-end;width:min(13rem,42%);margin:1rem 0 1rem 0;margin-inline-start:1.5rem;border-radius:3px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+
+/* ===== unified layout: same header, same cover hero on every page ===== */
+.site-header{position:relative;background:var(--ink)}
+.site-header .wrap{padding-block:1rem}
+.hero{min-height:62vh;min-height:62svh;align-items:flex-end}
+.hero.home{min-height:86vh;min-height:86svh}
+.hero-img{aspect-ratio:auto;width:62%;object-fit:cover;object-position:var(--pos,50% 30%);
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 var(--fade,28%));mask-image:linear-gradient(to right,transparent 0,#000 var(--fade,28%))}
+.hero h1{font-size:clamp(2.6rem,5vw,4.6rem);line-height:1.05}
+.hero.home h1{font-size:clamp(3rem,6.2vw,5.4rem)}
+.hero-text{padding-block:clamp(2.5rem,8vh,5rem)}
+@media (min-width:761px){[dir="rtl"] .hero-img{right:auto;left:0;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 var(--fade,28%));mask-image:linear-gradient(to left,transparent 0,#000 var(--fade,28%))}}
+.story .wrap{max-width:none}
+.story .wrap>*{max-width:46rem}
+.story figure{margin:1.75rem 0}
+@media (max-width:760px){
+  .hero{min-height:var(--hm,76svh)}
+  .hero.home{min-height:92vh;min-height:92svh}
+  .hero-img{width:100%;object-position:var(--pm,50% 20%);-webkit-mask-image:none;mask-image:none}
+  .hero h1{font-size:clamp(2.2rem,10vw,3rem)}
+  .hero-text{padding-block:0 2rem}
+}
+
+@media (min-width:761px) and (max-width:1000px){.nav ul{gap:1rem}.nav a{font-size:.88rem}.lang{margin-inline-start:.75rem}}
 /* ---------- RTL ---------- */
 [dir="rtl"] body{line-height:1.85}
 [dir="rtl"] h1,[dir="rtl"] h2{letter-spacing:0;line-height:1.3}
@@ -192,17 +225,21 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
         <li><a href="work.html">Work</a></li>
         <li><a href="music.html">Music</a></li>
         <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
 <main>
-  <div class="hero short plain">
-    <div class="wrap"><div class="hero-text">
-      <h1>Writing</h1>
+  <div class="hero">
+    <img class="hero-img" src="raising-the-stakes.jpg" alt="Cover of Raising the Stakes: Oil and Conflict in Sudan" style="--pos:50% 32%;--pm:50% 30%">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>Writing</h1>
       <p class="lead">Books, reports and articles on oil, minorities, slavery, music and Darfur.</p>
-    </div></div>
+      </div>
+    </div>
     <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
   <section class="sec"><div class="wrap">
@@ -261,17 +298,21 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
         <li><a href="work.html">عمله</a></li>
         <li><a href="music.html">الموسيقى</a></li>
         <li><a href="gallery.html">المعرض</a></li>
+        <li><a href="contact.html">تواصل</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
 <main>
-  <div class="hero short plain">
-    <div class="wrap"><div class="hero-text">
-      <h1>كتاباته</h1>
+  <div class="hero">
+    <img class="hero-img" src="raising-the-stakes.jpg" alt="غلاف «رفع الرهان: النفط والنزاع في السودان»" style="--pos:50% 32%;--pm:50% 30%">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>كتاباته</h1>
       <p class="lead">كتب وتقارير ومقالات عن النفط والأقليات والرق والموسيقى ودارفور.</p>
-    </div></div>
+      </div>
+    </div>
     <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
   <section class="sec"><div class="wrap">

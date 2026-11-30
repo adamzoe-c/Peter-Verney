@@ -1,10 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script>(function(){var l='en';try{var m=location.search.match(/[?&]lang=(ar|en)/);if(m){l=m[1];localStorage.setItem('pv-lang',l)}else{l=localStorage.getItem('pv-lang')||'en'}}catch(e){}if(l!=='ar')l='en';var d=document.documentElement;d.lang=l;d.dir=l==='ar'?'rtl':'ltr'})();</script>
+<script>(function(){var l='en';try{var m=location.search.match(/[?&]lang=(ar|en)/);if(m){l=m[1];localStorage.setItem('pv-lang',l)}else{l=localStorage.getItem('pv-lang')||((navigator.language||'').slice(0,2)==='ar'?'ar':'en')}}catch(e){}if(l!=='ar')l='en';var d=document.documentElement;d.lang=l;d.dir=l==='ar'?'rtl':'ltr'})();</script>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2317150f%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23d08a2e%27%3EPV%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#17150f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Peter Verney">
+<meta property="og:title" content="Peter Verney: A life with Sudan">
+<meta property="og:description" content="A website honouring Peter Verney, who has worked in and on Sudanese affairs since 1977 as teacher, aid worker, editor, researcher and expert witness.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
 <title>Peter Verney: A life with Sudan</title>
 <meta name="description" content="A website honouring Peter Verney, who has worked in and on Sudanese affairs since 1977 as teacher, aid worker, editor, researcher and expert witness.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -130,6 +139,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   .grid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+
+/* ===== unified layout: same header, same cover hero on every page ===== */
+.site-header{position:relative;background:var(--ink)}
+.site-header .wrap{padding-block:1rem}
+.hero{min-height:62vh;min-height:62svh;align-items:flex-end}
+.hero.home{min-height:86vh;min-height:86svh}
+.hero-img{aspect-ratio:auto;width:62%;object-fit:cover;object-position:var(--pos,50% 30%);
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 var(--fade,28%));mask-image:linear-gradient(to right,transparent 0,#000 var(--fade,28%))}
+.hero h1{font-size:clamp(2.6rem,5vw,4.6rem);line-height:1.05}
+.hero.home h1{font-size:clamp(3rem,6.2vw,5.4rem)}
+.hero-text{padding-block:clamp(2.5rem,8vh,5rem)}
+@media (min-width:761px){[dir="rtl"] .hero-img{right:auto;left:0;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 var(--fade,28%));mask-image:linear-gradient(to left,transparent 0,#000 var(--fade,28%))}}
+.story .wrap{max-width:none}
+.story .wrap>*{max-width:46rem}
+.story figure{margin:1.75rem 0}
+@media (max-width:760px){
+  .hero{min-height:var(--hm,76svh)}
+  .hero.home{min-height:92vh;min-height:92svh}
+  .hero-img{width:100%;object-position:var(--pm,50% 20%);-webkit-mask-image:none;mask-image:none}
+  .hero h1{font-size:clamp(2.2rem,10vw,3rem)}
+  .hero-text{padding-block:0 2rem}
+}
+
+@media (min-width:761px) and (max-width:1000px){.nav ul{gap:1rem}.nav a{font-size:.88rem}.lang{margin-inline-start:.75rem}}
+
+/* personal note */
+.words{background:#e8e8de}
+.words blockquote{font-family:var(--serif);font-size:clamp(1.2rem,2.5vw,1.65rem);line-height:1.55;max-width:46rem;margin-top:1.5rem;padding-inline-start:1.5rem;border-inline-start:5px solid var(--ochre)}
+.words blockquote p+p{margin-top:1rem}
+.words .by{margin-top:1.25rem;font-weight:600;color:var(--nile)}
 /* ---------- RTL ---------- */
 [dir="rtl"] body{line-height:1.85}
 [dir="rtl"] h1,[dir="rtl"] h2{letter-spacing:0;line-height:1.3}
@@ -168,14 +207,15 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
         <li><a href="work.html">Work</a></li>
         <li><a href="music.html">Music</a></li>
         <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
 <main>
-  <div class="hero">
-    <img class="hero-img" src="hero.jpg" alt="Peter Verney smiling, kneeling on a sandy floor in a straw-walled hut, holding a small gourd cup beside clay pots">
+  <div class="hero home">
+    <img class="hero-img" src="hero.jpg" alt="Peter Verney smiling, kneeling on a sandy floor in a straw-walled hut, holding a small gourd cup beside clay pots" style="--pos:50% 28%;--pm:30% 0">
     <div class="wrap">
       <div class="hero-text">
         <h1>Peter Verney</h1>
@@ -242,6 +282,17 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
     </div>
   </section>
 
+  <section class="words">
+    <div class="wrap">
+      <h2>A note from someone Peter helped</h2>
+      <blockquote>
+        <p>I am one of the many people Peter has helped. Without him, I would not have made it. I am deeply grateful for his incredible support over the past three years.</p>
+        <p>I have heard some of his stories and seen part of his remarkable archive, and I am sure there is much more still to be heard and seen. Mr Peter is an extraordinary human being, with a rich history that every Sudanese person should read.</p>
+      </blockquote>
+      <p class="by">— One of the people Peter helped</p>
+    </div>
+  </section>
+
   <section class="explore">
     <div class="wrap">
       <h2>Explore Peter’s world</h2>
@@ -259,7 +310,7 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
           <div class="body"><h3>Writing</h3><p>Books, reports and articles on oil, minorities and Darfur.</p></div>
         </a>
         <a class="card" href="work.html">
-          <div class="block dark">Country expert</div>
+          <img class="thumb" src="welcome-house-group.jpg" alt="Young Sudanese men in a hall with colourful paintings" loading="lazy" style="object-position:50% 40%">
           <div class="body"><h3>Work</h3><p>Asylum cases, court appearances and briefings.</p></div>
         </a>
         <a class="card" href="music.html">
@@ -302,14 +353,15 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
         <li><a href="work.html">عمله</a></li>
         <li><a href="music.html">الموسيقى</a></li>
         <li><a href="gallery.html">المعرض</a></li>
+        <li><a href="contact.html">تواصل</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
 <main>
-  <div class="hero">
-    <img class="hero-img" src="hero.jpg" alt="بيتر فيرني مبتسمًا وهو جاثٍ على أرض رملية داخل كوخ من القش، يمسك كوبًا صغيرًا من القرع بجانب أوانٍ فخارية">
+  <div class="hero home">
+    <img class="hero-img" src="hero.jpg" alt="بيتر فيرني مبتسمًا وهو جاثٍ على أرض رملية داخل كوخ من القش، يمسك كوبًا صغيرًا من القرع بجانب أوانٍ فخارية" style="--pos:50% 28%;--pm:30% 0">
     <div class="wrap">
       <div class="hero-text">
         <h1>بيتر فيرني</h1>
@@ -376,6 +428,17 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
     </div>
   </section>
 
+  <section class="words">
+    <div class="wrap">
+      <h2>كلمة من أحد الذين ساعدهم بيتر</h2>
+      <blockquote>
+        <p>كنتُ من بين الكثيرين الذين ساعدهم بيتر. ولولاه لما استطعتُ أن أنجو وأصل. أشكره من أعماق قلبي على دعمه الرائع طوال السنوات الثلاث الماضية.</p>
+        <p>سمعتُ بعضًا من حكاياته ورأيتُ جزءًا من أرشيفه المذهل، وأنا على يقين أن هناك الكثير مما ينبغي أن يُسمع ويُرى. السيد بيتر إنسان استثنائي، وله تاريخ غني ينبغي أن يقرأه كل سوداني.</p>
+      </blockquote>
+      <p class="by">— ممن ساعدهم بيتر</p>
+    </div>
+  </section>
+
   <section class="explore">
     <div class="wrap">
       <h2>اكتشف عالم بيتر</h2>
@@ -393,7 +456,7 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
           <div class="body"><h3>كتاباته</h3><p>كتب وتقارير ومقالات عن النفط والأقليات ودارفور.</p></div>
         </a>
         <a class="card" href="work.html">
-          <div class="block dark">خبير في شؤون السودان</div>
+          <img class="thumb" src="welcome-house-group.jpg" alt="شبان سودانيون في قاعة فيها لوحات ملونة" loading="lazy" style="object-position:50% 40%">
           <div class="body"><h3>عمله</h3><p>قضايا اللجوء والمثول أمام المحاكم والإحاطات.</p></div>
         </a>
         <a class="card" href="music.html">
