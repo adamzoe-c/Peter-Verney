@@ -169,6 +169,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .words blockquote{font-family:var(--serif);font-size:clamp(1.2rem,2.5vw,1.65rem);line-height:1.55;max-width:46rem;margin-top:1.5rem;padding-inline-start:1.5rem;border-inline-start:5px solid var(--ochre)}
 .words blockquote p+p{margin-top:1rem}
 .words .by{margin-top:1.25rem;font-weight:600;color:var(--nile)}
+
+/* before Khartoum */
+.roots .top{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.roots p{margin-top:1rem;max-width:40rem}
+.roots h2{margin-bottom:.5rem}
+.roots figure img{width:100%;border-radius:6px;border:1px solid #cfcbbd}
+.roots figcaption,.roots .yorks span{font-size:.88rem;color:var(--muted);margin-top:.5rem;display:block}
+.roots .yorks{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.roots .yorks img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+@media (max-width:760px){.roots .top{grid-template-columns:1fr}.roots figure{max-width:24rem}.roots .yorks{grid-template-columns:repeat(2,1fr)}}
 /* ---------- RTL ---------- */
 [dir="rtl"] body{line-height:1.85}
 [dir="rtl"] h1,[dir="rtl"] h2{letter-spacing:0;line-height:1.3}
@@ -256,6 +266,25 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
     <div class="wrap">
       <blockquote>“Life-changing decision, not regretted.”</blockquote>
       <cite>Peter, on boarding a plane to Khartoum in August 1977</cite>
+    </div>
+  </section>
+
+  <section class="roots">
+    <div class="wrap">
+      <div class="top">
+        <div>
+          <h2>Before Khartoum: 1955 and early roots</h2>
+          <p>Before boarding that plane to Khartoum in August 1977, at the age of 22, Peter Verney’s story began in 1955, in the Forester’s cottage near Sheen Gate in Richmond Park.</p>
+          <p>Life later carried him north to West Yorkshire, a world away from both royal parkland and the valleys and cities of Sudan. Yet he has never lost his dry humour or his sense of place, and still jokes now and then about heading back down south to shout, “Git orff my land!”</p>
+        </div>
+        <figure><img src="early-years.jpg" alt="A small boy with fair hair at the wheel of a pedal car on a lawn, with flowers and a bicycle behind" loading="lazy"><figcaption>A childhood photograph</figcaption></figure>
+      </div>
+      <ul class="yorks">
+        <li><img src="west-yorkshire-palestine-road.jpg" alt="A stone corner house with a Palestine Road street sign and two bicycles leaning against the wall" loading="lazy"><span>West Yorkshire: Palestine Road</span></li>
+        <li><img src="west-yorkshire-canal.jpg" alt="A canal lined with narrowboats, with old mills and autumn woods behind" loading="lazy"><span>The canal in autumn</span></li>
+        <li><img src="west-yorkshire-doors.jpg" alt="Two terraced houses with bright yellow and orange front doors" loading="lazy"><span>Front doors</span></li>
+        <li><img src="west-yorkshire-mist.jpg" alt="Stone houses climbing a misty hillside" loading="lazy"><span>Mist on the hill</span></li>
+      </ul>
     </div>
   </section>
 
@@ -402,6 +431,25 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
     <div class="wrap">
       <blockquote>«قرار غيّر حياتي، ولا أندم عليه.»</blockquote>
       <cite>بيتر، عن صعوده طائرة متجهة إلى الخرطوم في أغسطس 1977</cite>
+    </div>
+  </section>
+
+  <section class="roots">
+    <div class="wrap">
+      <div class="top">
+        <div>
+          <h2>قبل الخرطوم: 1955 وجذوره الأولى</h2>
+          <p>قبل أن يصعد الطائرة المتجهة إلى الخرطوم في أغسطس 1977، وهو في الثانية والعشرين، بدأت قصة بيتر فيرني عام 1955 في بيت حارس الغابة قرب بوابة شين في متنزه ريتشموند.</p>
+          <p>ثم حملته الحياة شمالًا إلى غرب يوركشاير، وهو عالم بعيد كل البعد عن المتنزه الملكي وعن وديان السودان ومدنه. ومع ذلك لم يفقد روحه الساخرة الجافة ولا إحساسه بالمكان، وما زال يمزح بين الحين والآخر بأنه سيعود إلى الجنوب ليصيح: <bdi dir="ltr">“Git orff my land!”</bdi> (أي: ابتعدوا عن أرضي!)</p>
+        </div>
+        <figure><img src="early-years.jpg" alt="طفل صغير أشقر خلف مقود سيارة بدّالات على مرج، وخلفه أزهار ودراجة" loading="lazy"><figcaption>صورة من الطفولة</figcaption></figure>
+      </div>
+      <ul class="yorks">
+        <li><img src="west-yorkshire-palestine-road.jpg" alt="بيت حجري على زاوية الشارع عليه لافتة «Palestine Road» ودراجتان مسندتان إلى الجدار" loading="lazy"><span>غرب يوركشاير: شارع فلسطين</span></li>
+        <li><img src="west-yorkshire-canal.jpg" alt="قناة مائية تصطف عليها قوارب ضيقة، وخلفها مصانع قديمة وغابات الخريف" loading="lazy"><span>القناة في الخريف</span></li>
+        <li><img src="west-yorkshire-doors.jpg" alt="بيتان متلاصقان بابهما أصفر وبرتقالي زاهيان" loading="lazy"><span>أبواب البيوت</span></li>
+        <li><img src="west-yorkshire-mist.jpg" alt="بيوت حجرية تتسلق سفح تلة يكسوها الضباب" loading="lazy"><span>ضباب على التلة</span></li>
+      </ul>
     </div>
   </section>
 
