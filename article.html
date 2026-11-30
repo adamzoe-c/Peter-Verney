@@ -202,6 +202,41 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 html[lang="ar"] .L.en{display:none}
 html[lang="ar"] .L.ar{display:block}
 html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto Naskh Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+
+/* ===== desktop refresh: light header, split hero (no black fade), smaller flags, plain menu button ===== */
+.lang{gap:.4rem}
+.lang a{border-radius:2px;border-width:1.5px}
+.lang img{width:28px;height:19px}
+.menu-btn{background:none;border:0;border-bottom:2px solid var(--ochre);border-radius:0;padding:.4rem 0;color:inherit}
+@media (max-width:760px){
+  .lang img{width:26px;height:17px}
+  .menu-btn{margin-inline-start:1rem}
+}
+@media (min-width:761px){
+  .site-header{background:var(--paper);color:var(--ink);border-bottom:1px solid #d9d8cf}
+  .site-header .wrap{padding-block:.85rem}
+  .lang a{border-color:rgba(23,21,15,.28)}
+  .lang a[aria-current="true"]{border-color:var(--ochre)}
+  .lang a:hover{border-color:var(--ink)}
+
+  .hero,.hero.home{display:flex;align-items:stretch;background:var(--paper);color:var(--ink);isolation:auto;
+    min-height:clamp(420px,62vh,620px)}
+  .hero.home{min-height:clamp(520px,78vh,740px)}
+  .hero::after{display:none}
+  .hero>.wrap{width:50%;margin:0;display:flex;align-items:center;padding:clamp(2.5rem,6vw,5rem) clamp(2rem,5vw,4.5rem);padding-inline-start:max(1.25rem,calc((100vw - 1120px) / 2 + 1.25rem))}
+  .hero-text{padding-block:0;max-width:34rem}
+  .hero .hero-img,[dir="rtl"] .hero .hero-img{position:absolute;z-index:0;top:0;bottom:0;height:100%;width:50%;
+    aspect-ratio:auto;object-fit:cover;object-position:var(--pos,50% 30%);
+    -webkit-mask-image:none;mask-image:none}
+  .hero .hero-img{right:0;left:auto}
+  [dir="rtl"] .hero .hero-img{left:0;right:auto}
+  .hero h1,.hero.home h1{font-size:clamp(2.4rem,4.2vw,4rem);line-height:1.08;color:var(--ink)}
+  .hero.home h1{font-size:clamp(2.8rem,5vw,4.6rem)}
+  .hero .lead{color:var(--nile)}
+  .hero .sub{color:var(--muted)}
+  .hero .btn.ghost{color:var(--ink);border-color:var(--nile)}
+  .hero .btn.ghost:hover{background:rgba(31,74,61,.1);border-color:var(--nile)}
+}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
