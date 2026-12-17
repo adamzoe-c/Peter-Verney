@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){var l='en';try{var m=location.search.match(/[?&]lang=(ar|en)/);if(m){l=m[1];localStorage.setItem('pv-lang',l)}else{l=localStorage.getItem('pv-lang')||((navigator.language||'').slice(0,2)==='ar'?'ar':'en')}}catch(e){}if(l!=='ar')l='en';var d=document.documentElement;d.lang=l;d.dir=l==='ar'?'rtl':'ltr'})();</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2317150f%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23d08a2e%27%3EPV%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#17150f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Peter Verney">
+<meta property="og:title" content="Recollections">
+<meta property="og:description" content="Short stories from Peter Verney’s years in Sudan and beyond, in his own words.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<title>Recollections</title>
+<meta name="description" content="Short stories from Peter Verney’s years in Sudan and beyond, in his own words.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17150f; --paper:#f3f2ec; --nile:#1f4a3d; --ochre:#d08a2e; --red:#b3261e; --muted:#5c5a50;
+  --serif:"Fraunces", Georgia, "Times New Roman", serif;
+  --sans:"Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:1.0625rem;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+
+/* ---------- header ---------- */
+/* language rectangles */
+.lang{display:flex;gap:.5rem;margin-inline-start:1.5rem}
+.lang a{display:block;line-height:0;border-radius:3px;border:2px solid rgba(255,255,255,.55);overflow:hidden}
+.lang a[aria-current="true"]{border-color:var(--ochre)}
+.lang a:hover{border-color:#fff}
+.lang img{width:36px;height:24px;object-fit:cover}
+
+/* honour section */
+.honour .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.honour img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:6px}
+.honour h2{margin-bottom:1.1rem}
+.honour p+p{margin-top:1rem}
+
+.site-header{position:absolute;inset:0 0 auto 0;z-index:10;color:#fff}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:1.25rem}
+.brand{font-family:var(--serif);font-size:1.25rem;text-decoration:none;font-weight:600}
+.nav ul{display:flex;gap:1.75rem;list-style:none}
+.nav a{text-decoration:none;font-size:.95rem;font-weight:500;padding-block:.35rem;border-bottom:2px solid transparent}
+.nav a:hover,.nav a[aria-current="page"]{border-color:var(--ochre)}
+.menu-btn{display:none;background:rgba(23,21,15,.55);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:.5rem 1rem;font:inherit;font-weight:500;cursor:pointer}
+
+/* ---------- hero: text sits on the photo ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:var(--ink);color:#fff;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero-img{position:absolute;z-index:-2;top:0;right:0;height:100%;width:auto;max-width:none;aspect-ratio:3/4;object-fit:cover;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 38%);mask-image:linear-gradient(to right,transparent 0,#000 38%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(23,21,15,.88) 0,rgba(23,21,15,.35) 38%,rgba(23,21,15,0) 62%)}
+.hero-text{padding-block:clamp(2rem,8vh,5rem);max-width:36rem}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(3rem,7.5vw,6rem);line-height:1;letter-spacing:-.02em}
+.hero .lead{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.3;margin-top:1.1rem;color:#f1e6cf}
+.hero .sub{margin-top:1rem;max-width:30rem;color:#e6e3d8}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:600;padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--ochre)}
+.btn.primary{background:var(--ochre);color:var(--ink)}
+.btn.primary:hover{background:#e29a3c}
+.btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.flagbar{position:absolute;left:0;right:0;bottom:0;height:6px;display:flex}
+.flagbar i{flex:1}.flagbar i:nth-child(1){background:var(--red)}.flagbar i:nth-child(2){background:#fff}.flagbar i:nth-child(3){background:#000}.flagbar i:nth-child(4){background:#1b7a3f}
+
+/* ---------- facts + intro ---------- */
+section{padding-block:clamp(3rem,8vw,5.5rem)}
+.facts{background:var(--nile);color:#fff;padding-block:1.75rem}
+.facts ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.facts li{font-size:.95rem;line-height:1.4;color:#dbe6df;border-inline-start:3px solid var(--ochre);padding-inline-start:.9rem}
+.facts strong{display:block;font-family:var(--serif);font-size:1.6rem;font-weight:600;color:#fff}
+.intro .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,4vw,2.75rem);line-height:1.12;letter-spacing:-.01em}
+.intro p{max-width:40rem}.intro p+p{margin-top:1rem}
+
+/* ---------- quote ---------- */
+.quote{background:var(--ink);color:#fff;text-align:center}
+.quote blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,4vw,2.75rem);line-height:1.25;max-width:46rem;margin-inline:auto}
+.quote cite{display:block;margin-top:1.25rem;font-style:normal;color:#d9c9a3;font-size:.95rem}
+
+/* ---------- explore cards ---------- */
+.explore h2{margin-bottom:2rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{display:flex;flex-direction:column;background:#fff;text-decoration:none;border:1px solid #d9d8cf;border-radius:6px;overflow:hidden;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--ochre)}
+.card .thumb{aspect-ratio:4/3;width:100%;object-fit:cover;background:var(--nile)}
+.card .block{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:1.25rem;text-align:center;font-family:var(--serif);font-size:1.5rem;line-height:1.2;color:#fff;background:var(--nile)}
+.card .block.dark{background:var(--ink)}
+.card .body{padding:1.1rem 1.25rem 1.4rem}
+.card h3{font-family:var(--serif);font-size:1.35rem;font-weight:600;line-height:1.2}
+.card p{margin-top:.4rem;color:var(--muted);font-size:.97rem}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#bdb9ab;padding-block:2rem;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ---------- tablet + mobile ---------- */
+@media (max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .facts ul{grid-template-columns:repeat(2,1fr)}
+  .intro .wrap,.honour .wrap{grid-template-columns:1fr}
+  .honour img{aspect-ratio:4/3}
+}
+@media (max-width:760px){
+  .menu-btn{display:inline-block;margin-inline-start:.75rem}
+  .lang{margin-inline-start:auto}
+  .lang img{width:32px;height:21px}
+  .nav{position:absolute;top:100%;left:0;right:0;background:rgba(23,21,15,.96);display:none;padding:.5rem 1.25rem 1.25rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.25rem}
+  .nav a{display:block;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:1.05rem}
+  .hero-img{width:100%;height:100%;aspect-ratio:auto;object-position:30% 0;-webkit-mask-image:none;mask-image:none}
+  .hero::after{background:linear-gradient(to top,rgba(23,21,15,.96) 0,rgba(23,21,15,.82) 24%,rgba(23,21,15,0) 50%,rgba(23,21,15,.35) 100%)}
+  .hero-text{padding-top:0;padding-bottom:2rem}
+  .hero h1{font-size:clamp(2.4rem,11vw,3.2rem)}
+  .hero .lead{font-size:1.1rem;margin-top:.6rem}
+  .hero .sub{display:none}
+  .btns{gap:.6rem;margin-top:1.1rem;flex-wrap:nowrap}
+  .btn{flex:1 1 0;text-align:center;padding:.8rem .5rem;font-size:.95rem}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+
+/* contact */
+.hero.plain{background:linear-gradient(155deg,#17150f 0,#17150f 45%,#1f4a3d 130%)}
+.hero.short{min-height:48vh;min-height:48svh}
+.sec{padding-block:clamp(2.5rem,7vw,4.5rem)}
+.ccard{background:#fff;border:1px solid #d9d8cf;border-inline-start:6px solid var(--ochre);border-radius:6px;padding:clamp(1.5rem,4vw,2.5rem);max-width:34rem}
+.ccard h2{direction:ltr;text-align:start;unicode-bidi:isolate}
+.ccard p{margin-top:.5rem;color:var(--muted)}
+.ccard .btn{margin-top:1.5rem}
+.cta{background:var(--nile);color:#fff}
+.cta .wrap{display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+@media (max-width:520px){.hero.short{min-height:42vh;min-height:42svh}.cta .btns{width:100%}.ccard .btn{width:100%}}
+
+/* ===== unified layout: same header, same cover hero on every page ===== */
+.site-header{position:relative;background:var(--ink)}
+.site-header .wrap{padding-block:1rem}
+.hero{min-height:62vh;min-height:62svh;align-items:flex-end}
+.hero.home{min-height:86vh;min-height:86svh}
+.hero-img{aspect-ratio:auto;width:62%;object-fit:cover;object-position:var(--pos,50% 30%);
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 var(--fade,28%));mask-image:linear-gradient(to right,transparent 0,#000 var(--fade,28%))}
+.hero h1{font-size:clamp(2.6rem,5vw,4.6rem);line-height:1.05}
+.hero.home h1{font-size:clamp(3rem,6.2vw,5.4rem)}
+.hero-text{padding-block:clamp(2.5rem,8vh,5rem)}
+@media (min-width:761px){[dir="rtl"] .hero-img{right:auto;left:0;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 var(--fade,28%));mask-image:linear-gradient(to left,transparent 0,#000 var(--fade,28%))}}
+.story .wrap{max-width:none}
+.story .wrap>*{max-width:46rem}
+.story figure{margin:1.75rem 0}
+@media (max-width:760px){
+  .hero{min-height:var(--hm,76svh)}
+  .hero.home{min-height:92vh;min-height:92svh}
+  .hero-img{width:100%;object-position:var(--pm,50% 20%);-webkit-mask-image:none;mask-image:none}
+  .hero h1{font-size:clamp(2.2rem,10vw,3rem)}
+  .hero-text{padding-block:0 2rem}
+}
+
+@media (min-width:761px) and (max-width:1000px){.nav ul{gap:1rem}.nav a{font-size:.88rem}.lang{margin-inline-start:.75rem}}
+/* ---------- RTL ---------- */
+[dir="rtl"] body{line-height:1.85}
+[dir="rtl"] h1,[dir="rtl"] h2{letter-spacing:0;line-height:1.3}
+[dir="rtl"] .hero h1{line-height:1.2}
+[dir="rtl"] .quote blockquote{font-style:normal}
+@media (min-width:761px){
+  [dir="rtl"] .hero-img{right:auto;left:0;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 38%);mask-image:linear-gradient(to left,transparent 0,#000 38%)}
+}
+
+
+/* language switching (both languages live in this one file) */
+.L.ar{display:none}
+html[lang="ar"] .L.en{display:none}
+html[lang="ar"] .L.ar{display:block}
+html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto Naskh Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+
+/* ===== desktop refresh: light header, split hero (no black fade), smaller flags, plain menu button ===== */
+.lang{gap:.4rem}
+.lang a{border-radius:2px;border-width:1.5px}
+.lang img{width:28px;height:19px}
+.menu-btn{background:none;border:0;border-bottom:2px solid var(--ochre);border-radius:0;padding:.4rem 0;color:inherit}
+@media (max-width:760px){
+  .lang img{width:26px;height:17px}
+  .menu-btn{margin-inline-start:1rem}
+}
+@media (min-width:761px){
+  .site-header{background:var(--paper);color:var(--ink);border-bottom:1px solid #d9d8cf}
+  .site-header .wrap{padding-block:.85rem}
+  .lang a{border-color:rgba(23,21,15,.28)}
+  .lang a[aria-current="true"]{border-color:var(--ochre)}
+  .lang a:hover{border-color:var(--ink)}
+
+  .hero,.hero.home{display:flex;align-items:stretch;background:var(--paper);color:var(--ink);isolation:auto;
+    min-height:clamp(420px,62vh,620px)}
+  .hero.home{min-height:clamp(520px,78vh,740px)}
+  .hero::after{display:none}
+  .hero>.wrap{width:50%;margin:0;display:flex;align-items:center;padding:clamp(2.5rem,6vw,5rem) clamp(2rem,5vw,4.5rem);padding-inline-start:max(1.25rem,calc((100vw - 1120px) / 2 + 1.25rem))}
+  .hero-text{padding-block:0;max-width:34rem}
+  .hero .hero-img,[dir="rtl"] .hero .hero-img{position:absolute;z-index:0;top:0;bottom:0;height:100%;width:50%;
+    aspect-ratio:auto;object-fit:cover;object-position:var(--pos,50% 30%);
+    -webkit-mask-image:none;mask-image:none}
+  .hero .hero-img{right:0;left:auto}
+  [dir="rtl"] .hero .hero-img{left:0;right:auto}
+  .hero h1,.hero.home h1{font-size:clamp(2.4rem,4.2vw,4rem);line-height:1.08;color:var(--ink)}
+  .hero.home h1{font-size:clamp(2.8rem,5vw,4.6rem)}
+  .hero .lead{color:var(--nile)}
+  .hero .sub{color:var(--muted)}
+  .hero .btn.ghost{color:var(--ink);border-color:var(--nile)}
+  .hero .btn.ghost:hover{background:rgba(31,74,61,.1);border-color:var(--nile)}
+}
+
+/* recollections */
+.jumpbar{padding-block:1.5rem;background:#fff;border-bottom:1px solid #d9d8cf}
+.jump{display:flex;flex-wrap:wrap;gap:.5rem}
+.jump a{text-decoration:none;font-weight:600;font-size:.92rem;background:#eceee8;border-radius:999px;padding:.4rem .95rem;color:var(--ink)}
+.jump a:hover{background:var(--ochre)}
+.rec{padding-block:clamp(2.5rem,6vw,4rem);scroll-margin-top:1rem}
+.rec:nth-of-type(even){background:#e8e8de}
+.rec .meta{margin-top:.4rem;font-size:.9rem;font-weight:600;color:var(--nile)}
+.rec .body{max-width:44rem}
+.rec .body p{margin-top:1rem}
+.rec .sub{font-family:var(--serif);font-size:1.35rem;margin-top:2.25rem}
+.rec .btns{margin-top:1.5rem}
+.rec .figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1rem;margin-top:1.75rem}
+.rec .figs.one{grid-template-columns:minmax(0,26rem)}
+.rec figure{margin:0}
+.rec figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;border:1px solid #cfcbbd;background:#ddd}
+.rec .figs.one img{aspect-ratio:auto;height:auto}
+.rec figcaption{font-size:.88rem;color:var(--muted);margin-top:.45rem;line-height:1.45}
+.cta{background:var(--nile);color:#fff}
+.cta .wrap{display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+@media (max-width:560px){.rec .figs{grid-template-columns:1fr 1fr}.rec .figs.one{grid-template-columns:1fr}.cta .btns{width:100%}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="L en">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Peter Verney</a>
+    <div class="lang" role="group" aria-label="Language">
+      <a href="?lang=ar" hreflang="ar" lang="ar" title="العربية"><img src="ara.png" alt="العربية"></a>
+      <a href="?lang=en" hreflang="en" lang="en" title="English" aria-current="true"><img src="eng.png" alt="English"></a>
+    </div>
+    <button class="menu-btn" data-open="Menu" data-close="Close" type="button" aria-expanded="false" aria-controls="nav-en">Menu</button>
+    <nav class="nav" id="nav-en" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="story.html">His story</a></li>
+        <li><a href="article.html">Writing</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a aria-current="page" href="recollections.html">Recollections</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <img class="hero-img" src="jebel-uri-summit.jpg" alt="Two men resting on rocks with a wide mountain view behind" style="--pos:40% 62%;--pm:55% 60%">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>Recollections</h1>
+        <p class="lead">Short stories from Sudan and beyond, in Peter’s own words.</p>
+      </div>
+    </div>
+    <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+  <section class="jumpbar"><div class="wrap"><nav class="jump" aria-label="Stories"><a href="#sword">The sword, 1977</a><a href="#scarf">The scarf, 1978</a><a href="#zar">Zar</a><a href="#boxes">Ammunition boxes</a><a href="#uri">Jebel Uri, 1986</a><a href="#uranium">Uranium</a><a href="#cuba">Cuba, 2003</a><a href="#horse">Riding</a></nav></div></section>
+  <article class="rec" id="sword"><div class="wrap"><h2>A sword from Kassala, 1977</h2><div class="meta">From Peter’s posts on X</div><div class="body"><p>Should have posted this on St George’s Day: a sword bought from a camel-outfitter in Kassala, Eastern Sudan, in 1977. It is inscribed in Amharic to the Ethiopian Emperor Menelik and St George, with the chap on horseback fighting a dragon.</p><p>They tried to sell me one of the modern-day Hadendowa swords made from car suspension leaves, “look how bendy!”, but brought this European-made beauty out from under the counter when coaxed. The original jewelled handle had been lost and crudely replaced, so it was a bargain at £Sud16.</p></div><div class="figs one"><figure><img src="sword-kassala-1977.jpg" alt="A sword blade engraved with script and a rider fighting a dragon" loading="lazy"><figcaption>The engraved blade, with St George and the dragon.</figcaption></figure></div></div></article>
+  <article class="rec" id="scarf"><div class="wrap"><h2>A handspun scarf, 1978</h2><div class="meta">From Peter’s posts on X</div><div class="body"><p>Helped a woman get her pram off the bus at Ladbroke Grove; she asked where my handspun scarf came from. A refugee weaving project near Gedaref, I said: I worked there in 1978.</p><p>“I knew it,” she said, delighted, “Eritrean like me! But made before I was born!” It cheered us both.</p></div></div></article>
+  <article class="rec" id="zar"><div class="wrap"><h2>Zar recollections</h2><div class="meta">Omdurman, 1980s · from Peter’s thread on X, in his own words</div><div class="body"><p>When I lived in Beyt el Mal in Omdurman I met my wife Lena, who was South Sudanese but raised in Khartoum. She was a sort of Queen Bee character: she and her friends used to hold court in our compound, and I learned most of my Arabic from her.</p><p>In the early 1980s she introduced me to the Zar, and her group of women invited me to attend unobtrusively. I did this three or four times and made audio recordings.</p><p>In May 1989 she asked if I would support a Zar session of her own. We agreed that I would use the video camera I had been lent by my employer for work, and let the women explain Zar in their own words. It all went wonderfully, until the fourth and last day.</p><p>We had been to the Nile and returned, and the women were playing daloka songs, when the police arrived in a lorry and forced everyone on board at gunpoint. I was taken to the police station in my own Land Rover, with a gun at my ribs, accused of being a spy making obscene videos. In the confusion I managed to retrieve the first videotape from the camera bag and stuff it down my trousers.</p><p>The women challenged the police, saying the station chief’s own mother took part in Zar, and that all he wanted was a bribe from the khawaja. We were released on bail the next day, and appeared in court a few weeks later. The civil court judge was one of the old-school decent type, and he threw out the charges of spying, obscenity and the rest.</p><p>The women were free, but Lena and I had to go before the sharia judges, because a bottle of whisky had been seized along with the camera and tape. I took responsibility for it. They gave Lena and me 25 lashes (a discount for being Christian), done literally by the book, with a Quran under the armpit: not the horrible lashing I have seen of others more vulnerable.</p><p>The police then said I had to pay a big fine on the spot or face a month in jail. From the courtroom balcony we saw the civil court judge leaving in his car and shouted to people below to stop him. He told the police to let me go with an escort to fetch the money. I drove to the British Embassy, and by chance an Englishman I knew came in and lent me the money, so I raced back to the court in Omdurman and avoided a month in prison.</p><p>I never saw the camera and the second tape again. I suspect they were “confiscated”, as my sound system was after I gave it to my South Sudanese brother-in-law.</p><p>The best bit was when I stopped recording, the batteries being dead, and sat with the women, letting myself be absorbed into the rhythm. After a while the birdlike little old lady next to me looked at the others and said, “Az Zar betaw nazil”, and they nodded in agreement. They had spotted a mesmeric state, I guess. She unfolded her tobe, extended half of it over me and said, “Yallah, ya waladi, eilab”: off you go (in spirit), my son, play. I could feel what I can only describe as something bonding us, some weaving of spiritual threads. It was certainly a kind of magic.</p><p>Zar integrates several therapeutic processes within the framework of a humanistic belief system. Deeply ancient, it does not contend against Islam but accommodates it. Elements of aromatherapy, music therapy and massage all contribute, but the whole is way more than the parts. Before the 1989 coup there was a move to recognise the therapeutic role of Zar in building resilience and warding off neurosis and depression. The Tijani el Mahi hospital invited psychiatric specialists from abroad to witness Zar sessions, but I don’t know if it went ahead.</p></div><div class="btns"><a class="btn primary" href="music.html">Hear women’s songs recorded in Omdurman</a></div></div></article>
+  <article class="rec" id="boxes"><div class="wrap"><h2>Loudspeakers in ammunition boxes</h2><div class="meta">From Peter’s posts on X · #repurpose</div><div class="body"><p>In the spirit of my pacifist grandfather and my mum’s WW2 “make do and mend” improvisation, I used ex-military ammunition boxes in 1980s Sudan to house loudspeakers and amplifiers, to play music for people.</p><p>Handy in rough, dusty conditions. And generally non-lethal.</p></div></div></article>
+  <article class="rec" id="uri"><div class="wrap"><h2>Jebel Uri, North Darfur, 1986</h2><div class="meta">With Kevin Browne and Mark · an “anti-Thesiger” trek from Kutum</div><div class="body"><p>1986: when an idiot in ill-fitting deck shoes could wander around North Darfur with nothing to fear except the traversing of stony foothills that could twist an ankle. With Kevin and Mark, doing an Eric Newby / Wilfred Thesiger tribute, but without the latter’s masochism.</p><p>We bivouacked between the 400-year-old walls of the abandoned city at Uri, living off stone-baked bread, lentils and porridge. Water came from wells dug through solid stone.</p><p>The view from the Sultan’s Palace on Jebel Uri, the palace of the Tunjur Sultan Chow Dorshid, is one to meditate on. In the foreground of one photo is Kevin: “Whatever would Wilfred have said?” And I took Bob Geldof’s jacket with me on this trip. Shoes would have been better, mind.</p></div><div class="figs"><figure><img src="jebel-uri-deck-shoes.jpg" alt="A young man in a headscarf and deck shoes standing in a dry riverbed below a cliff" loading="lazy"><figcaption>Ill-fitting deck shoes, 1986.</figcaption></figure><figure><img src="jebel-uri-summit.jpg" alt="Two men resting shirtless on rocks above a wide plain of hills" loading="lazy"><figcaption>Resting on the summit above the foothills.</figcaption></figure><figure><img src="jebel-uri-bread.jpg" alt="A man crouching at a small fire baking bread between stones" loading="lazy"><figcaption>Stone-baked bread at the bivouac.</figcaption></figure><figure><img src="jebel-uri-bivouac.jpg" alt="A cloth shelter beside a dry-stone wall, with two men at rest" loading="lazy"><figcaption>The bivouac between the old walls at Uri.</figcaption></figure><figure><img src="jebel-uri-boulder.jpg" alt="A person sitting on a huge boulder above fields and a village" loading="lazy"><figcaption>Meditating on the view from the Sultan’s Palace.</figcaption></figure><figure><img src="jebel-uri-view.jpg" alt="A figure standing on a ridge looking over a plain with two conical hills" loading="lazy"><figcaption>Another view from the Sultan’s Palace, with Kevin in the foreground.</figcaption></figure><figure><img src="jebel-uri-kite.jpg" alt="A shirtless man on rocks holding a kite shaped like an aeroplane" loading="lazy"><figcaption>“One of my happy places.” Mucking about on Jebel Uri, 1986.</figcaption></figure><figure><img src="sudan-club-1982.jpg" alt="A young man in sunglasses sitting at a table with a jug" loading="lazy"><figcaption>1982: having tea at the Sudan Club, Khartoum.</figcaption></figure></div><h3 class="sub">Kevin Browne</h3><div class="figs one"><figure><img src="jebel-uri-portrait.jpg" alt="A young man with curly hair sitting among rocks above a plain" loading="lazy"><figcaption>Kevin Browne, who led the trek.</figcaption></figure></div><div class="body"><p>Kevin Browne died after a serious illness. He led our “anti-Thesiger” trek to Jebel Uri in Darfur in 1986. Legendary for his tales, tall and otherwise, he introduced me to the music of Glenn Gould and Miles Davis, and persuaded me to climb a mountain. Great piano, too.</p></div></div></article>
+  <article class="rec" id="uranium"><div class="wrap"><h2>A question about uranium</h2><div class="meta">From Peter’s posts on X</div><div class="body"><p>In the 1980s uranium was being touted around hotels and auctioned in a Khartoum Airport hangar, in Sadiq’s time as prime minister. “First Tuesday” made a UK TV documentary about it, but I can’t find it. Does anyone else remember?</p><p>I still don’t understand why there were young men hanging around trying to sell uranium to, it seemed, any khawaja or random foreigner. Who was sending them out to do this, and who knew what among the authorities? Personally I kept a safe distance as much as I could.</p></div></div></article>
+  <article class="rec" id="cuba"><div class="wrap"><h2>Cuba, 2003</h2><div class="meta">From Peter’s posts on X</div><div class="body"><p>Small Rita and I went to the Matanzas School of Arts with a suitcase full of musical-instrument bits and bobs, a small present from West Yorkshire. We were given a welcoming choral performance, a guided tour, and this certificate. It has just resurfaced.</p></div><div class="figs one"><figure><img src="cuba-matanzas-certificate.jpg" alt="A handwritten certificate of donation with a round stamp, in Spanish" loading="lazy"><figcaption>The certificate of donation from the Escuela Vocacional de Arte “Alfonso Pérez Isaac”, Matanzas, dated 15 December 2003.</figcaption></figure></div></div></article>
+  <article class="rec" id="horse"><div class="wrap"><h2>Riding in Yorkshire</h2><div class="meta">From Peter’s posts on X</div><div class="body"><p>Took this lad from Darfur out riding horses in Yorkshire, his first time since fleeing Sudan, and he impressed the stable owner with his knowledge and ability. It did him a world of good, too.</p></div><div class="figs one"><figure><img src="horse-riding-yorkshire.jpg" alt="A smiling young man in a riding helmet beside a horse, with fields behind" loading="lazy"><figcaption>Out riding in Yorkshire.</figcaption></figure></div></div></article>
+  <section class="cta"><div class="wrap">
+    <h2>More of his story</h2>
+    <div class="btns"><a class="btn primary" href="story.html">His story</a><a class="btn ghost" href="gallery.html">Gallery</a></div>
+  </div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Photographs from Peter’s personal archive.</span>
+  </div>
+</footer>
+
+</div>
+<div class="L ar">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">بيتر فيرني</a>
+    <div class="lang" role="group" aria-label="Language">
+      <a href="?lang=ar" hreflang="ar" lang="ar" title="العربية" aria-current="true"><img src="ara.png" alt="العربية"></a>
+      <a href="?lang=en" hreflang="en" lang="en" title="English"><img src="eng.png" alt="English"></a>
+    </div>
+    <button class="menu-btn" data-open="القائمة" data-close="إغلاق" type="button" aria-expanded="false" aria-controls="nav-ar">القائمة</button>
+    <nav class="nav" id="nav-ar" aria-label="Main">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html">عن بيتر</a></li>
+        <li><a href="story.html">قصته</a></li>
+        <li><a href="article.html">كتاباته</a></li>
+        <li><a href="work.html">عمله</a></li>
+        <li><a href="music.html">الموسيقى</a></li>
+        <li><a aria-current="page" href="recollections.html">ذكريات</a></li>
+        <li><a href="gallery.html">المعرض</a></li>
+        <li><a href="contact.html">تواصل</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <img class="hero-img" src="jebel-uri-summit.jpg" alt="رجلان يستريحان على الصخور وخلفهما منظر جبلي واسع" style="--pos:40% 62%;--pm:55% 60%">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>ذكريات</h1>
+        <p class="lead">حكايات قصيرة من السودان وخارجه، بكلمات بيتر نفسه.</p>
+      </div>
+    </div>
+    <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+  <section class="jumpbar"><div class="wrap"><nav class="jump" aria-label="الحكايات"><a href="#sword">السيف، 1977</a><a href="#scarf">الوشاح، 1978</a><a href="#zar">الزار</a><a href="#boxes">صناديق الذخيرة</a><a href="#uri">جبل أوري، 1986</a><a href="#uranium">اليورانيوم</a><a href="#cuba">كوبا، 2003</a><a href="#horse">ركوب الخيل</a></nav></div></section>
+  <article class="rec" id="sword"><div class="wrap"><h2>سيف من كسلا، 1977</h2><div class="meta">من منشورات بيتر على إكس</div><div class="body"><p>كان ينبغي أن أنشر هذا في يوم القديس جورج: سيف اشتريته من تاجر عُدّة للجمال في كسلا بشرق السودان عام 1977. منقوش عليه بالأمهرية إهداءٌ إلى الإمبراطور الإثيوبي منليك والقديس جورج، مع صورة الفارس وهو يقاتل التنين.</p><p>حاولوا أن يبيعوني أحد سيوف الهدندوة الحديثة المصنوعة من نوابض السيارات، «انظر كم هو مرن!»، لكنهم أخرجوا هذا السيف الأوروبي الصنع الجميل من تحت المنضدة بعد قليل من الإقناع. وكان المقبض المرصّع الأصلي قد ضاع واستُبدل به آخر بشكل فجّ، فكان صفقة رابحة بستة عشر جنيهًا سودانيًا.</p></div><div class="figs one"><figure><img src="sword-kassala-1977.jpg" alt="نصل سيف منقوش عليه كتابة وفارس يقاتل تنينًا" loading="lazy"><figcaption>نصل السيف المنقوش، وعليه القديس جورج والتنين.</figcaption></figure></div></div></article>
+  <article class="rec" id="scarf"><div class="wrap"><h2>وشاح مغزول يدويًا، 1978</h2><div class="meta">من منشورات بيتر على إكس</div><div class="body"><p>ساعدتُ امرأة على إنزال عربة طفلها من الحافلة في لادبروك غروف، فسألتني من أين جاء وشاحي المغزول يدويًا. قلت: من مشروع نسج للاجئين قرب القضارف، وقد عملتُ هناك عام 1978.</p><p>فقالت مسرورة: «كنت أعرف! إريترية مثلي! لكنه صُنع قبل أن أولد!» وأسعدنا ذلك كلينا.</p></div></div></article>
+  <article class="rec" id="zar"><div class="wrap"><h2>ذكريات الزار</h2><div class="meta">أم درمان، الثمانينيات · من سلسلة بيتر على إكس، بكلماته</div><div class="body"><p>حين كنت أسكن في بيت المال بأم درمان التقيتُ زوجتي لينا، وهي جنوبية سودانية نشأت في الخرطوم. كانت أشبه بـ«ملكة النحل»: تعقد هي وصديقاتها مجلسهن في فناء بيتنا، وقد تعلمتُ معظم عربيتي منها.</p><p>وفي مطلع الثمانينيات عرّفتني بالزار، ودعتني مجموعتها من النساء لأحضر بهدوء دون أن ألفت الانتباه. فحضرتُ ثلاث أو أربع مرات وسجّلتُ تسجيلات صوتية.</p><p>وفي مايو 1989 سألتني إن كنت أدعم جلسة زار خاصة بها. اتفقنا أن أستخدم كاميرا الفيديو التي أعارتني إياها جهة عملي، وأن أترك النساء يشرحن الزار بكلماتهن. وسار كل شيء على أحسن وجه، حتى اليوم الرابع والأخير.</p><p>كنا قد ذهبنا إلى النيل وعدنا، وكانت النساء يعزفن أغاني الدلوكة، حين وصلت الشرطة في شاحنة وأجبرت الجميع على الصعود تحت تهديد السلاح. واقتادوني إلى مركز الشرطة في سيارتي اللاند روفر ومسدس في خاصرتي، واتهموني بأنني جاسوس أصوّر أفلامًا فاضحة. وفي الفوضى استطعت أن أخرج شريط الفيديو الأول من حقيبة الكاميرا وأدسّه في بنطالي.</p><p>وتحدّت النساء الشرطة، قائلات إن والدة قائد المركز نفسها تشارك في الزار، وإنه لا يريد إلا رشوة من الخواجة. وأُفرج عنا بكفالة في اليوم التالي، ومثلنا أمام المحكمة بعد أسابيع. وكان قاضي المحكمة المدنية من الطراز القديم الشريف، فأسقط تهم التجسس والفحش وغيرها.</p><p>وأصبحت النساء حرّات، لكن لينا وأنا مثلنا أمام قضاة الشريعة لأن زجاجة ويسكي صودرت مع الكاميرا والشريط. وتحمّلتُ مسؤوليتها، فحكموا علينا بخمس وعشرين جلدة (بخصم لأننا مسيحيان)، نُفّذت حرفيًا وفق الكتاب، والمصحف تحت الإبط؛ لا كالجلد الفظيع الذي رأيته يقع على من هم أضعف.</p><p>ثم قالت الشرطة إن عليّ أن أدفع غرامة كبيرة فورًا أو أسجن شهرًا. ومن شرفة المحكمة رأينا قاضي المحكمة المدنية يغادر بسيارته، فصرخنا للناس في الأسفل أن يوقفوه. فأمر الشرطة أن تطلق سراحي بمرافقة لأحضر المبلغ. فقدتُ سيارتي إلى السفارة البريطانية، وبالمصادفة دخل إنجليزي أعرفه فأقرضني المال، فعدتُ مسرعًا إلى المحكمة في أم درمان وتجنبتُ شهرًا في السجن.</p><p>ولم أرَ الكاميرا ولا الشريط الثاني بعد ذلك. أظنهما «صودرا»، كما صودر جهاز الصوت عندي بعد أن أعطيته لصهري الجنوبي.</p><p>وأجمل ما في الأمر كان حين توقفتُ عن التسجيل (نفدت البطاريات) وجلستُ مع النساء أترك نفسي تذوب في الإيقاع. وبعد قليل نظرت العجوز الصغيرة الشبيهة بالطائر إلى الأخريات وقالت: <bdi dir="ltr">“Az Zar betaw nazil”</bdi>، فأومأن موافقات؛ لقد لاحظن حالة تنويم، على ما أظن. ثم فردت ثوبها ومدّت نصفه فوقي وقالت: <bdi dir="ltr">“Yallah, ya waladi, eilab”</bdi>، أي: اذهب (بروحك) يا ولدي، العب. شعرتُ بشيء لا أستطيع وصفه إلا بأنه يربطنا، بنسج خيوط روحية. كان ذلك نوعًا من السحر حقًا.</p><p>الزار يجمع عدة عمليات علاجية في إطار نظام اعتقاد إنساني. وهو قديم جدًا ولا يعادي الإسلام بل يتعايش معه. تسهم فيه الروائح العطرية والعلاج بالموسيقى والتدليك، لكن الكل أكبر بكثير من الأجزاء. وقبل انقلاب 1989 كانت هناك محاولة للاعتراف بدور الزار العلاجي في بناء الصمود والوقاية من العصاب والاكتئاب؛ ودعا مستشفى التيجاني الماحي اختصاصيين نفسيين من الخارج لمشاهدة جلسات الزار، لكنني لا أعرف إن حدث ذلك.</p></div><div class="btns"><a class="btn primary" href="music.html">استمع إلى أغانٍ نسائية سُجّلت في أم درمان</a></div></div></article>
+  <article class="rec" id="boxes"><div class="wrap"><h2>مكبرات صوت في صناديق ذخيرة</h2><div class="meta">من منشورات بيتر على إكس · #repurpose</div><div class="body"><p>على نهج جدي المسالم وروح أمي في «رقّع وأصلح» أيام الحرب العالمية الثانية، استخدمتُ صناديق ذخيرة عسكرية مستعملة في ثمانينيات السودان لأضع فيها مكبرات الصوت والمضخمات، لتشغيل الموسيقى للناس.</p><p>كانت عملية في الظروف الخشنة المغبرة. وغير قاتلة عمومًا.</p></div></div></article>
+  <article class="rec" id="uri"><div class="wrap"><h2>جبل أوري، شمال دارفور، 1986</h2><div class="meta">مع كيفن براون ومارك · رحلة «ضد ثيسيجر» من كتم</div><div class="body"><p>1986: حين كان بوسع أحمق بحذاء ضيق غير مناسب أن يتجوّل في شمال دارفور دون أن يخشى شيئًا سوى عبور سفوح حجرية قد تلوي الكاحل. مع كيفن ومارك، في تحية لإريك نيوبي ويلفريد ثيسيجر، لكن دون مازوخية الأخير.</p><p>بتنا بين جدران المدينة المهجورة في أوري التي يبلغ عمرها أربعمئة عام، نعيش على الخبز المخبوز على الحجارة والعدس والعصيدة. وكان الماء يأتي من آبار محفورة في الصخر الصلب.</p><p>والمنظر من قصر السلطان على جبل أوري، قصر سلطان التنجر «شو دورشيد»، يستحق التأمل. وفي مقدمة إحدى الصور كيفن: «ماذا كان ويلفريد سيقول يا ترى؟» وأخذتُ معي سترة بوب غيلدوف في هذه الرحلة. وكان الحذاء أفضل بالتأكيد.</p></div><div class="figs"><figure><img src="jebel-uri-deck-shoes.jpg" alt="شاب بغطاء رأس وحذاء خفيف يقف في مجرى جاف تحت جرف صخري" loading="lazy"><figcaption>حذاء ضيق غير مناسب، 1986.</figcaption></figure><figure><img src="jebel-uri-summit.jpg" alt="رجلان بلا قميص يستريحان على الصخور فوق سهل واسع من التلال" loading="lazy"><figcaption>استراحة على القمة فوق السفوح.</figcaption></figure><figure><img src="jebel-uri-bread.jpg" alt="رجل منحنٍ عند نار صغيرة يخبز الخبز بين الحجارة" loading="lazy"><figcaption>خبز مخبوز على الحجارة في المخيم.</figcaption></figure><figure><img src="jebel-uri-bivouac.jpg" alt="مأوى من القماش بجانب جدار حجري جاف مع رجلين يستريحان" loading="lazy"><figcaption>المخيم بين الجدران القديمة في أوري.</figcaption></figure><figure><img src="jebel-uri-boulder.jpg" alt="شخص جالس على صخرة ضخمة فوق حقول وقرية" loading="lazy"><figcaption>تأمل في المنظر من قصر السلطان.</figcaption></figure><figure><img src="jebel-uri-view.jpg" alt="شخص واقف على حافة يطل على سهل فيه تلّان مخروطيان" loading="lazy"><figcaption>منظر آخر من قصر السلطان، وكيفن في المقدمة.</figcaption></figure><figure><img src="jebel-uri-kite.jpg" alt="رجل بلا قميص على الصخور يحمل طائرة ورقية على شكل طائرة" loading="lazy"><figcaption>«أحد أماكني السعيدة.» لهو على جبل أوري، 1986.</figcaption></figure><figure><img src="sudan-club-1982.jpg" alt="شاب بنظارة شمسية يجلس إلى طاولة وبجانبه إبريق" loading="lazy"><figcaption>1982: شاي في نادي السودان بالخرطوم.</figcaption></figure></div><h3 class="sub">كيفن براون</h3><div class="figs one"><figure><img src="jebel-uri-portrait.jpg" alt="شاب مجعّد الشعر جالس بين الصخور فوق سهل" loading="lazy"><figcaption>كيفن براون الذي قاد الرحلة.</figcaption></figure></div><div class="body"><p>توفي كيفن براون بعد مرض خطير. قاد رحلتنا «ضد ثيسيجر» إلى جبل أوري في دارفور عام 1986. وكان مشهورًا بحكاياته، الحقيقية منها والمبالغ فيها، وعرّفني على موسيقى غلين غولد ومايلز ديفيس، وأقنعني بتسلق جبل. وكان بارعًا في العزف على البيانو أيضًا.</p></div></div></article>
+  <article class="rec" id="uranium"><div class="wrap"><h2>سؤال عن اليورانيوم</h2><div class="meta">من منشورات بيتر على إكس</div><div class="body"><p>في الثمانينيات كان اليورانيوم يُعرض في الفنادق ويُباع بالمزاد في حظيرة بمطار الخرطوم، في عهد الصادق المهدي رئيسًا للوزراء. وقد أنتج برنامج «First Tuesday» وثائقيًا تلفزيونيًا بريطانيًا عن الأمر، لكنني لا أجده. هل يتذكر أحد غيري؟</p><p>ولا أزال لا أفهم لماذا كان شبان يتسكعون يحاولون بيع اليورانيوم لأي خواجة أو أجنبي عابر على ما يبدو. من كان يرسلهم؟ ومن كان يعلم ماذا بين السلطات؟ أما أنا شخصيًا فقد بقيتُ بعيدًا بأمان قدر المستطاع.</p></div></div></article>
+  <article class="rec" id="cuba"><div class="wrap"><h2>كوبا، 2003</h2><div class="meta">من منشورات بيتر على إكس</div><div class="body"><p>ذهبتُ أنا وريتا الصغيرة إلى مدرسة الفنون في ماتانزاس ومعنا حقيبة مليئة بقطع الآلات الموسيقية، هدية صغيرة من غرب يوركشاير. استقبلونا بأداء غنائي جماعي وجولة مرشدة، ومنحونا هذه الشهادة. وقد عادت إلى الظهور للتو.</p></div><div class="figs one"><figure><img src="cuba-matanzas-certificate.jpg" alt="شهادة تبرع مكتوبة بخط اليد عليها ختم دائري، بالإسبانية" loading="lazy"><figcaption>شهادة تسليم التبرعات من مدرسة الفنون المهنية «ألفونسو بيريز إسحاق» في ماتانزاس، بتاريخ 15 ديسمبر 2003.</figcaption></figure></div></div></article>
+  <article class="rec" id="horse"><div class="wrap"><h2>ركوب الخيل في يوركشاير</h2><div class="meta">من منشورات بيتر على إكس</div><div class="body"><p>أخذتُ هذا الشاب من دارفور إلى ركوب الخيل في يوركشاير، وهي أول مرة له منذ فراره من السودان، فأثار إعجاب صاحب الإسطبل بمعرفته وقدرته. وقد أفاده ذلك كثيرًا.</p></div><div class="figs one"><figure><img src="horse-riding-yorkshire.jpg" alt="شاب مبتسم بخوذة ركوب بجانب حصان، وخلفه حقول" loading="lazy"><figcaption>في رحلة ركوب خيل في يوركشاير.</figcaption></figure></div></div></article>
+  <section class="cta"><div class="wrap">
+    <h2>المزيد من قصته</h2>
+    <div class="btns"><a class="btn primary" href="story.html">قصته</a><a class="btn ghost" href="gallery.html">المعرض</a></div>
+  </div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>صور من الأرشيف الشخصي لبيتر.</span>
+  </div>
+</footer>
+
+</div>
+<script>
+(function(){
+  var de=document.documentElement,T={en:document.title,ar:"ذكريات"};
+  function apply(l){
+    de.lang=l;de.dir=l==='ar'?'rtl':'ltr';document.title=T[l];
+    document.querySelectorAll('.lang a').forEach(function(a){
+      if(a.getAttribute('hreflang')===l)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
+    });
+  }
+  apply(de.lang);
+  document.querySelectorAll('.lang a').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();var l=a.getAttribute('hreflang');apply(l);
+      try{localStorage.setItem('pv-lang',l)}catch(x){}
+      window.scrollTo(0,0);
+    });
+  });
+  document.querySelectorAll('.menu-btn').forEach(function(b){
+    var n=b.parentNode.querySelector('.nav'),o=b.getAttribute('data-open'),c=b.getAttribute('data-close');
+    b.addEventListener('click',function(){var s=n.classList.toggle('open');b.setAttribute('aria-expanded',s);b.textContent=s?c:o;});
+  });
+  var en=document.querySelectorAll('.L.en .g img');
+  document.querySelectorAll('.L.ar .g img').forEach(function(im,i){if(en[i])im.src=en[i].src;});
+  document.querySelectorAll('.L').forEach(function(L){
+    var d=L.querySelector('dialog');if(!d||!d.showModal)return;
+    var im=d.querySelector('img'),p=d.querySelector('p');
+    L.querySelectorAll('.g button').forEach(function(b){
+      b.addEventListener('click',function(){var i=b.querySelector('img');im.src=i.src;im.alt=i.alt;p.textContent=b.getAttribute('data-cap');d.showModal();});
+    });
+    d.querySelector('.x').addEventListener('click',function(){d.close()});
+    d.addEventListener('click',function(e){if(e.target===d)d.close()});
+  });
+})();
+</script>
+</body>
+</html>
