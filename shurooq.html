@@ -309,6 +309,13 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
 .menu-btn:hover{background:rgba(208,138,46,.22)}
 @media (max-width:760px){.menu-btn{display:inline-block;margin-inline-start:.5rem}}
 @media (prefers-reduced-motion:reduce){.menu-btn .bars i{transition:none}}
+.clips{list-style:none;margin-top:2rem;display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.clips li{background:rgba(255,255,255,.07);border-radius:6px;padding:1rem 1rem 1.4rem}
+.clips video{display:block;width:100%;aspect-ratio:16/9;border-radius:6px;background:#000}
+.clips h3{font-family:var(--serif);font-size:1.35rem;font-weight:600;line-height:1.25;margin-top:1rem}
+.clips .meta{margin-top:.3rem}
+.clips p{margin-top:.6rem;color:#e6e3d8;max-width:none}
+@media (max-width:760px){.clips{grid-template-columns:1fr}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
@@ -426,6 +433,11 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
       <div class="meta">Released 2025</div>
       <p class="t">“Ya Ziad” is a heartfelt tribute to the late, legendary Ziad Rahbani. The words are by Mahmoud Elsarraj, and the song is brought to life by the voices of Shurooq Abualnas and Mohammed Abduljaleel, with musical production by Wael Abdellatif.</p>
       <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://youtu.be/RALmOaakItc?si=c-eEHH5jA7MaHApB">Watch on YouTube</a> </div>
+  </div></section>
+  <section class="sec vid" id="videos"><div class="wrap">
+    <h2>More video clips</h2>
+    <p>Rehearsals, gigs and a few small tributes, shared by Peter over the years.</p>
+    <ul class="clips"><li><video controls preload="metadata" playsinline><source src="S.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>A lullaby for Gaza</h3><div class="meta">Sefton Park Palm Hall, Liverpool</div><p>With the two Dabke dancers from Palestine. The song is the lullaby for Gaza. An amazing day.</p></li><li><video controls preload="metadata" playsinline><source src="S1.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>A Fairouz song for Lebanon</h3><div class="meta">Home rehearsal, before lockdown</div><p>Sudan’s Shurooq Abu Nas covers a Fairouz song in tribute to the people of Lebanon. She’s so good, I can’t resist putting out a snippet of this home rehearsal recording we made before lockdown, while we await the proper studio version. Contact me for details.</p></li><li><video controls preload="metadata" playsinline><source src="S2.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Warming up the community in Bolton</h3><div class="meta">New Year’s Day, 2017</div><p>The healing power of music: Shurooq Abu elNas warming up the Sudanese community in Bolton on a chilly New Year’s Day, 2017.</p></li><li><video controls preload="metadata" playsinline><source src="S3.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Ma Salaama (remix)</h3><div class="meta">Peter’s remix</div><p>For the good friends we have lost along the way. My remix of Shurooq Abu al Nas singing ‘Ma Salaama’.</p></li><li><video controls preload="metadata" playsinline><source src="S4.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Beheb el Leyl 2022 (teaser)</h3><div class="meta">Rehearsal for the Open Mic at Rich Mix, 25 June</div><p>A short extract from Shurooq Abu Nas’ latest rehearsal with Moosa, Firaz and Juliet. Just jamming, but you can hear how fabulously it’s coming together. Steaming along, I’d say.</p></li></ul>
   </div></section>
   <section class="sec"><div class="wrap">
     <h2>Songs with Peter</h2>
@@ -567,6 +579,11 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
       <div class="meta">صدرت عام 2025</div>
       <p class="t">«يا زياد» تحية صادقة للراحل الأسطوري زياد الرحباني. كلماتها لمحمود السراج، وتنبض بالحياة بصوتي شروق أبو الناس ومحمد عبد الجليل، بإنتاج موسيقي لوائل عبد اللطيف.</p>
       <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://youtu.be/RALmOaakItc?si=c-eEHH5jA7MaHApB">شاهد على يوتيوب</a> </div>
+  </div></section>
+  <section class="sec vid" id="videos"><div class="wrap">
+    <h2>مزيد من مقاطع الفيديو</h2>
+    <p>بروفات وحفلات وبعض التحيات الصغيرة، شاركها بيتر على مرّ السنين.</p>
+    <ul class="clips"><li><video controls preload="metadata" playsinline><source src="S.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>تهليلة لغزة</h3><div class="meta">قاعة النخيل في سيفتون بارك، ليفربول</div><p>مع راقصَي الدبكة من فلسطين. الأغنية هي تهليلة غزة. يوم رائع.</p></li><li><video controls preload="metadata" playsinline><source src="S1.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>أغنية لفيروز تحية للبنان</h3><div class="meta">بروفة منزلية قبل الإغلاق</div><p>شروق أبو الناس من السودان تغنّي أغنية لفيروز تحية لأهل لبنان. إنها بارعة جدًا لدرجة أنني لم أقاوم نشر مقطع من هذا التسجيل المنزلي الذي سجلناه قبل الإغلاق، بانتظار النسخة الرسمية من الاستوديو. راسلوني للتفاصيل.</p></li><li><video controls preload="metadata" playsinline><source src="S2.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>تدفئة الجالية في بولتون</h3><div class="meta">يوم رأس السنة، 2017</div><p>قوة الموسيقى الشافية: شروق أبو الناس تُدفئ الجالية السودانية في بولتون في صباح بارد من يوم رأس السنة 2017.</p></li><li><video controls preload="metadata" playsinline><source src="S3.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«ما سلامة» (ريمكس)</h3><div class="meta">ريمكس بيتر</div><p>إلى الأصدقاء الأعزاء الذين فقدناهم في الطريق. هذا ريمكس لي لأغنية «ما سلامة» بصوت شروق أبو الناس.</p></li><li><video controls preload="metadata" playsinline><source src="S4.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«بحب الليل» 2022 (مقطع تشويقي)</h3><div class="meta">بروفة للأمسية المفتوحة في ريتش ميكس، 25 يونيو</div><p>مقطع قصير من أحدث بروفات شروق أبو الناس مع موسى وفيراز وجولييت. مجرد عزف حر، لكنك تسمع كيف يتشكل العمل بروعة. أراه يمضي بسرعة وقوة.</p></li></ul>
   </div></section>
   <section class="sec"><div class="wrap">
     <h2>أغانٍ مع بيتر</h2>
