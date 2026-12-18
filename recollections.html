@@ -269,6 +269,17 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
 .menu-btn:hover{background:rgba(208,138,46,.22)}
 @media (max-width:760px){.menu-btn{display:inline-block;margin-inline-start:.5rem}}
 @media (prefers-reduced-motion:reduce){.menu-btn .bars i{transition:none}}
+
+/* fix: tablet widths (761-1000px) - nav no longer overflows; use the menu button like on phones */
+@media (min-width:761px) and (max-width:1000px){
+  .site-header .wrap{position:relative;flex-wrap:nowrap}
+  .menu-btn{display:inline-block;margin-inline-start:.5rem}
+  .lang{margin-inline-start:auto}
+  .nav{position:absolute;top:100%;left:0;right:0;display:none;background:var(--paper);color:var(--ink);padding:.5rem 1.25rem 1rem;border-bottom:1px solid #d9d8cf;box-shadow:0 8px 20px rgba(0,0,0,.12);z-index:20}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{display:block;padding:.7rem 0;border-bottom:1px solid rgba(23,21,15,.12);font-size:1rem}
+}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
