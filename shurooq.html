@@ -336,6 +336,20 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
   .nav ul{flex-direction:column;gap:.15rem}
   .nav a{display:block;padding:.7rem 0;border-bottom:1px solid rgba(23,21,15,.12);font-size:1rem}
 }
+
+/* follow Shurooq: green band, centred photo, round icon buttons */
+.follow{background:var(--nile);color:#fff;padding-block:clamp(2.5rem,7vw,4rem);text-align:center}
+.follow .wrap{display:flex;flex-direction:column;align-items:center}
+.follow .avatar{width:clamp(130px,30vw,180px);height:clamp(130px,30vw,180px);border-radius:50%;object-fit:cover;object-position:50% 25%;border:4px solid var(--ochre);box-shadow:0 0 0 6px rgba(255,255,255,.12);cursor:default}
+.follow h2{margin-top:1.25rem;color:#fff}
+.follow p{margin-top:.35rem;color:#dbe6df;max-width:30rem}
+.follow .socs{display:flex;justify-content:center;gap:clamp(.75rem,3vw,1.75rem);margin-top:1.6rem}
+.follow .soc{display:flex;flex-direction:column;align-items:center;gap:.5rem;min-width:4.25rem;color:#fff;text-decoration:none;font-size:.85rem;font-weight:600}
+.follow .ico{display:grid;place-items:center;width:3.5rem;height:3.5rem;border-radius:50%;border:2px solid rgba(255,255,255,.55);transition:background .2s,color .2s,border-color .2s,transform .2s}
+.follow .ico svg{width:1.55rem;height:1.55rem}
+.follow .soc:hover .ico,.follow .soc:focus-visible .ico{background:var(--ochre);border-color:var(--ochre);color:var(--ink);transform:translateY(-3px)}
+.follow .soc:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){.follow .ico{transition:none}.follow .soc:hover .ico{transform:none}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
@@ -476,6 +490,11 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
   <section class="more"><div class="wrap">
     <div><h2>More to come</h2><p>More recordings and recent work will be added here.</p></div>
     <div class="btns" style="margin:0"><a class="btn primary" href="music.html">Music and Afriscape</a><a class="btn ghost" target="_blank" rel="noopener" href="https://on.soundcloud.com/T5Ki5Nw0z8nsflygTm">Peter’s SoundCloud</a></div>
+  </div></section>
+  <section class="follow"><div class="wrap">
+    <img class="avatar" src="shurooq-profile.jpg" alt="Shurooq Abu El-Nas" width="180" height="180" loading="lazy">
+    <h2>Follow Shurooq</h2><p>Videos, news and performances, straight from her own pages.</p>
+    <nav class="socs" aria-label="Follow Shurooq"><a class="soc" target="_blank" rel="noopener" href="https://youtube.com/@-shurooqabualnas7110?si=mFBdgmBIdzWcVlwn" aria-label="YouTube"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6l5-2.8z" fill="currentColor"/></svg></span><span class="lbl">YouTube</span></a><a class="soc" target="_blank" rel="noopener" href="https://www.tiktok.com/@shurooqabualnaas?_r=1&amp;_t=ZS-9CKvQ9ddz4m" aria-label="TikTok"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3.5v10.2a3.6 3.6 0 1 1-3.6-3.6"/><path d="M14 3.5c.4 2.6 2 4.2 4.6 4.4"/></svg></span><span class="lbl">TikTok</span></a><a class="soc" target="_blank" rel="noopener" href="https://www.facebook.com/shurooq.abualnas" aria-label="Facebook"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.2 21v-7.6h2.6l.4-3.1h-3V8.4c0-.9.3-1.5 1.600-1.5h1.5V4.1c-.3 0-1.200-.1-2.200-.1-2.300 0-3.800 1.400-3.800 3.900v2.400H8.800v3.100h2.500V21"/></svg></span><span class="lbl">Facebook</span></a><a class="soc" target="_blank" rel="noopener" href="https://www.instagram.com/shurooqabualnas?evlk=MThjemI2YWo5OHcybg==" aria-label="Instagram"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span><span class="lbl">Instagram</span></a></nav>
   </div></section>
 </main>
 
@@ -622,6 +641,11 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
   <section class="more"><div class="wrap">
     <div><h2>المزيد قريبًا</h2><p>ستُضاف هنا تسجيلات وأعمال حديثة أخرى.</p></div>
     <div class="btns" style="margin:0"><a class="btn primary" href="music.html">الموسيقى وأفريسكيب</a><a class="btn ghost" target="_blank" rel="noopener" href="https://on.soundcloud.com/T5Ki5Nw0z8nsflygTm">صفحة بيتر على ساوند كلاود</a></div>
+  </div></section>
+  <section class="follow"><div class="wrap">
+    <img class="avatar" src="shurooq-profile.jpg" alt="شروق أبو الناس" width="180" height="180" loading="lazy">
+    <h2>تابعوا شروق</h2><p>فيديوهات وأخبار وحفلات، مباشرة من صفحاتها الخاصة.</p>
+    <nav class="socs" aria-label="تابعوا شروق"><a class="soc" target="_blank" rel="noopener" href="https://youtube.com/@-shurooqabualnas7110?si=mFBdgmBIdzWcVlwn" aria-label="YouTube"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6l5-2.8z" fill="currentColor"/></svg></span><span class="lbl">يوتيوب</span></a><a class="soc" target="_blank" rel="noopener" href="https://www.tiktok.com/@shurooqabualnaas?_r=1&amp;_t=ZS-9CKvQ9ddz4m" aria-label="TikTok"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3.5v10.2a3.6 3.6 0 1 1-3.6-3.6"/><path d="M14 3.5c.4 2.6 2 4.2 4.6 4.4"/></svg></span><span class="lbl">تيك توك</span></a><a class="soc" target="_blank" rel="noopener" href="https://www.facebook.com/shurooq.abualnas" aria-label="Facebook"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.2 21v-7.6h2.6l.4-3.1h-3V8.4c0-.9.3-1.5 1.600-1.5h1.5V4.1c-.3 0-1.200-.1-2.200-.1-2.300 0-3.800 1.400-3.800 3.900v2.400H8.800v3.100h2.500V21"/></svg></span><span class="lbl">فيسبوك</span></a><a class="soc" target="_blank" rel="noopener" href="https://www.instagram.com/shurooqabualnas?evlk=MThjemI2YWo5OHcybg==" aria-label="Instagram"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span><span class="lbl">إنستغرام</span></a></nav>
   </div></section>
 </main>
 
