@@ -10,12 +10,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Peter Verney">
 <meta property="og:title" content="Contact Peter Verney">
-<meta property="og:description" content="Find Peter Verney on X (Twitter) at @PeterVerney1.">
+<meta property="og:description" content="Find Peter Verney on X (Twitter) at @PeterVerney1 and on LinkedIn.">
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 
 <title>Contact Peter Verney</title>
-<meta name="description" content="Find Peter Verney on X (Twitter) at @PeterVerney1.">
+<meta name="description" content="Find Peter Verney on X (Twitter) at @PeterVerney1 and on LinkedIn.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -218,6 +218,20 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
   .hero .btn.ghost{color:var(--ink);border-color:var(--nile)}
   .hero .btn.ghost:hover{background:rgba(31,74,61,.1);border-color:var(--nile)}
 }
+
+.pcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),24rem));gap:1.25rem}
+.pcard{border:1px solid #d9d8cf;border-inline-start:1px solid #d9d8cf;border-radius:16px;box-shadow:0 1px 3px rgba(0,0,0,.08);padding:1.25rem;max-width:none;display:flex;flex-direction:column}
+.pcard .phead{display:flex;align-items:center;gap:.8rem}
+.pcard .avatar{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none;border:2px solid #fff;box-shadow:0 0 0 1px #d9d8cf}
+.pcard .pid{display:flex;flex-direction:column;min-width:0;flex:1;line-height:1.3}
+.pcard .pid b{font-family:var(--sans);font-size:1.1rem;font-weight:700}
+.pcard .pid span{color:var(--muted);font-size:.95rem;text-align:start;unicode-bidi:isolate}
+.pcard .xl{flex:none;color:var(--ink)}
+.pcard p{margin-top:1rem;color:var(--ink)}
+.pcard .btn{margin-top:auto;align-self:flex-start}
+.pcard p+.btn{margin-top:1.25rem}
+@media (max-width:520px){.pcard .btn{align-self:stretch}}
+.pcard .avatar.ini{display:flex;align-items:center;justify-content:center;background:var(--nile);color:#fff;font-family:var(--serif);font-weight:600;font-size:1.5rem;border:0;box-shadow:none}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
@@ -254,17 +268,22 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
     <div class="wrap">
       <div class="hero-text">
         <h1>Get in touch</h1>
-      <p class="lead">You can find Peter on X, formerly Twitter.</p>
+      <p class="lead">You can find Peter on X, formerly Twitter, and on LinkedIn.</p>
       </div>
     </div>
     <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
   <section class="sec"><div class="wrap">
-    <div class="ccard">
-      <h2>@PeterVerney1</h2>
+    <div class="pcards"><div class="ccard pcard">
+      <div class="phead"><img class="avatar" src="peter-profile.jpg" alt="Peter Verney, smiling, in a blue shirt" width="72" height="72"><div class="pid"><b>Peter Verney</b><span dir="ltr">@PeterVerney1</span></div><svg class="xl" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></div>
       <p>Peter’s profile on X.</p>
       <a class="btn primary" target="_blank" rel="noopener" href="https://x.com/PeterVerney1">Open his profile on X</a>
     </div>
+    <div class="ccard pcard">
+      <div class="phead"><span class="avatar ini" aria-hidden="true">PV</span><div class="pid"><b>Peter Verney</b><span dir="ltr">LinkedIn</span></div><svg class="xl" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></div>
+      <p>Peter’s professional profile on LinkedIn.</p>
+      <a class="btn primary" target="_blank" rel="noopener" href="https://www.linkedin.com/in/peter-verney-84579714">Open his profile on LinkedIn</a>
+    </div></div>
   </div></section>
   <section class="cta"><div class="wrap">
     <h2>Looking for his work?</h2>
@@ -311,17 +330,22 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
     <div class="wrap">
       <div class="hero-text">
         <h1>تواصل معه</h1>
-      <p class="lead">يمكنك أن تجد بيتر على منصة إكس، تويتر سابقًا.</p>
+      <p class="lead">يمكنك أن تجد بيتر على منصة إكس، تويتر سابقًا، وعلى لينكدإن.</p>
       </div>
     </div>
     <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
   <section class="sec"><div class="wrap">
-    <div class="ccard">
-      <h2>@PeterVerney1</h2>
+    <div class="pcards"><div class="ccard pcard">
+      <div class="phead"><img class="avatar" src="peter-profile.jpg" alt="بيتر فيرني مبتسمًا بقميص أزرق" width="72" height="72"><div class="pid"><b>بيتر فيرني</b><span dir="ltr">@PeterVerney1</span></div><svg class="xl" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></div>
       <p>صفحة بيتر على منصة إكس.</p>
       <a class="btn primary" target="_blank" rel="noopener" href="https://x.com/PeterVerney1">افتح صفحته على إكس</a>
     </div>
+    <div class="ccard pcard">
+      <div class="phead"><span class="avatar ini" aria-hidden="true">PV</span><div class="pid"><b>بيتر فيرني</b><span dir="ltr">LinkedIn</span></div><svg class="xl" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></div>
+      <p>صفحة بيتر المهنية على لينكدإن.</p>
+      <a class="btn primary" target="_blank" rel="noopener" href="https://www.linkedin.com/in/peter-verney-84579714">افتح صفحته على لينكدإن</a>
+    </div></div>
   </div></section>
   <section class="cta"><div class="wrap">
     <h2>تبحث عن أعماله؟</h2>

@@ -240,6 +240,14 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
 .poet p{margin-top:1rem;max-width:38rem}
 .poet .btns{margin-top:1.25rem}
 @media (max-width:760px){.poet .wrap{grid-template-columns:1fr}.poet figure{max-width:20rem}}
+
+/* image lightbox */
+.poet img,.roots img,.honour img,.book img{cursor:zoom-in}
+dialog.lb{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh;margin:0}
+dialog.lb::backdrop{background:rgba(0,0,0,.92)}
+dialog.lb img{position:absolute;inset:0;margin:auto;max-width:96vw;max-height:88vh;width:auto;height:auto;object-fit:contain;border-radius:4px}
+dialog.lb .lbx{position:fixed;top:.75rem;inset-inline-end:.75rem;width:3rem;height:3rem;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.6);color:#fff;font-size:1.8rem;line-height:1;cursor:pointer;z-index:2}
+dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(--ochre)}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
@@ -287,18 +295,6 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
     <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
 
-  <section class="poet">
-    <div class="wrap">
-      <figure><img src="mahjoub-sharif-poem.jpg" alt="A poem card titled Leave me handcuffed, decorated with red, yellow and cream hibiscus flowers" loading="lazy"><figcaption>Illustration: <a href="https://www.instagram.com/itschinwosu/" target="_blank" rel="noopener">@itschinwosu</a> on Instagram</figcaption></figure>
-      <div>
-        <h2>The People’s Poet</h2>
-        <p>Mahjoub Sharif (1948–2014), also written Sherif, was known as “The Sudanese People’s Poet”: a teacher, a political activist and a former political prisoner. His words are still sung today. In 2016 Shurooq Abu El-Nas sang his lyrics at Guildhall on Holocaust Memorial Day.</p>
-        <p>The card shows his poem “Leave me handcuffed”, in English translation.</p>
-        <div class="btns"><a class="btn primary" href="music.html">Hear his words sung</a></div>
-      </div>
-    </div>
-  </section>
-
   <div class="facts">
     <div class="wrap">
       <ul>
@@ -325,6 +321,18 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
     <div class="wrap">
       <blockquote>“Life-changing decision, not regretted.”</blockquote>
       <cite>Peter, on boarding a plane to Khartoum in August 1977</cite>
+    </div>
+  </section>
+
+  <section class="poet">
+    <div class="wrap">
+      <figure><img src="mahjoub-sharif-poem.jpg" alt="A poem card titled Leave me handcuffed, decorated with red, yellow and cream hibiscus flowers" loading="lazy"><figcaption>Illustration: <a href="https://www.instagram.com/itschinwosu/" target="_blank" rel="noopener">@itschinwosu</a> on Instagram</figcaption></figure>
+      <div>
+        <h2>The People’s Poet</h2>
+        <p>Mahjoub Sharif (1948–2014), also written Sherif, was known as “The Sudanese People’s Poet”: a teacher, a political activist and a former political prisoner. His words are still sung today. In 2016 Shurooq Abu El-Nas sang his lyrics at Guildhall on Holocaust Memorial Day.</p>
+        <p>The card shows his poem “Leave me handcuffed”, in English translation.</p>
+        <div class="btns"><a class="btn primary" href="music.html">Hear his words sung</a></div>
+      </div>
     </div>
   </section>
 
@@ -470,18 +478,6 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
     <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
 
-  <section class="poet">
-    <div class="wrap">
-      <figure><img src="mahjoub-sharif-poem.jpg" alt="بطاقة قصيدة عنوانها Leave me handcuffed تزينها أزهار الكركديه الحمراء والصفراء والكريمية" loading="lazy"><figcaption>الرسم: <bdi dir="ltr"><a href="https://www.instagram.com/itschinwosu/" target="_blank" rel="noopener">@itschinwosu</a></bdi> على إنستغرام</figcaption></figure>
-      <div>
-        <h2>شاعر الشعب</h2>
-        <p>محجوب شريف (1948–2014)، المعروف بـ«شاعر الشعب السوداني»: معلّم وناشط سياسي وسجين سياسي سابق. وما زالت كلماته تُغنّى حتى اليوم. وفي عام 2016 غنّت شروق أبو الناس كلماته في «غيلدهول» في يوم ذكرى المحرقة.</p>
-        <p>وتعرض البطاقة قصيدته <bdi dir="ltr">“Leave me handcuffed”</bdi> بترجمتها الإنجليزية.</p>
-        <div class="btns"><a class="btn primary" href="music.html">استمع إلى كلماته مغنّاة</a></div>
-      </div>
-    </div>
-  </section>
-
   <div class="facts">
     <div class="wrap">
       <ul>
@@ -508,6 +504,18 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
     <div class="wrap">
       <blockquote>«قرار غيّر حياتي، ولا أندم عليه.»</blockquote>
       <cite>بيتر، عن صعوده طائرة متجهة إلى الخرطوم في أغسطس 1977</cite>
+    </div>
+  </section>
+
+  <section class="poet">
+    <div class="wrap">
+      <figure><img src="mahjoub-sharif-poem.jpg" alt="بطاقة قصيدة عنوانها Leave me handcuffed تزينها أزهار الكركديه الحمراء والصفراء والكريمية" loading="lazy"><figcaption>الرسم: <bdi dir="ltr"><a href="https://www.instagram.com/itschinwosu/" target="_blank" rel="noopener">@itschinwosu</a></bdi> على إنستغرام</figcaption></figure>
+      <div>
+        <h2>شاعر الشعب</h2>
+        <p>محجوب شريف (1948–2014)، المعروف بـ«شاعر الشعب السوداني»: معلّم وناشط سياسي وسجين سياسي سابق. وما زالت كلماته تُغنّى حتى اليوم. وفي عام 2016 غنّت شروق أبو الناس كلماته في «غيلدهول» في يوم ذكرى المحرقة.</p>
+        <p>وتعرض البطاقة قصيدته <bdi dir="ltr">“Leave me handcuffed”</bdi> بترجمتها الإنجليزية.</p>
+        <div class="btns"><a class="btn primary" href="music.html">استمع إلى كلماته مغنّاة</a></div>
+      </div>
     </div>
   </section>
 
@@ -610,6 +618,17 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
 </footer>
 
 </div>
+<dialog class="lb" aria-label="Image preview"><button class="lbx" type="button" aria-label="Close">&times;</button><img alt=""></dialog>
+<script>
+(function(){
+  var d=document.querySelector('dialog.lb'),im=d.querySelector('img');
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    if(t.matches&&t.matches('.poet img,.roots img,.honour img,.book img')&&d.showModal){im.src=t.currentSrc||t.src;im.alt=t.alt;d.showModal();}
+    else if(t===d||(t.classList&&t.classList.contains('lbx')))d.close();
+  });
+})();
+</script>
 <script>
 (function(){
   var de=document.documentElement,T={en:document.title,ar:"بيتر فيرني: حياة مع السودان"};
