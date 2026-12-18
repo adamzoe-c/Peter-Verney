@@ -283,6 +283,12 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
 .split .credit{font-size:.9rem;color:var(--muted)}
 .sec .meta{margin-top:.5rem;font-size:.92rem;font-weight:600;color:var(--nile)}
 @media (max-width:700px){.split .wrap{display:flex;flex-direction:column}.split .vfig{order:2;max-width:16rem}}
+.cred{list-style:none;margin-top:1.25rem;display:grid;grid-template-columns:1fr 1fr;gap:.5rem .75rem;font-size:.92rem}
+.cred li{background:#fff;border:1px solid #d9d8cf;border-radius:6px;padding:.5rem .7rem;display:flex;flex-direction:column}
+.cred span{color:var(--muted);font-size:.8rem}
+.cred b{font-weight:600}
+.cred li:nth-child(6){border-color:var(--ochre);background:#fbf3e4}
+@media (max-width:520px){.cred{grid-template-columns:1fr}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
@@ -322,7 +328,7 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
     </div></div>
     <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
-  <div class="facts"><div class="wrap"><ul><li><strong>2014</strong>earliest recording Peter shared</li><li><strong>5</strong>songs and recordings shared</li><li><strong>2026</strong>latest release, Gaaden Sawa</li><li><strong><bdi dir="ltr">BBC · MBC · Nile TV</bdi></strong>featured on screen</li></ul></div></div>
+  <div class="facts"><div class="wrap"><ul><li><strong>2014</strong>earliest recording Peter shared</li><li><strong>5</strong>songs and recordings shared</li><li><strong>2026</strong>latest release, Yamma Mwel El Hawa</li><li><strong><bdi dir="ltr">BBC · MBC · Nile TV</bdi></strong>featured on screen</li></ul></div></div>
   <section class="split"><div class="wrap">
     <figure><img src="shurooq-of-roots-and-routes.jpg" alt="Shurooq Abu El-Nas singing, her eyes closed, with her name written across the photograph" loading="lazy"><figcaption>Photography: <a href="https://www.ofrootsandroutes.com" target="_blank" rel="noopener">Of Roots and Routes</a> / Fred Cifuentes Morgan.</figcaption></figure>
     <div>
@@ -345,9 +351,9 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
   <section class="sec afri"><div class="wrap">
     <h2>On stage and on record</h2>
     <p class="t">Shurooq is a Sudanese singer and performer known for her lively blend of traditional Sudanese music and contemporary sounds. She has performed at the Cairo Opera House, at London’s Barbican and at festivals around the world.</p>
-    <p class="t">Her concerts often reinterpret songs by Lebanese and Iraqi artists, traditional Arab classics and international favourites. She has appeared on major television networks including the BBC and MBC, and more recently on Nile TV.</p>
+    <p class="t">Her concerts often reinterpret songs by Lebanese and Iraqi artists, traditional Arab classics and international favourites. After a long break from releasing music, “Gaaden Sawa”, a duet with Khaled Hasan, opened a new period of recordings. She has appeared on major television networks including the BBC and MBC, and more recently on Nile TV.</p>
     <h3 class="sub">Best-known releases</h3>
-    <ul class="chips"><li>Um Al Yatama</li><li>Sudaniya</li><li>Watani</li><li>Ya Ziad (2025)</li></ul>
+    <ul class="chips"><li>Afiya AlMatar (album)</li><li>Um Al Yatama</li><li>Sudaniya</li><li>Watani</li><li>Limouni</li><li>Ya Ziad (2025)</li><li>Gaaden Sawa (2026)</li><li>Yamma Mwel El Hawa (2026)</li></ul>
     <p class="src">Her name is also spelled Abualnas. Details from the programme of the Future Voices Gala, Manchester, 23 May 2026.</p>
   </div></section>
   <section class="sec"><div class="wrap">
@@ -357,6 +363,16 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
       <li><b>A fundraising evening for the Idris Foundation</b><span>Curated by Fred Cifuentes Morgan · Of Roots and Routes</span><p>The organisers thanked Shurooq for a live performance that made the evening “truly unforgettable”, bringing warmth, emotion and a deep sense of connection, with a selection of songs that reflected community, culture and solidarity.</p><a class="btn ghost ghost-d" target="_blank" rel="noopener" href="https://www.ofrootsandroutes.com">Visit Of Roots and Routes</a></li>
     </ul>
   </div></section>
+  <section class="split"><div class="wrap">
+    <figure><img src="shurooq-mosaic-cairo.jpg" alt="Shurooq Abualnas in a magenta gown on stage beside a smiling violinist, in front of a stone wall lit in purple" loading="lazy"><figcaption>On stage in Cairo with violinist Mohamed Sharara.</figcaption></figure>
+    <div>
+      <h2>Mosaic Summer Vibes, Cairo</h2>
+      <div class="meta">Amir Taz Palace · 10 August 2026</div>
+      <p>Shurooq was the special guest of violinist, composer and conductor Mohamed Sharara and the Mosaic Band at Cairo’s historic Amir Taz Palace. With the Mosaic musicians she sang “Batwanes Beek”, “Qalbi Dalele” and “Nassam Alayna”, and she joined trumpeter and singer Ali El Hariry for several duets.</p>
+      <p>The fully booked evening brought classical, Arabic and international music together in the palace courtyards, in an intimate and lively atmosphere.</p>
+      <p class="credit">Details from Red Amber News, 11 August 2026.</p>
+    </div>
+  </div></section>
   <section class="sec vid" id="guildhall"><div class="wrap">
     <h2>Mahjoub Sharif’s words, sung at Guildhall</h2>
     <div class="meta">Holocaust Memorial Day, 2016</div>
@@ -365,9 +381,20 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
     <video controls preload="metadata" playsinline><source src="V1.mp4" type="video/mp4">Your browser cannot play this video.</video>
   </div></section>
   <section class="split"><div class="wrap">
+    <figure><img src="yamma-mwel-el-hawa-cover.jpg" alt="Cover art for Yamma Mwel El Hawa: Shurooq Abualnas in a black dress with red Palestinian embroidery" loading="lazy"><figcaption>Cover art for “Yamma Mwel El Hawa”.</figcaption></figure>
+    <div>
+      <h2>Latest: Yamma Mwel El Hawa</h2>
+      <div class="meta">Released 4 September 2026 · Red Amber Music</div>
+      <p>Shurooq’s newest recording is “Yamma Mwel El Hawa” (يما مويل الهوى), a beloved lullaby from the Palestinian musical tradition, known and sung across generations. Its gentle melody carries memory, homeland, longing and resilience.</p>
+      <p>She sings it with warmth and restraint, keeping the melody and the feeling of the song at the centre. Pierre Khawam’s arrangement is intimate and timeless, leaving space for her voice and letting the tenderness of the song speak for itself.</p>
+      <ul class="cred"><li><span>Lyrics</span><b>Ahmad Dahbour</b></li><li><span>Composer</span><b>Hussein Nazik</b></li><li><span>Arrangement and production</span><b>Pierre Khawam</b></li><li><span>Recording engineer</span><b>Bassim Shahen</b></li><li><span>Mixing and mastering</span><b>Pierre Khawam, Bassim Shahen</b></li><li><span>Executive producer</span><b>Peter Verney</b></li><li><span>Length</span><b>4:13</b></li><li><span>Label</span><b>Red Amber Music</b></li></ul>
+      <p class="credit">Available on Spotify, YouTube, Anghami and other streaming platforms. Details from Red Amber News, 5 September 2026.</p>
+    </div>
+  </div></section>
+  <section class="split"><div class="wrap">
     <figure class="vfig"><video controls preload="metadata" playsinline poster="shurooq-clip-poster.jpg"><source src="shurooq-clip.mp4" type="video/mp4">Your browser cannot play this video.</video><figcaption>A clip from “Gaaden Sawa”.</figcaption></figure>
     <div>
-      <h2>Latest: Gaaden Sawa</h2>
+      <h2>Gaaden Sawa</h2>
       <div class="meta">Released 7 May 2026 · Red Amber Music</div>
       <p>“Gaaden Sawa” (قاعدين سوا, “sitting together”) is Shurooq’s newest song, featuring Khaled Hasan.</p>
       <p class="credit">Credits listed on YouTube: Shurooq Abualnas, Khaled Hasan, Basim Shahen, Wael Abdellatif, Yossi Yoffe and Peter Verney. Studio: Vocal Track Recording Studio, Edgware, London. ℗ Red Amber Music.</p>
@@ -442,7 +469,7 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
     </div></div>
     <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
-  <div class="facts"><div class="wrap"><ul><li><strong>2014</strong>أقدم تسجيل شاركه بيتر</li><li><strong>5</strong>أغانٍ وتسجيلات شاركها</li><li><strong>2026</strong>أحدث إصدار: «قاعدين سوا»</li><li><strong><bdi dir="ltr">BBC · MBC · Nile TV</bdi></strong>ظهور على الشاشات</li></ul></div></div>
+  <div class="facts"><div class="wrap"><ul><li><strong>2014</strong>أقدم تسجيل شاركه بيتر</li><li><strong>5</strong>أغانٍ وتسجيلات شاركها</li><li><strong>2026</strong>أحدث إصدار: «يما مويل الهوى»</li><li><strong><bdi dir="ltr">BBC · MBC · Nile TV</bdi></strong>ظهور على الشاشات</li></ul></div></div>
   <section class="split"><div class="wrap">
     <figure><img src="shurooq-of-roots-and-routes.jpg" alt="شروق أبو الناس تغني مغمضة العينين، واسمها مكتوب على الصورة" loading="lazy"><figcaption>التصوير: <a href="https://www.ofrootsandroutes.com" target="_blank" rel="noopener">Of Roots and Routes</a> / فريد سيفوينتس مورغان.</figcaption></figure>
     <div>
@@ -465,9 +492,9 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
   <section class="sec afri"><div class="wrap">
     <h2>على المسرح وفي التسجيل</h2>
     <p class="t">شروق مغنية وفنانة سودانية تُعرف بمزجها الحيوي بين الموسيقى السودانية التقليدية والأصوات المعاصرة. غنّت في دار الأوبرا المصرية بالقاهرة وفي قاعة «باربيكان» بلندن وفي مهرجانات حول العالم.</p>
-    <p class="t">وكثيرًا ما تعيد في حفلاتها غناء أغانٍ لفنانين لبنانيين وعراقيين، وروائع عربية تقليدية، وأغانٍ عالمية محبوبة. وقد ظهرت على شبكات تلفزيونية كبرى منها «بي بي سي» و«إم بي سي»، وأخيرًا على قناة «النيل».</p>
+    <p class="t">وكثيرًا ما تعيد في حفلاتها غناء أغانٍ لفنانين لبنانيين وعراقيين، وروائع عربية تقليدية، وأغانٍ عالمية محبوبة. وبعد انقطاع طويل عن الإصدار، فتحت «قاعدين سوا»، وهي ثنائية مع خالد حسن، مرحلة جديدة من التسجيلات. وقد ظهرت على شبكات تلفزيونية كبرى منها «بي بي سي» و«إم بي سي»، وأخيرًا على قناة «النيل».</p>
     <h3 class="sub">أشهر إصداراتها</h3>
-    <ul class="chips"><li>أم اليتامى</li><li>سودانية</li><li>وطني</li><li>يا زياد (2025)</li></ul>
+    <ul class="chips"><li>عافية المطر (ألبوم)</li><li>أم اليتامى</li><li>سودانية</li><li>وطني</li><li>ليموني</li><li>يا زياد (2025)</li><li>قاعدين سوا (2026)</li><li>يما مويل الهوى (2026)</li></ul>
     <p class="src">ويُكتب اسمها أيضًا Abualnas. التفاصيل من برنامج حفل «أصوات المستقبل» في مانشستر، 23 مايو 2026.</p>
   </div></section>
   <section class="sec"><div class="wrap">
@@ -477,6 +504,16 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
       <li><b>أمسية لجمع التبرعات لمؤسسة إدريس</b><span>إشراف فريد سيفوينتس مورغان · Of Roots and Routes</span><p>شكر المنظمون شروق على أداء حيّ جعل الأمسية «لا تُنسى حقًا»، فأضفى دفئًا وعاطفة وإحساسًا عميقًا بالتواصل، بمختارات من الأغاني عكست روح المجتمع والثقافة والتضامن.</p><a class="btn ghost ghost-d" target="_blank" rel="noopener" href="https://www.ofrootsandroutes.com">زيارة Of Roots and Routes</a></li>
     </ul>
   </div></section>
+  <section class="split"><div class="wrap">
+    <figure><img src="shurooq-mosaic-cairo.jpg" alt="شروق أبو الناس بثوب فوشيا على المسرح بجانب عازف كمان مبتسم، أمام جدار حجري مضاء بالبنفسجي" loading="lazy"><figcaption>على المسرح في القاهرة مع عازف الكمان محمد شرارة.</figcaption></figure>
+    <div>
+      <h2>«موزاييك سمر فايبز»، القاهرة</h2>
+      <div class="meta">قصر الأمير طاز · 10 أغسطس 2026</div>
+      <p>كانت شروق الضيفة الخاصة لعازف الكمان والمؤلف وقائد الأوركسترا محمد شرارة وفرقة «موزاييك» في قصر الأمير طاز التاريخي بالقاهرة. وغنّت مع موسيقيي «موزاييك» «بتوانس بيك» و«قلبي دلّلي» و«نسّم علينا»، وشاركت عازف البوق والمغني علي الحريري في عدة ثنائيات.</p>
+      <p>وجمعت الأمسية، التي نفدت تذاكرها، بين الموسيقى الكلاسيكية والعربية والعالمية في أفنية القصر، بأجواء حميمة نابضة بالحياة.</p>
+      <p class="credit">التفاصيل من أخبار ريد أمبر، 11 أغسطس 2026.</p>
+    </div>
+  </div></section>
   <section class="sec vid" id="guildhall"><div class="wrap">
     <h2>كلمات محجوب شريف بصوت شروق في «غيلدهول»</h2>
     <div class="meta">يوم ذكرى المحرقة، 2016</div>
@@ -485,9 +522,20 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
     <video controls preload="metadata" playsinline><source src="V1.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video>
   </div></section>
   <section class="split"><div class="wrap">
+    <figure><img src="yamma-mwel-el-hawa-cover.jpg" alt="غلاف أغنية يما مويل الهوى: شروق أبو الناس بثوب أسود عليه تطريز فلسطيني أحمر" loading="lazy"><figcaption>غلاف أغنية «يما مويل الهوى».</figcaption></figure>
+    <div>
+      <h2>الأحدث: يما مويل الهوى</h2>
+      <div class="meta">صدرت في 4 سبتمبر 2026 · ريد أمبر ميوزيك</div>
+      <p>أحدث تسجيلات شروق «يما مويل الهوى»، وهي ترنيمة نوم محبوبة من التراث الموسيقي الفلسطيني، تتناقلها الأجيال. ويحمل لحنها الرقيق الذاكرة والوطن والحنين والصمود.</p>
+      <p>تؤديها شروق بدفء وتحفّظ، مبقية اللحن وروح الأغنية في المركز. وتوزيع بيير خوام حميم لا يشيخ مع الزمن، يترك مساحة لصوتها ويدع رقة الأغنية تتكلم بنفسها.</p>
+      <ul class="cred"><li><span>الكلمات</span><b>أحمد دحبور</b></li><li><span>التلحين</span><b>حسين نازك</b></li><li><span>التوزيع والإنتاج</span><b>بيير خوام</b></li><li><span>مهندس التسجيل</span><b>باسم شاهين</b></li><li><span>المكساج والماسترينغ</span><b>بيير خوام، باسم شاهين</b></li><li><span>المنتج التنفيذي</span><b>بيتر فيرني</b></li><li><span>المدة</span><b>4:13</b></li><li><span>الشركة</span><b>ريد أمبر ميوزيك</b></li></ul>
+      <p class="credit">متاحة على سبوتيفاي ويوتيوب وأنغامي ومنصات البث الأخرى. التفاصيل من أخبار ريد أمبر، 5 سبتمبر 2026.</p>
+    </div>
+  </div></section>
+  <section class="split"><div class="wrap">
     <figure class="vfig"><video controls preload="metadata" playsinline poster="shurooq-clip-poster.jpg"><source src="shurooq-clip.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><figcaption>مقطع من «قاعدين سوا».</figcaption></figure>
     <div>
-      <h2>الأحدث: قاعدين سوا</h2>
+      <h2>قاعدين سوا</h2>
       <div class="meta">صدرت في 7 مايو 2026 · ريد أمبر ميوزيك</div>
       <p>«قاعدين سوا» أحدث أغاني شروق، بمشاركة خالد حسن.</p>
       <p class="credit">الأسماء المذكورة على يوتيوب: شروق أبو الناس، خالد حسن، باسم شاهين، وائل عبد اللطيف، يوسي يوفي، وبيتر فيرني. الاستوديو: Vocal Track Recording Studio، إدجوير، لندن. ℗ ريد أمبر ميوزيك.</p>
