@@ -413,6 +413,36 @@ html{scroll-padding-top:3.75rem}
   .hero h1{font-size:clamp(2.2rem,10.5vw,3rem)}
   .hero .lead{color:#fff6e2}
 }
+
+/* ===== fix 1: desktop header - menu links sit inline in the gap between the brand and the language toggle ===== */
+@media (min-width:901px){
+  .site-header .wrap{gap:1rem}
+  .brand{order:1;white-space:nowrap}
+  .nav{order:2;flex:1 1 auto;position:static;display:block;background:none;color:inherit;padding:0;border:0;box-shadow:none;min-width:0}
+  .lang{order:3;flex:0 0 auto;margin-inline-start:0}
+  .menu-btn{display:none}
+  .nav ul{flex-direction:row;justify-content:center;gap:clamp(.55rem,1.4vw,1.6rem);flex-wrap:nowrap}
+  .nav li{white-space:nowrap}
+  .nav a{display:inline-block;padding:.35rem 0;border-bottom:2px solid transparent;font-size:clamp(.78rem,.55vw + .5rem,.95rem);font-weight:500}
+  .nav a:hover,.nav a[aria-current="page"]{border-color:var(--ochre)}
+}
+
+/* ===== fix 2: phone hero - photo on top so her face shows, text below, all 3 listen buttons on one line ===== */
+@media (max-width:760px){
+  .hero{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;min-height:0;background:var(--ink)}
+  .hero.home{min-height:0}
+  .hero::after{display:none}
+  .hero .hero-img{position:relative;z-index:0;inset:auto;top:auto;right:auto;width:100%;height:min(64svh,125vw);object-fit:cover;object-position:var(--pm,50% 12%);
+    -webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 100%);mask-image:linear-gradient(to bottom,#000 62%,transparent 100%)}
+  .hero>.wrap{position:relative;z-index:1;margin-top:-5.5rem}
+  .hero-text{padding-block:0 1.75rem}
+  .hero h1{font-size:clamp(2rem,9.5vw,2.8rem)}
+  .hero .lead{font-size:1rem;margin-top:.5rem}
+  .listen{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:.35rem;margin-top:1rem}
+  .listen .lbl{grid-column:1/-1;margin-bottom:.1rem}
+  .listen-btn{gap:.3rem;padding-inline:.25rem .6rem;font-size:clamp(.68rem,3.4vw,.85rem);white-space:nowrap;min-width:0}
+  .listen-btn img{width:1.4rem;height:1.4rem}
+}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicGroup","name":"Shurooq Abu El-Nas","alternateName":["Shurooq Abualnas","شروق أبو الناس"],"description":"Sudanese singer whose voice joins Sudanese and Arabic scales. Recordings released with Red Amber Music.","nationality":"Sudanese","sameAs":["https://open.spotify.com/artist/4a2p3UhovJoA06chbgjXme","https://play.anghami.com/artist/13766267","https://youtube.com/@-shurooqabualnas7110","https://www.tiktok.com/@shurooqabualnaas","https://www.facebook.com/shurooq.abualnas","https://www.instagram.com/shurooqabualnas"]}</script>
