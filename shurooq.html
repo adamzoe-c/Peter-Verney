@@ -390,8 +390,24 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
 .follow .ico.logo img{display:block;width:100%;height:100%;object-fit:contain;border-radius:50%}
 .follow .ico.logo.pad{background:#fff;box-shadow:inset 0 0 0 1.5px #e4e2d8}
 .follow .ico.logo.pad img{width:68%;height:68%;margin:16%;border-radius:0}
+/* listen row in hero */
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:1.4rem}
+.listen .lbl{flex:0 0 100%;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#d9d2bd}
+[dir=rtl] .listen .lbl{letter-spacing:0;font-size:.9rem}
+.lb{display:inline-flex;align-items:center;gap:.5rem;padding-block:.35rem;padding-inline:.4rem .95rem;border-radius:999px;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.5);color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);transition:background .2s,color .2s}
+.lb img{width:1.75rem;height:1.75rem;border-radius:50%;display:block}
+.lb img.w{background:#fff;padding:.25rem}
+.lb:hover,.lb:focus-visible{background:#fff;color:var(--ink)}
+/* jump bar */
+html{scroll-padding-top:3.75rem}
+.jump{position:sticky;top:0;z-index:15;background:rgba(23,21,15,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.1)}
+.jump .wrap{display:flex;gap:.5rem;overflow-x:auto;padding-block:.6rem;scrollbar-width:none}
+.jump .wrap::-webkit-scrollbar{display:none}
+.jump a{flex:0 0 auto;color:#e8e3d2;text-decoration:none;padding:.4rem 1rem;border-radius:999px;border:1.5px solid rgba(255,255,255,.28);font-size:.92rem;font-weight:600}
+.jump a:hover,.jump a:focus-visible{background:var(--ochre);border-color:var(--ochre);color:var(--ink)}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicGroup","name":"Shurooq Abu El-Nas","alternateName":["Shurooq Abualnas","شروق أبو الناس"],"description":"Sudanese singer whose voice joins Sudanese and Arabic scales. Recordings released with Red Amber Music.","nationality":"Sudanese","sameAs":["https://open.spotify.com/artist/4a2p3UhovJoA06chbgjXme","https://play.anghami.com/artist/13766267","https://youtube.com/@-shurooqabualnas7110","https://www.tiktok.com/@shurooqabualnaas","https://www.facebook.com/shurooq.abualnas","https://www.instagram.com/shurooqabualnas"]}</script>
 </head>
 <body>
 <div class="L en">
@@ -426,10 +442,12 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
     <div class="wrap"><div class="hero-text">
       <h1>Shurooq Abu El-Nas</h1>
       <p class="lead">A Sudanese voice that carries the warmth of home, and the songs Peter has made with her over the years.</p>
+      <div class="listen"><span class="lbl">Listen</span><a class="lb" target="_blank" rel="noopener" href="https://open.spotify.com/artist/4a2p3UhovJoA06chbgjXme"><img src="soc-spotify.png" alt="" width="28" height="28"><span>Spotify</span></a><a class="lb" target="_blank" rel="noopener" href="https://play.anghami.com/artist/13766267"><img class="w" src="soc-anghami.png" alt="" width="28" height="28"><span>Anghami</span></a><a class="lb" target="_blank" rel="noopener" href="https://youtube.com/@-shurooqabualnas7110?si=mFBdgmBIdzWcVlwn"><img src="soc-youtube.png" alt="" width="28" height="28"><span>YouTube</span></a></div>
     </div></div>
     <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
   <div class="facts"><div class="wrap"><ul><li><strong>2014</strong>earliest recording Peter shared</li><li><strong>5</strong>songs and recordings shared</li><li><strong>2026</strong>latest release, Yamma Mwel El Hawa</li><li><strong><bdi dir="ltr">BBC · MBC · Nile TV</bdi></strong>featured on screen</li></ul></div></div>
+  <nav class="jump" aria-label="Page sections"><div class="wrap"><a href="#music">Music</a><a href="#videos">Videos</a><a href="#shows">Shows</a><a href="#follow">Follow</a></div></nav>
   <section class="split"><div class="wrap">
     <figure><img src="shurooq-of-roots-and-routes.jpg" alt="Shurooq Abu El-Nas singing, her eyes closed, with her name written across the photograph" loading="lazy"><figcaption>Photography: <a href="https://www.ofrootsandroutes.com" target="_blank" rel="noopener">Of Roots and Routes</a> / Fred Cifuentes Morgan.</figcaption></figure>
     <div>
@@ -481,7 +499,7 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
     <p class="credit">Peter, on X</p>
     <video controls preload="metadata" playsinline><source src="V1.mp4" type="video/mp4">Your browser cannot play this video.</video>
   </div></section>
-  <section class="split"><div class="wrap">
+  <section class="split" id="music"><div class="wrap">
     <figure><img src="yamma-mwel-el-hawa-cover.jpg" alt="Cover art for Yamma Mwel El Hawa: Shurooq Abualnas in a black dress with red Palestinian embroidery" loading="lazy"><figcaption>Cover art for “Yamma Mwel El Hawa”.</figcaption></figure>
     <div>
       <h2>Latest: Yamma Mwel El Hawa</h2>
@@ -540,13 +558,18 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
   <section class="sec vid" id="videos"><div class="wrap">
     <h2>More video clips</h2>
     <p>Rehearsals, gigs and a few small tributes, shared by Peter over the years.</p>
-    <ul class="clips"><li><video controls preload="metadata" playsinline><source src="S1.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>A Fairouz song for Lebanon</h3><div class="meta">Home rehearsal, before lockdown</div><p>Sudan’s Shurooq Abu Nas covers a Fairouz song in tribute to the people of Lebanon. She’s so good, I can’t resist putting out a snippet of this home rehearsal recording we made before lockdown, while we await the proper studio version. Contact me for details.</p></li><li><video controls preload="metadata" playsinline><source src="S2.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Warming up the community in Bolton</h3><div class="meta">New Year’s Day, 2017</div><p>The healing power of music: Shurooq Abu elNas warming up the Sudanese community in Bolton on a chilly New Year’s Day, 2017.</p></li><li><video controls preload="metadata" playsinline><source src="S3.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Ma Salaama (remix)</h3><div class="meta">Peter’s remix</div><p>For the good friends we have lost along the way. My remix of Shurooq Abu al Nas singing ‘Ma Salaama’.</p></li><li><video controls preload="metadata" playsinline><source src="S4.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Beheb el Leyl 2022 (teaser)</h3><div class="meta">Rehearsal for the Open Mic at Rich Mix, 25 June</div><p>A short extract from Shurooq Abu Nas’ latest rehearsal with Moosa, Firaz and Juliet. Just jamming, but you can hear how fabulously it’s coming together. Steaming along, I’d say.</p></li><li><video controls preload="metadata" playsinline><source src="S5.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Lamouni</h3><div class="meta">Rich Mix, London</div><p>Shurooq Abu Nas and her band performing ‘Lamouni’ at Rich Mix, London.</p></li><li><video controls loop preload="metadata" playsinline><source src="S7.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Beheb el Groove</h3><div class="meta">Peter’s loop</div><p>A little loop I made when mucking about after the rehearsal with Shurooq Abu Nas and the band. Let it run on repeat, in the spirit of Coldcut and Eric B. &amp; Rakim’s ‘Paid in Full’. And we’re outta here.</p></li><li><video controls preload="metadata" playsinline><source src="S8.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Ana Qalbi Dalili (tribute to Leila Mourad)</h3><div class="meta">MARSM Open Mic, Kings Place, London · 20 January 2024</div><p>Sudan’s Shurooq Abu Nas sings ‘Ana Qalbi Dalili’, a tribute to Leila Mourad, at MARSM’s Open Mic at Kings Place, London, 20 January 2024.</p></li><li><video controls preload="metadata" playsinline><source src="S9.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Matrhak bi qalbi (Sabah Fakhri)</h3><div class="meta">MARSM Open Mic, Kings Place, London</div><p>Shurooq followed that up with this one, ‘Matrhak bi qalbi’ by Sabah Fakhri. A wonderful night at Kings Place, c/o MARSM.</p></li></ul>
+    <ul class="clips"><li><video controls preload="none" playsinline><source src="S1.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>A Fairouz song for Lebanon</h3><div class="meta">Home rehearsal, before lockdown</div><p>Sudan’s Shurooq Abu Nas covers a Fairouz song in tribute to the people of Lebanon. She’s so good, I can’t resist putting out a snippet of this home rehearsal recording we made before lockdown, while we await the proper studio version. Contact me for details.</p></li><li><video controls preload="none" playsinline><source src="S2.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Warming up the community in Bolton</h3><div class="meta">New Year’s Day, 2017</div><p>The healing power of music: Shurooq Abu elNas warming up the Sudanese community in Bolton on a chilly New Year’s Day, 2017.</p></li><li><video controls preload="none" playsinline><source src="S3.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Ma Salaama (remix)</h3><div class="meta">Peter’s remix</div><p>For the good friends we have lost along the way. My remix of Shurooq Abu al Nas singing ‘Ma Salaama’.</p></li><li><video controls preload="none" playsinline><source src="S4.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Beheb el Leyl 2022 (teaser)</h3><div class="meta">Rehearsal for the Open Mic at Rich Mix, 25 June</div><p>A short extract from Shurooq Abu Nas’ latest rehearsal with Moosa, Firaz and Juliet. Just jamming, but you can hear how fabulously it’s coming together. Steaming along, I’d say.</p></li><li><video controls preload="none" playsinline><source src="S5.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Lamouni</h3><div class="meta">Rich Mix, London</div><p>Shurooq Abu Nas and her band performing ‘Lamouni’ at Rich Mix, London.</p></li><li><video controls loop preload="none" playsinline><source src="S7.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Beheb el Groove</h3><div class="meta">Peter’s loop</div><p>A little loop I made when mucking about after the rehearsal with Shurooq Abu Nas and the band. Let it run on repeat, in the spirit of Coldcut and Eric B. &amp; Rakim’s ‘Paid in Full’. And we’re outta here.</p></li><li><video controls preload="none" playsinline><source src="S8.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Ana Qalbi Dalili (tribute to Leila Mourad)</h3><div class="meta">MARSM Open Mic, Kings Place, London · 20 January 2024</div><p>Sudan’s Shurooq Abu Nas sings ‘Ana Qalbi Dalili’, a tribute to Leila Mourad, at MARSM’s Open Mic at Kings Place, London, 20 January 2024.</p></li><li><video controls preload="none" playsinline><source src="S9.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Matrhak bi qalbi (Sabah Fakhri)</h3><div class="meta">MARSM Open Mic, Kings Place, London</div><p>Shurooq followed that up with this one, ‘Matrhak bi qalbi’ by Sabah Fakhri. A wonderful night at Kings Place, c/o MARSM.</p></li></ul>
+  </div></section>
+  <section class="sec" id="shows"><div class="wrap">
+    <h2>Upcoming shows</h2>
+    <p class="t">No dates have been announced yet. For the latest news, follow Shurooq on Instagram and Facebook.</p>
+    <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://www.instagram.com/shurooqabualnas?evlk=MThjemI2YWo5OHcybg==">Instagram</a><a class="btn ghost ghost-d" target="_blank" rel="noopener" href="https://www.facebook.com/shurooq.abualnas">Facebook</a></div>
   </div></section>
   <section class="more"><div class="wrap">
     <div><h2>More to come</h2><p>More recordings and recent work will be added here.</p></div>
     <div class="btns" style="margin:0"><a class="btn primary" href="music.html">Music and Afriscape</a><a class="btn ghost" target="_blank" rel="noopener" href="https://on.soundcloud.com/T5Ki5Nw0z8nsflygTm">Peter’s SoundCloud</a></div>
   </div></section>
-  <section class="follow"><div class="wrap">
+  <section class="follow" id="follow"><div class="wrap">
     <div class="pcard">
       <img class="avatar" src="shurooq-profile.jpg" alt="Shurooq Abu El-Nas" width="160" height="160" loading="lazy">
       <h2>Shurooq Abu El-Nas</h2><p>Follow and listen online</p>
@@ -594,10 +617,12 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
     <div class="wrap"><div class="hero-text">
       <h1>شروق أبو الناس</h1>
       <p class="lead">صوت سوداني يحمل دفء الوطن، وأغانٍ صنعها بيتر معها على مدى سنوات.</p>
+      <div class="listen"><span class="lbl">استمعوا</span><a class="lb" target="_blank" rel="noopener" href="https://open.spotify.com/artist/4a2p3UhovJoA06chbgjXme"><img src="soc-spotify.png" alt="" width="28" height="28"><span>سبوتيفاي</span></a><a class="lb" target="_blank" rel="noopener" href="https://play.anghami.com/artist/13766267"><img class="w" src="soc-anghami.png" alt="" width="28" height="28"><span>أنغامي</span></a><a class="lb" target="_blank" rel="noopener" href="https://youtube.com/@-shurooqabualnas7110?si=mFBdgmBIdzWcVlwn"><img src="soc-youtube.png" alt="" width="28" height="28"><span>يوتيوب</span></a></div>
     </div></div>
     <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
   <div class="facts"><div class="wrap"><ul><li><strong>2014</strong>أقدم تسجيل شاركه بيتر</li><li><strong>5</strong>أغانٍ وتسجيلات شاركها</li><li><strong>2026</strong>أحدث إصدار: «يما مويل الهوى»</li><li><strong><bdi dir="ltr">BBC · MBC · Nile TV</bdi></strong>ظهور على الشاشات</li></ul></div></div>
+  <nav class="jump" aria-label="أقسام الصفحة"><div class="wrap"><a href="#music-ar">الموسيقى</a><a href="#videos-ar">الفيديو</a><a href="#shows-ar">الحفلات</a><a href="#follow-ar">تابعوها</a></div></nav>
   <section class="split"><div class="wrap">
     <figure><img src="shurooq-of-roots-and-routes.jpg" alt="شروق أبو الناس تغني مغمضة العينين، واسمها مكتوب على الصورة" loading="lazy"><figcaption>التصوير: <a href="https://www.ofrootsandroutes.com" target="_blank" rel="noopener">Of Roots and Routes</a> / فريد سيفوينتس مورغان.</figcaption></figure>
     <div>
@@ -642,14 +667,14 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
       <p class="credit">التفاصيل من أخبار ريد أمبر، 11 أغسطس 2026.</p>
     </div>
   </div></section>
-  <section class="sec vid" id="guildhall"><div class="wrap">
+  <section class="sec vid" id="guildhall-ar"><div class="wrap">
     <h2>كلمات محجوب شريف بصوت شروق في «غيلدهول»</h2>
     <div class="meta">يوم ذكرى المحرقة، 2016</div>
     <p>«كلمات الراحل محجوب شريف الإنسانية، شاعر الشعب السوداني والسجين السياسي السابق، تغنّيها شروق أبو الناس في «غيلدهول» في يوم ذكرى المحرقة 2016. من الجميل أن يكتمل مشروع رغم مصاعب لا أستطيع ذكرها.»</p>
     <p class="credit">بيتر، على منصة إكس</p>
     <video controls preload="metadata" playsinline><source src="V1.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video>
   </div></section>
-  <section class="split"><div class="wrap">
+  <section class="split" id="music-ar"><div class="wrap">
     <figure><img src="yamma-mwel-el-hawa-cover.jpg" alt="غلاف أغنية يما مويل الهوى: شروق أبو الناس بثوب أسود عليه تطريز فلسطيني أحمر" loading="lazy"><figcaption>غلاف أغنية «يما مويل الهوى».</figcaption></figure>
     <div>
       <h2>الأحدث: يما مويل الهوى</h2>
@@ -705,16 +730,21 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
       <ul class="cred"><li><span>الكلمات</span><b>عبد القادر الكتيابي</b></li><li><span>الغناء</span><b>شروق أبو الناس</b></li><li><span>الترجمة</span><b>بيتر فيرني</b></li><li><span>الشركة</span><b>ريد أمبر ميوزيك</b></li><li><span>تاريخ الإصدار</span><b>فبراير 2025</b></li></ul>
       </details>
   </div></section>
-  <section class="sec vid" id="videos"><div class="wrap">
+  <section class="sec vid" id="videos-ar"><div class="wrap">
     <h2>مزيد من مقاطع الفيديو</h2>
     <p>بروفات وحفلات وبعض التحيات الصغيرة، شاركها بيتر على مرّ السنين.</p>
-    <ul class="clips"><li><video controls preload="metadata" playsinline><source src="S1.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>أغنية لفيروز تحية للبنان</h3><div class="meta">بروفة منزلية قبل الإغلاق</div><p>شروق أبو الناس من السودان تغنّي أغنية لفيروز تحية لأهل لبنان. إنها بارعة جدًا لدرجة أنني لم أقاوم نشر مقطع من هذا التسجيل المنزلي الذي سجلناه قبل الإغلاق، بانتظار النسخة الرسمية من الاستوديو. راسلوني للتفاصيل.</p></li><li><video controls preload="metadata" playsinline><source src="S2.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>تدفئة الجالية في بولتون</h3><div class="meta">يوم رأس السنة، 2017</div><p>قوة الموسيقى الشافية: شروق أبو الناس تُدفئ الجالية السودانية في بولتون في صباح بارد من يوم رأس السنة 2017.</p></li><li><video controls preload="metadata" playsinline><source src="S3.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«ما سلامة» (ريمكس)</h3><div class="meta">ريمكس بيتر</div><p>إلى الأصدقاء الأعزاء الذين فقدناهم في الطريق. هذا ريمكس لي لأغنية «ما سلامة» بصوت شروق أبو الناس.</p></li><li><video controls preload="metadata" playsinline><source src="S4.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«بحب الليل» 2022 (مقطع تشويقي)</h3><div class="meta">بروفة للأمسية المفتوحة في ريتش ميكس، 25 يونيو</div><p>مقطع قصير من أحدث بروفات شروق أبو الناس مع موسى وفيراز وجولييت. مجرد عزف حر، لكنك تسمع كيف يتشكل العمل بروعة. أراه يمضي بسرعة وقوة.</p></li><li><video controls preload="metadata" playsinline><source src="S5.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«لاموني»</h3><div class="meta">ريتش ميكس، لندن</div><p>شروق أبو الناس وفرقتها تؤدّي «لاموني» في ريتش ميكس بلندن.</p></li><li><video controls loop preload="metadata" playsinline><source src="S7.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«بحب الغروف»</h3><div class="meta">لوب بيتر</div><p>مقطع صغير (لوب) صنعته وأنا أعبث بعد البروفة مع شروق أبو الناس والفرقة. دعوه يُعاد بلا توقف، على روح كولدكات وأغنية «Paid in Full» لإريك بي وراكيم. وهكذا نغادر.</p></li><li><video controls preload="metadata" playsinline><source src="S8.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«أنا قلبي دليلي» (تحية لليلى مراد)</h3><div class="meta">الأمسية المفتوحة لـ MARSM، كينغز بليس، لندن · 20 يناير 2024</div><p>شروق أبو الناس من السودان تغنّي «أنا قلبي دليلي» تحية لليلى مراد، في الأمسية المفتوحة لـ MARSM في كينغز بليس بلندن، 20 يناير 2024.</p></li><li><video controls preload="metadata" playsinline><source src="S9.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«Matrhak bi qalbi» (صباح فخري)</h3><div class="meta">الأمسية المفتوحة لـ MARSM، كينغز بليس، لندن</div><p>تبعت شروق ذلك بهذه الأغنية، «Matrhak bi qalbi» لصباح فخري. أمسية رائعة في كينغز بليس بتنظيم MARSM.</p></li></ul>
+    <ul class="clips"><li><video controls preload="none" playsinline><source src="S1.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>أغنية لفيروز تحية للبنان</h3><div class="meta">بروفة منزلية قبل الإغلاق</div><p>شروق أبو الناس من السودان تغنّي أغنية لفيروز تحية لأهل لبنان. إنها بارعة جدًا لدرجة أنني لم أقاوم نشر مقطع من هذا التسجيل المنزلي الذي سجلناه قبل الإغلاق، بانتظار النسخة الرسمية من الاستوديو. راسلوني للتفاصيل.</p></li><li><video controls preload="none" playsinline><source src="S2.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>تدفئة الجالية في بولتون</h3><div class="meta">يوم رأس السنة، 2017</div><p>قوة الموسيقى الشافية: شروق أبو الناس تُدفئ الجالية السودانية في بولتون في صباح بارد من يوم رأس السنة 2017.</p></li><li><video controls preload="none" playsinline><source src="S3.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«ما سلامة» (ريمكس)</h3><div class="meta">ريمكس بيتر</div><p>إلى الأصدقاء الأعزاء الذين فقدناهم في الطريق. هذا ريمكس لي لأغنية «ما سلامة» بصوت شروق أبو الناس.</p></li><li><video controls preload="none" playsinline><source src="S4.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«بحب الليل» 2022 (مقطع تشويقي)</h3><div class="meta">بروفة للأمسية المفتوحة في ريتش ميكس، 25 يونيو</div><p>مقطع قصير من أحدث بروفات شروق أبو الناس مع موسى وفيراز وجولييت. مجرد عزف حر، لكنك تسمع كيف يتشكل العمل بروعة. أراه يمضي بسرعة وقوة.</p></li><li><video controls preload="none" playsinline><source src="S5.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«لاموني»</h3><div class="meta">ريتش ميكس، لندن</div><p>شروق أبو الناس وفرقتها تؤدّي «لاموني» في ريتش ميكس بلندن.</p></li><li><video controls loop preload="none" playsinline><source src="S7.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«بحب الغروف»</h3><div class="meta">لوب بيتر</div><p>مقطع صغير (لوب) صنعته وأنا أعبث بعد البروفة مع شروق أبو الناس والفرقة. دعوه يُعاد بلا توقف، على روح كولدكات وأغنية «Paid in Full» لإريك بي وراكيم. وهكذا نغادر.</p></li><li><video controls preload="none" playsinline><source src="S8.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«أنا قلبي دليلي» (تحية لليلى مراد)</h3><div class="meta">الأمسية المفتوحة لـ MARSM، كينغز بليس، لندن · 20 يناير 2024</div><p>شروق أبو الناس من السودان تغنّي «أنا قلبي دليلي» تحية لليلى مراد، في الأمسية المفتوحة لـ MARSM في كينغز بليس بلندن، 20 يناير 2024.</p></li><li><video controls preload="none" playsinline><source src="S9.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«Matrhak bi qalbi» (صباح فخري)</h3><div class="meta">الأمسية المفتوحة لـ MARSM، كينغز بليس، لندن</div><p>تبعت شروق ذلك بهذه الأغنية، «Matrhak bi qalbi» لصباح فخري. أمسية رائعة في كينغز بليس بتنظيم MARSM.</p></li></ul>
+  </div></section>
+  <section class="sec" id="shows-ar"><div class="wrap">
+    <h2>الحفلات القادمة</h2>
+    <p class="t">لم تُعلن أي مواعيد بعد. لمتابعة آخر الأخبار، تابعوا شروق على إنستغرام وفيسبوك.</p>
+    <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://www.instagram.com/shurooqabualnas?evlk=MThjemI2YWo5OHcybg==">إنستغرام</a><a class="btn ghost ghost-d" target="_blank" rel="noopener" href="https://www.facebook.com/shurooq.abualnas">فيسبوك</a></div>
   </div></section>
   <section class="more"><div class="wrap">
     <div><h2>المزيد قريبًا</h2><p>ستُضاف هنا تسجيلات وأعمال حديثة أخرى.</p></div>
     <div class="btns" style="margin:0"><a class="btn primary" href="music.html">الموسيقى وأفريسكيب</a><a class="btn ghost" target="_blank" rel="noopener" href="https://on.soundcloud.com/T5Ki5Nw0z8nsflygTm">صفحة بيتر على ساوند كلاود</a></div>
   </div></section>
-  <section class="follow"><div class="wrap">
+  <section class="follow" id="follow-ar"><div class="wrap">
     <div class="pcard">
       <img class="avatar" src="shurooq-profile.jpg" alt="شروق أبو الناس" width="160" height="160" loading="lazy">
       <h2>شروق أبو الناس</h2><p>تابعوها واستمعوا إليها على الإنترنت</p>
