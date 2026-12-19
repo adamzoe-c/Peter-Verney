@@ -238,6 +238,13 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
 .menu-btn:hover{background:rgba(208,138,46,.22)}
 @media (max-width:760px){.menu-btn{display:inline-block;margin-inline-start:.5rem}}
 @media (prefers-reduced-motion:reduce){.menu-btn .bars i{transition:none}}
+/* credit strip */
+footer .credit{margin-top:1.25rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);text-align:center}
+footer .made{display:inline-flex;flex-direction:column;align-items:center;gap:.4rem;color:#8f8b7c;text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+[dir=rtl] footer .made{letter-spacing:0;font-size:.82rem;text-transform:none}
+footer .made img{height:1.35rem;width:auto;display:block;opacity:.85;transition:opacity .2s,transform .2s}
+footer .made:hover img,footer .made:focus-visible img{opacity:1;transform:translateY(-1px)}
+footer .made:hover,footer .made:focus-visible{color:#fff}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
@@ -287,6 +294,7 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
   <div class="wrap">
     <span>Photographs from Peter’s personal archive.</span>
   </div>
+  <div class="credit"><a class="made" href="https://manarix.net" target="_blank" rel="noopener" aria-label="Made with manarix"><span>Made with</span><img src="manarix-logo.png" alt="manarix" width="104" height="20"></a></div>
 </footer>
 
 </div>
@@ -335,6 +343,7 @@ html[lang="ar"]{--serif:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Noto N
   <div class="wrap">
     <span>صور من الأرشيف الشخصي لبيتر.</span>
   </div>
+  <div class="credit"><a class="made" href="https://manarix.net" target="_blank" rel="noopener" aria-label="صُنع بواسطة manarix"><span>صُنع بواسطة</span><img src="manarix-logo.png" alt="manarix" width="104" height="20"></a></div>
 </footer>
 
 </div>
