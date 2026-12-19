@@ -287,7 +287,7 @@ dialog.lb .lbx:hover{background:var(--ochre);color:var(--ink);border-color:var(-
 .cred li{background:#fff;border:1px solid #d9d8cf;border-radius:6px;padding:.5rem .7rem;display:flex;flex-direction:column}
 .cred span{color:var(--muted);font-size:.8rem}
 .cred b{font-weight:600}
-.cred li:nth-child(6){border-color:var(--ochre);background:#fbf3e4}
+.cred li.hl{border-color:var(--ochre);background:#fbf3e4}
 @media (max-width:520px){.cred{grid-template-columns:1fr}}
 
 /* language switcher: pill toggle */
@@ -366,8 +366,8 @@ footer .made img{height:1.35rem;width:auto;display:block;opacity:.85;transition:
 footer .made:hover img,footer .made:focus-visible img{opacity:1;transform:translateY(-1px)}
 footer .made:hover,footer .made:focus-visible{color:#fff}
 /* song info toggle + Liverpool video */
-.split .lv{margin-top:1.25rem;max-width:40rem}
-.split .lv video{display:block;width:100%;aspect-ratio:16/9;border-radius:6px;background:#000}
+.split .lv,.sec .lv{margin-top:1.25rem;max-width:40rem}
+.split .lv video,.sec .lv video{display:block;width:100%;aspect-ratio:16/9;border-radius:6px;background:#000}
 .split .lv figcaption{margin-top:.5rem;font-size:.88rem;color:var(--muted)}
 .split .lv figcaption b{color:var(--ink)}
 .info{margin-top:1.1rem;max-width:40rem}
@@ -480,7 +480,7 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
       <figure class="lv"><video controls preload="metadata" playsinline><source src="S.mp4" type="video/mp4">Your browser cannot play this video.</video><figcaption><b>A lullaby for Gaza</b> · Sefton Park Palm Hall, Liverpool</figcaption></figure>
       <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://youtu.be/eF217TTK3dc?si=5AVAgyyQNu3tH2qj">Watch on YouTube</a></div>
       <details class="info"><summary>Song information</summary>
-      <ul class="cred"><li><span>Lyrics</span><b>Ahmad Dahbour</b></li><li><span>Composer</span><b>Hussein Nazik</b></li><li><span>Arrangement and production</span><b>Pierre Khawam</b></li><li><span>Recording engineer</span><b>Bassim Shahen</b></li><li><span>Mixing and mastering</span><b>Pierre Khawam, Bassim Shahen</b></li><li><span>Executive producer</span><b>Peter Verney</b></li><li><span>Length</span><b>4:13</b></li><li><span>Label</span><b>Red Amber Music</b></li></ul>
+      <ul class="cred"><li><span>Lyrics</span><b>Ahmad Dahbour</b></li><li><span>Composer</span><b>Hussein Nazik</b></li><li><span>Arrangement and production</span><b>Pierre Khawam</b></li><li><span>Recording engineer</span><b>Bassim Shahen</b></li><li><span>Mixing and mastering</span><b>Pierre Khawam, Bassim Shahen</b></li><li class="hl"><span>Executive producer</span><b>Peter Verney</b></li><li><span>Length</span><b>4:13</b></li><li><span>Label</span><b>Red Amber Music</b></li></ul>
       <p class="credit">Available on Spotify, YouTube, Anghami and other streaming platforms. Details from Red Amber News, 5 September 2026.</p>
       </details>
     </div>
@@ -489,17 +489,24 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
     <figure class="vfig"><video controls preload="metadata" playsinline poster="shurooq-clip-poster.jpg"><source src="shurooq-clip.mp4" type="video/mp4">Your browser cannot play this video.</video><figcaption>A clip from “Gaaden Sawa”.</figcaption></figure>
     <div>
       <h2>Gaaden Sawa</h2>
-      <div class="meta">Released 7 May 2026 · Red Amber Music</div>
-      <p>“Gaaden Sawa” (قاعدين سوا, “sitting together”) is Shurooq’s newest song, featuring Khaled Hasan.</p>
-      <p class="credit">Credits listed on YouTube: Shurooq Abualnas, Khaled Hasan, Basim Shahen, Wael Abdellatif, Yossi Yoffe and Peter Verney. Studio: Vocal Track Recording Studio, Edgware, London. ℗ Red Amber Music.</p>
+      <div class="meta">Released 14 May 2026 · Red Amber Music</div>
+      <p>“Gaaden Sawa” (قاعدين سوا, “Together”) is a romantic, dreamlike song. It tells of a journey of longing that culminates in a long-awaited moment of reunion, where the dream becomes a reality filled with warmth and nostalgia.</p>
       <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://youtube.com/playlist?list=OLAK5uy_kdx-CoIGwp7TnvVqfblyuJMS4Exi9FeY4&amp;si=xHr4p6W1ksTqkXWD">Watch on YouTube</a></div>
+      <details class="info"><summary>Song information</summary>
+      <ul class="cred"><li><span>Composer</span><b>Sumbul Hassan</b></li><li><span>Lyrics</span><b>Mahmoud Algaily</b></li><li><span>Arrangements</span><b>Yossi Yoffe</b></li><li><span>Singers</span><b>Shurooq Abualnas &amp; Khaled Hasan</b></li><li><span>Recording engineers</span><b>Basim Shahen &amp; Wael Abdellatif</b></li><li><span>Mixing &amp; mastering</span><b>Yossi Yoffe</b></li><li><span>Studio</span><b>Vocal Track Recording Studio, Edgware, London, UK</b></li><li class="hl"><span>Executive producer</span><b>Peter Verney</b></li><li><span>Record label</span><b>Red Amber Music</b></li><li><span>Released</span><b>14 May 2026</b></li></ul>
+      <p class="credit">Listen now on all streaming platforms.</p>
+      </details>
     </div>
   </div></section>
   <section class="sec afri"><div class="wrap">
       <h2>New music: Ya Ziad</h2>
-      <div class="meta">Released 2025</div>
-      <p class="t">“Ya Ziad” is a heartfelt tribute to the late, legendary Ziad Rahbani. The words are by Mahmoud Elsarraj, and the song is brought to life by the voices of Shurooq Abualnas and Mohammed Abduljaleel, with musical production by Wael Abdellatif.</p>
-      <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://youtu.be/RALmOaakItc?si=c-eEHH5jA7MaHApB">Watch on YouTube</a> </div>
+      <div class="meta">Released 5 September 2025</div>
+      <p class="t">“Ya Ziad” is a heartfelt tribute to the late, legendary Ziad Rahbani.</p>
+      <figure class="lv"><video controls preload="metadata" playsinline><source src="S6.mp4" type="video/mp4">Your browser cannot play this video.</video></figure>
+      <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://youtu.be/RALmOaakItc?si=c-eEHH5jA7MaHApB">Watch on YouTube</a></div>
+      <details class="info"><summary>Song information</summary>
+      <ul class="cred"><li><span>Lyrics</span><b>Mahmoud Elsarraj</b></li><li><span>Vocals</span><b>Shurooq Abualnas, Mohammed Abduljaleel</b></li><li><span>Musical production</span><b>Wael Abdellatif</b></li><li><span>Released</span><b>5 September 2025</b></li></ul>
+      </details>
   </div></section>
   <section class="sec vid" id="videos"><div class="wrap">
     <h2>More video clips</h2>
@@ -623,7 +630,7 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
       <figure class="lv"><video controls preload="metadata" playsinline><source src="S.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><figcaption><b>تهليلة لغزة</b> · قاعة النخيل في سيفتون بارك، ليفربول</figcaption></figure>
       <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://youtu.be/eF217TTK3dc?si=5AVAgyyQNu3tH2qj">شاهد على يوتيوب</a></div>
       <details class="info"><summary>معلومات الأغنية</summary>
-      <ul class="cred"><li><span>الكلمات</span><b>أحمد دحبور</b></li><li><span>التلحين</span><b>حسين نازك</b></li><li><span>التوزيع والإنتاج</span><b>بيير خوام</b></li><li><span>مهندس التسجيل</span><b>باسم شاهين</b></li><li><span>المكساج والماسترينغ</span><b>بيير خوام، باسم شاهين</b></li><li><span>المنتج التنفيذي</span><b>بيتر فيرني</b></li><li><span>المدة</span><b>4:13</b></li><li><span>الشركة</span><b>ريد أمبر ميوزيك</b></li></ul>
+      <ul class="cred"><li><span>الكلمات</span><b>أحمد دحبور</b></li><li><span>التلحين</span><b>حسين نازك</b></li><li><span>التوزيع والإنتاج</span><b>بيير خوام</b></li><li><span>مهندس التسجيل</span><b>باسم شاهين</b></li><li><span>المكساج والماسترينغ</span><b>بيير خوام، باسم شاهين</b></li><li class="hl"><span>المنتج التنفيذي</span><b>بيتر فيرني</b></li><li><span>المدة</span><b>4:13</b></li><li><span>الشركة</span><b>ريد أمبر ميوزيك</b></li></ul>
       <p class="credit">متاحة على سبوتيفاي ويوتيوب وأنغامي ومنصات البث الأخرى. التفاصيل من أخبار ريد أمبر، 5 سبتمبر 2026.</p>
       </details>
     </div>
@@ -632,17 +639,24 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
     <figure class="vfig"><video controls preload="metadata" playsinline poster="shurooq-clip-poster.jpg"><source src="shurooq-clip.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><figcaption>مقطع من «قاعدين سوا».</figcaption></figure>
     <div>
       <h2>قاعدين سوا</h2>
-      <div class="meta">صدرت في 7 مايو 2026 · ريد أمبر ميوزيك</div>
-      <p>«قاعدين سوا» أحدث أغاني شروق، بمشاركة خالد حسن.</p>
-      <p class="credit">الأسماء المذكورة على يوتيوب: شروق أبو الناس، خالد حسن، باسم شاهين، وائل عبد اللطيف، يوسي يوفي، وبيتر فيرني. الاستوديو: Vocal Track Recording Studio، إدجوير، لندن. ℗ ريد أمبر ميوزيك.</p>
+      <div class="meta">صدرت في 14 مايو 2026 · ريد أمبر ميوزيك</div>
+      <p>«قاعدين سوا» أغنية رومانسية حالمة، تحكي رحلة شوق تبلغ ذروتها في لحظة لقاء طال انتظارها، حيث يتحول الحلم إلى حقيقة مليئة بالدفء والحنين.</p>
       <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://youtube.com/playlist?list=OLAK5uy_kdx-CoIGwp7TnvVqfblyuJMS4Exi9FeY4&amp;si=xHr4p6W1ksTqkXWD">شاهد على يوتيوب</a></div>
+      <details class="info"><summary>معلومات الأغنية</summary>
+      <ul class="cred"><li><span>التلحين</span><b>سنبل حسن</b></li><li><span>الكلمات</span><b>محمود الجيلي</b></li><li><span>التوزيع</span><b>يوسي يوفي</b></li><li><span>الغناء</span><b>شروق أبو الناس وخالد حسن</b></li><li><span>مهندسا التسجيل</span><b>باسم شاهين ووائل عبد اللطيف</b></li><li><span>المكساج والماسترينغ</span><b>يوسي يوفي</b></li><li><span>الاستوديو</span><b>Vocal Track Recording Studio، إدجوير، لندن، المملكة المتحدة</b></li><li class="hl"><span>المنتج التنفيذي</span><b>بيتر فيرني</b></li><li><span>الشركة</span><b>ريد أمبر ميوزيك</b></li><li><span>تاريخ الإصدار</span><b>14 مايو 2026</b></li></ul>
+      <p class="credit">استمعوا إليها الآن على جميع منصات البث.</p>
+      </details>
     </div>
   </div></section>
   <section class="sec afri"><div class="wrap">
       <h2>جديد: يا زياد</h2>
-      <div class="meta">صدرت عام 2025</div>
-      <p class="t">«يا زياد» تحية صادقة للراحل الأسطوري زياد الرحباني. كلماتها لمحمود السراج، وتنبض بالحياة بصوتي شروق أبو الناس ومحمد عبد الجليل، بإنتاج موسيقي لوائل عبد اللطيف.</p>
-      <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://youtu.be/RALmOaakItc?si=c-eEHH5jA7MaHApB">شاهد على يوتيوب</a> </div>
+      <div class="meta">صدرت في 5 سبتمبر 2025</div>
+      <p class="t">«يا زياد» تحية صادقة للراحل الأسطوري زياد الرحباني.</p>
+      <figure class="lv"><video controls preload="metadata" playsinline><source src="S6.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video></figure>
+      <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://youtu.be/RALmOaakItc?si=c-eEHH5jA7MaHApB">شاهد على يوتيوب</a></div>
+      <details class="info"><summary>معلومات الأغنية</summary>
+      <ul class="cred"><li><span>الكلمات</span><b>محمود السراج</b></li><li><span>الغناء</span><b>شروق أبو الناس، محمد عبد الجليل</b></li><li><span>الإنتاج الموسيقي</span><b>وائل عبد اللطيف</b></li><li><span>تاريخ الإصدار</span><b>5 سبتمبر 2025</b></li></ul>
+      </details>
   </div></section>
   <section class="sec vid" id="videos"><div class="wrap">
     <h2>مزيد من مقاطع الفيديو</h2>
