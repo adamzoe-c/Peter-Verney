@@ -365,6 +365,20 @@ footer .made{display:inline-flex;flex-direction:column;align-items:center;gap:.4
 footer .made img{height:1.35rem;width:auto;display:block;opacity:.85;transition:opacity .2s,transform .2s}
 footer .made:hover img,footer .made:focus-visible img{opacity:1;transform:translateY(-1px)}
 footer .made:hover,footer .made:focus-visible{color:#fff}
+/* song info toggle + Liverpool video */
+.split .lv{margin-top:1.25rem;max-width:40rem}
+.split .lv video{display:block;width:100%;aspect-ratio:16/9;border-radius:6px;background:#000}
+.split .lv figcaption{margin-top:.5rem;font-size:.88rem;color:var(--muted)}
+.split .lv figcaption b{color:var(--ink)}
+.info{margin-top:1.1rem;max-width:40rem}
+.info summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:.6rem;padding:.6rem 1.15rem;border:2px solid var(--nile);border-radius:999px;color:var(--nile);font-weight:600;font-size:.95rem;user-select:none}
+.info summary::-webkit-details-marker{display:none}
+.info summary::after{content:"";width:.55rem;height:.55rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.info[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.info summary:hover,.info summary:focus-visible{background:var(--nile);color:#fff}
+.info summary:focus-visible{outline:2px solid var(--ochre);outline-offset:3px}
+.info[open] summary{margin-bottom:.25rem}
+@media (max-width:520px){.info summary{display:flex;justify-content:space-between;width:100%}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
@@ -463,8 +477,12 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
       <div class="meta">Released 4 September 2026 · Red Amber Music</div>
       <p>Shurooq’s newest recording is “Yamma Mwel El Hawa” (يما مويل الهوى), a beloved lullaby from the Palestinian musical tradition, known and sung across generations. Its gentle melody carries memory, homeland, longing and resilience.</p>
       <p>She sings it with warmth and restraint, keeping the melody and the feeling of the song at the centre. Pierre Khawam’s arrangement is intimate and timeless, leaving space for her voice and letting the tenderness of the song speak for itself.</p>
+      <figure class="lv"><video controls preload="metadata" playsinline><source src="S.mp4" type="video/mp4">Your browser cannot play this video.</video><figcaption><b>A lullaby for Gaza</b> · Sefton Park Palm Hall, Liverpool</figcaption></figure>
+      <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://youtu.be/eF217TTK3dc?si=5AVAgyyQNu3tH2qj">Watch on YouTube</a></div>
+      <details class="info"><summary>Song information</summary>
       <ul class="cred"><li><span>Lyrics</span><b>Ahmad Dahbour</b></li><li><span>Composer</span><b>Hussein Nazik</b></li><li><span>Arrangement and production</span><b>Pierre Khawam</b></li><li><span>Recording engineer</span><b>Bassim Shahen</b></li><li><span>Mixing and mastering</span><b>Pierre Khawam, Bassim Shahen</b></li><li><span>Executive producer</span><b>Peter Verney</b></li><li><span>Length</span><b>4:13</b></li><li><span>Label</span><b>Red Amber Music</b></li></ul>
       <p class="credit">Available on Spotify, YouTube, Anghami and other streaming platforms. Details from Red Amber News, 5 September 2026.</p>
+      </details>
     </div>
   </div></section>
   <section class="split"><div class="wrap">
@@ -486,21 +504,7 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
   <section class="sec vid" id="videos"><div class="wrap">
     <h2>More video clips</h2>
     <p>Rehearsals, gigs and a few small tributes, shared by Peter over the years.</p>
-    <ul class="clips"><li><video controls preload="metadata" playsinline><source src="S.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>A lullaby for Gaza</h3><div class="meta">Sefton Park Palm Hall, Liverpool</div><p>With the two Dabke dancers from Palestine. The song is the lullaby for Gaza. An amazing day.</p></li><li><video controls preload="metadata" playsinline><source src="S1.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>A Fairouz song for Lebanon</h3><div class="meta">Home rehearsal, before lockdown</div><p>Sudan’s Shurooq Abu Nas covers a Fairouz song in tribute to the people of Lebanon. She’s so good, I can’t resist putting out a snippet of this home rehearsal recording we made before lockdown, while we await the proper studio version. Contact me for details.</p></li><li><video controls preload="metadata" playsinline><source src="S2.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Warming up the community in Bolton</h3><div class="meta">New Year’s Day, 2017</div><p>The healing power of music: Shurooq Abu elNas warming up the Sudanese community in Bolton on a chilly New Year’s Day, 2017.</p></li><li><video controls preload="metadata" playsinline><source src="S3.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Ma Salaama (remix)</h3><div class="meta">Peter’s remix</div><p>For the good friends we have lost along the way. My remix of Shurooq Abu al Nas singing ‘Ma Salaama’.</p></li><li><video controls preload="metadata" playsinline><source src="S4.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Beheb el Leyl 2022 (teaser)</h3><div class="meta">Rehearsal for the Open Mic at Rich Mix, 25 June</div><p>A short extract from Shurooq Abu Nas’ latest rehearsal with Moosa, Firaz and Juliet. Just jamming, but you can hear how fabulously it’s coming together. Steaming along, I’d say.</p></li></ul>
-  </div></section>
-  <section class="sec"><div class="wrap">
-    <h2>Songs with Peter</h2>
-    <p class="t">Three of Shurooq’s songs that Peter has shared on SoundCloud, from a rehearsal in a northern England living room to songs for the people of Sudan.</p>
-    <ul class="songs">
-<li class="song"><div class="yr">2019</div><div><h3>Watani (My Nation)</h3><p>A song for the people of Sudan, published on 5 April 2019.</p><p class="credit">Singer: Shurooq Abu El-Nas · Lyrics: Abdel-Qadir El-Kiteyabi · Arranger and producer: Mohammad Osmani, Arabi Studio, London</p><a class="btn primary" target="_blank" rel="noopener" href="https://on.soundcloud.com/jmfW8Drg3fQ5ZBArOm">Listen on SoundCloud</a></div></li>
-<li class="song"><div class="yr">2020</div><div><h3>Sudaniya</h3><p>A song of pride and encouragement for the Sudanese people, with words by the Sudanese poet al-Halengy. Published on 14 October 2020.</p><p class="credit">Singer: Shurooq Abu El-Nas</p><a class="btn primary" target="_blank" rel="noopener" href="https://on.soundcloud.com/5Lx4g5XQn3f3l71cci">Listen on SoundCloud</a></div></li>
-<li class="song"><div class="yr">2018</div><div><h3>Aheb el leil (rehearsal)</h3><p>A rehearsal of Shurooq’s hit song, recorded in a living room in northern England on 13 October 2018.</p><p class="credit">Singer: Shurooq Abu El-Nas</p><a class="btn primary" target="_blank" rel="noopener" href="https://on.soundcloud.com/khukh4pz66nleqNNJC">Listen on SoundCloud</a></div></li>
-    </ul>
-    <h3 class="sub">From the Afriscape archive</h3>
-    <ul class="songs">
-<li class="song"><div class="yr">2014</div><div><h3>Beheb el Leyl (rehearsal)</h3><p>Shurooq rehearsing her hit with Mhnd Taha and Fathi, in a living room somewhere in England, as performed at the Musicport Festival in Whitby, 2014. Length: 6:01.</p><p class="credit">Singer: Shurooq Abu El-Nas · Episode on Peter’s Afriscape podcast</p><a class="btn primary" target="_blank" rel="noopener" href="https://www.podomatic.com/podcasts/afriscape/episodes/2014-10-30T20_03_16-07_00">Play the episode</a></div></li>
-<li class="song"><div class="yr">2020</div><div><h3>Limouni</h3><p>Shurooq’s version of a powerful song from Tunisia, about a lover who defies racial prejudice against their beloved. Length: 2:46.</p><p class="credit">Singer: Shurooq Abu El-Nas · Episode on Peter’s Afriscape podcast</p><a class="btn primary" target="_blank" rel="noopener" href="https://www.podomatic.com/podcasts/afriscape/episodes/2020-03-23T16_09_03-07_00">Play the episode</a> </div></li>
-    </ul>
+    <ul class="clips"><li><video controls preload="metadata" playsinline><source src="S1.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>A Fairouz song for Lebanon</h3><div class="meta">Home rehearsal, before lockdown</div><p>Sudan’s Shurooq Abu Nas covers a Fairouz song in tribute to the people of Lebanon. She’s so good, I can’t resist putting out a snippet of this home rehearsal recording we made before lockdown, while we await the proper studio version. Contact me for details.</p></li><li><video controls preload="metadata" playsinline><source src="S2.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Warming up the community in Bolton</h3><div class="meta">New Year’s Day, 2017</div><p>The healing power of music: Shurooq Abu elNas warming up the Sudanese community in Bolton on a chilly New Year’s Day, 2017.</p></li><li><video controls preload="metadata" playsinline><source src="S3.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Ma Salaama (remix)</h3><div class="meta">Peter’s remix</div><p>For the good friends we have lost along the way. My remix of Shurooq Abu al Nas singing ‘Ma Salaama’.</p></li><li><video controls preload="metadata" playsinline><source src="S4.mp4" type="video/mp4">Your browser cannot play this video.</video><h3>Beheb el Leyl 2022 (teaser)</h3><div class="meta">Rehearsal for the Open Mic at Rich Mix, 25 June</div><p>A short extract from Shurooq Abu Nas’ latest rehearsal with Moosa, Firaz and Juliet. Just jamming, but you can hear how fabulously it’s coming together. Steaming along, I’d say.</p></li></ul>
   </div></section>
   <section class="more"><div class="wrap">
     <div><h2>More to come</h2><p>More recordings and recent work will be added here.</p></div>
@@ -616,8 +620,12 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
       <div class="meta">صدرت في 4 سبتمبر 2026 · ريد أمبر ميوزيك</div>
       <p>أحدث تسجيلات شروق «يما مويل الهوى»، وهي ترنيمة نوم محبوبة من التراث الموسيقي الفلسطيني، تتناقلها الأجيال. ويحمل لحنها الرقيق الذاكرة والوطن والحنين والصمود.</p>
       <p>تؤديها شروق بدفء وتحفّظ، مبقية اللحن وروح الأغنية في المركز. وتوزيع بيير خوام حميم لا يشيخ مع الزمن، يترك مساحة لصوتها ويدع رقة الأغنية تتكلم بنفسها.</p>
+      <figure class="lv"><video controls preload="metadata" playsinline><source src="S.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><figcaption><b>تهليلة لغزة</b> · قاعة النخيل في سيفتون بارك، ليفربول</figcaption></figure>
+      <div class="btns"><a class="btn primary" target="_blank" rel="noopener" href="https://youtu.be/eF217TTK3dc?si=5AVAgyyQNu3tH2qj">شاهد على يوتيوب</a></div>
+      <details class="info"><summary>معلومات الأغنية</summary>
       <ul class="cred"><li><span>الكلمات</span><b>أحمد دحبور</b></li><li><span>التلحين</span><b>حسين نازك</b></li><li><span>التوزيع والإنتاج</span><b>بيير خوام</b></li><li><span>مهندس التسجيل</span><b>باسم شاهين</b></li><li><span>المكساج والماسترينغ</span><b>بيير خوام، باسم شاهين</b></li><li><span>المنتج التنفيذي</span><b>بيتر فيرني</b></li><li><span>المدة</span><b>4:13</b></li><li><span>الشركة</span><b>ريد أمبر ميوزيك</b></li></ul>
       <p class="credit">متاحة على سبوتيفاي ويوتيوب وأنغامي ومنصات البث الأخرى. التفاصيل من أخبار ريد أمبر، 5 سبتمبر 2026.</p>
+      </details>
     </div>
   </div></section>
   <section class="split"><div class="wrap">
@@ -639,21 +647,7 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
   <section class="sec vid" id="videos"><div class="wrap">
     <h2>مزيد من مقاطع الفيديو</h2>
     <p>بروفات وحفلات وبعض التحيات الصغيرة، شاركها بيتر على مرّ السنين.</p>
-    <ul class="clips"><li><video controls preload="metadata" playsinline><source src="S.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>تهليلة لغزة</h3><div class="meta">قاعة النخيل في سيفتون بارك، ليفربول</div><p>مع راقصَي الدبكة من فلسطين. الأغنية هي تهليلة غزة. يوم رائع.</p></li><li><video controls preload="metadata" playsinline><source src="S1.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>أغنية لفيروز تحية للبنان</h3><div class="meta">بروفة منزلية قبل الإغلاق</div><p>شروق أبو الناس من السودان تغنّي أغنية لفيروز تحية لأهل لبنان. إنها بارعة جدًا لدرجة أنني لم أقاوم نشر مقطع من هذا التسجيل المنزلي الذي سجلناه قبل الإغلاق، بانتظار النسخة الرسمية من الاستوديو. راسلوني للتفاصيل.</p></li><li><video controls preload="metadata" playsinline><source src="S2.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>تدفئة الجالية في بولتون</h3><div class="meta">يوم رأس السنة، 2017</div><p>قوة الموسيقى الشافية: شروق أبو الناس تُدفئ الجالية السودانية في بولتون في صباح بارد من يوم رأس السنة 2017.</p></li><li><video controls preload="metadata" playsinline><source src="S3.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«ما سلامة» (ريمكس)</h3><div class="meta">ريمكس بيتر</div><p>إلى الأصدقاء الأعزاء الذين فقدناهم في الطريق. هذا ريمكس لي لأغنية «ما سلامة» بصوت شروق أبو الناس.</p></li><li><video controls preload="metadata" playsinline><source src="S4.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«بحب الليل» 2022 (مقطع تشويقي)</h3><div class="meta">بروفة للأمسية المفتوحة في ريتش ميكس، 25 يونيو</div><p>مقطع قصير من أحدث بروفات شروق أبو الناس مع موسى وفيراز وجولييت. مجرد عزف حر، لكنك تسمع كيف يتشكل العمل بروعة. أراه يمضي بسرعة وقوة.</p></li></ul>
-  </div></section>
-  <section class="sec"><div class="wrap">
-    <h2>أغانٍ مع بيتر</h2>
-    <p class="t">ثلاث من أغاني شروق شاركها بيتر على ساوند كلاود، من بروفة في غرفة جلوس بشمال إنجلترا إلى أغانٍ لأهل السودان.</p>
-    <ul class="songs">
-<li class="song"><div class="yr">2019</div><div><h3>وطني (Watani)</h3><p>أغنية لأهل السودان، نُشرت في 5 أبريل 2019.</p><p class="credit">الغناء: شروق أبو الناس · الكلمات: عبد القادر الكتيابي · التوزيع والإنتاج: محمد عثماني، استوديو عربي، لندن</p><a class="btn primary" target="_blank" rel="noopener" href="https://on.soundcloud.com/jmfW8Drg3fQ5ZBArOm">استمع على ساوند كلاود</a></div></li>
-<li class="song"><div class="yr">2020</div><div><h3>سودانية</h3><p>أغنية فخر وتشجيع للشعب السوداني، بكلمات الشاعر السوداني الحلنقي. نُشرت في 14 أكتوبر 2020.</p><p class="credit">الغناء: شروق أبو الناس</p><a class="btn primary" target="_blank" rel="noopener" href="https://on.soundcloud.com/5Lx4g5XQn3f3l71cci">استمع على ساوند كلاود</a></div></li>
-<li class="song"><div class="yr">2018</div><div><h3>أحب الليل (بروفة)</h3><p>بروفة لأغنية شروق الشهيرة، سُجلت في غرفة جلوس بشمال إنجلترا في 13 أكتوبر 2018.</p><p class="credit">الغناء: شروق أبو الناس</p><a class="btn primary" target="_blank" rel="noopener" href="https://on.soundcloud.com/khukh4pz66nleqNNJC">استمع على ساوند كلاود</a></div></li>
-    </ul>
-    <h3 class="sub">من أرشيف أفريسكيب</h3>
-    <ul class="songs">
-<li class="song"><div class="yr">2014</div><div><h3>أحب الليل (بروفة)</h3><p>شروق تتدرّب على أغنيتها الشهيرة مع Mhnd Taha وفتحي، في غرفة جلوس في مكان ما في إنجلترا، كما قُدّمت في مهرجان «ميوزيكبورت» في ويتبي عام 2014. المدة: 6:01.</p><p class="credit">الغناء: شروق أبو الناس · حلقة من بودكاست «أفريسكيب» لبيتر</p><a class="btn primary" target="_blank" rel="noopener" href="https://www.podomatic.com/podcasts/afriscape/episodes/2014-10-30T20_03_16-07_00">شغّل الحلقة</a></div></li>
-<li class="song"><div class="yr">2020</div><div><h3>ليموني</h3><p>نسخة شروق من أغنية تونسية قوية عن عاشق يتحدى التمييز العنصري ضد حبيبه. المدة: 2:46.</p><p class="credit">الغناء: شروق أبو الناس · حلقة من بودكاست «أفريسكيب» لبيتر</p><a class="btn primary" target="_blank" rel="noopener" href="https://www.podomatic.com/podcasts/afriscape/episodes/2020-03-23T16_09_03-07_00">شغّل الحلقة</a> </div></li>
-    </ul>
+    <ul class="clips"><li><video controls preload="metadata" playsinline><source src="S1.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>أغنية لفيروز تحية للبنان</h3><div class="meta">بروفة منزلية قبل الإغلاق</div><p>شروق أبو الناس من السودان تغنّي أغنية لفيروز تحية لأهل لبنان. إنها بارعة جدًا لدرجة أنني لم أقاوم نشر مقطع من هذا التسجيل المنزلي الذي سجلناه قبل الإغلاق، بانتظار النسخة الرسمية من الاستوديو. راسلوني للتفاصيل.</p></li><li><video controls preload="metadata" playsinline><source src="S2.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>تدفئة الجالية في بولتون</h3><div class="meta">يوم رأس السنة، 2017</div><p>قوة الموسيقى الشافية: شروق أبو الناس تُدفئ الجالية السودانية في بولتون في صباح بارد من يوم رأس السنة 2017.</p></li><li><video controls preload="metadata" playsinline><source src="S3.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«ما سلامة» (ريمكس)</h3><div class="meta">ريمكس بيتر</div><p>إلى الأصدقاء الأعزاء الذين فقدناهم في الطريق. هذا ريمكس لي لأغنية «ما سلامة» بصوت شروق أبو الناس.</p></li><li><video controls preload="metadata" playsinline><source src="S4.mp4" type="video/mp4">لا يستطيع متصفحك تشغيل هذا الفيديو.</video><h3>«بحب الليل» 2022 (مقطع تشويقي)</h3><div class="meta">بروفة للأمسية المفتوحة في ريتش ميكس، 25 يونيو</div><p>مقطع قصير من أحدث بروفات شروق أبو الناس مع موسى وفيراز وجولييت. مجرد عزف حر، لكنك تسمع كيف يتشكل العمل بروعة. أراه يمضي بسرعة وقوة.</p></li></ul>
   </div></section>
   <section class="more"><div class="wrap">
     <div><h2>المزيد قريبًا</h2><p>ستُضاف هنا تسجيلات وأعمال حديثة أخرى.</p></div>
