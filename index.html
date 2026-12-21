@@ -284,6 +284,17 @@ footer .made{display:inline-flex;flex-direction:column;align-items:center;gap:.4
 footer .made img{height:1.35rem;width:auto;display:block;opacity:.85;transition:opacity .2s,transform .2s}
 footer .made:hover img,footer .made:focus-visible img{opacity:1;transform:translateY(-1px)}
 footer .made:hover,footer .made:focus-visible{color:#fff}
+
+/* oil and conflict: image + PDF download */
+.oilpdf{background:var(--paper)}
+.oilpdf .wrap{display:grid;grid-template-columns:minmax(0,19rem) 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.oilpdf figure img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 10px 28px rgba(0,0,0,.22);cursor:zoom-in}
+.oilpdf p{margin-top:1rem;max-width:38rem}
+.oilpdf .meta{color:var(--muted);font-size:.92rem}
+.oilpdf .btns{margin-top:1.25rem}
+.oilpdf .btn.ghost{color:var(--ink);border-color:var(--nile)}
+.oilpdf .btn.ghost:hover{background:rgba(31,74,61,.1)}
+@media (max-width:760px){.oilpdf .wrap{grid-template-columns:1fr}.oilpdf figure{max-width:20rem}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
@@ -413,6 +424,21 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
         <p class="kick">Oil and Conflict in Sudan · Sudan Update, 1999</p>
         <p>Peter’s report on oil and the war, described as the first book to deal with oil and conflict in Sudan. It argues that oil is not a side issue but one of the drivers of the conflict.</p>
         <div class="btns"><a class="btn primary" href="article.html">About the book</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="oilpdf">
+    <div class="wrap">
+      <figure><img src="oil-sunset.jpg" alt="A pumpjack and an oil refinery silhouetted against an orange sunset beside a river" loading="lazy"></figure>
+      <div>
+        <h2>Read the full report</h2>
+        <p>Oil and the war in Sudan, from the pumpjack to the pipeline. <em>Raising the Stakes: Oil and Conflict in Sudan</em> is available to read and share in full.</p>
+        <p class="meta">PDF · 95 pages · 8.2 MB</p>
+        <div class="btns">
+          <a class="btn primary" href="Sudan-Update-Oil-and-Conflict-in-Sudan.pdf" download>Download the PDF</a>
+          <a class="btn ghost" href="Sudan-Update-Oil-and-Conflict-in-Sudan.pdf" target="_blank" rel="noopener">Read online</a>
+        </div>
       </div>
     </div>
   </section>
@@ -615,6 +641,21 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
     </div>
   </section>
 
+  <section class="oilpdf">
+    <div class="wrap">
+      <figure><img src="oil-sunset.jpg" alt="مضخة نفط ومصفاة تظهران بظلالهما أمام غروب برتقالي إلى جانب نهر" loading="lazy"></figure>
+      <div>
+        <h2>اقرأ التقرير كاملًا</h2>
+        <p>النفط والحرب في السودان، من المضخة إلى خط الأنابيب. تقرير «رفع الرهان: النفط والنزاع في السودان» متاح للقراءة والمشاركة كاملًا.</p>
+        <p class="meta">PDF · 95 صفحة · 8.2 ميغابايت</p>
+        <div class="btns">
+          <a class="btn primary" href="Sudan-Update-Oil-and-Conflict-in-Sudan.pdf" download>حمّل ملف PDF</a>
+          <a class="btn ghost" href="Sudan-Update-Oil-and-Conflict-in-Sudan.pdf" target="_blank" rel="noopener">اقرأ عبر الإنترنت</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="words">
     <div class="wrap">
       <h2>كلمة من أحد الذين ساعدهم بيتر</h2>
@@ -690,7 +731,7 @@ footer .made:hover,footer .made:focus-visible{color:#fff}
   var d=document.querySelector('dialog.lb'),im=d.querySelector('img');
   document.addEventListener('click',function(e){
     var t=e.target;
-    if(t.matches&&t.matches('.poet img,.roots img,.honour img,.book img,.shu img')&&d.showModal){im.src=t.currentSrc||t.src;im.alt=t.alt;d.showModal();}
+    if(t.matches&&t.matches('.poet img,.roots img,.honour img,.book img,.shu img,.oilpdf img')&&d.showModal){im.src=t.currentSrc||t.src;im.alt=t.alt;d.showModal();}
     else if(t===d||(t.classList&&t.classList.contains('lbx')))d.close();
   });
 })();
